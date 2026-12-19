@@ -1,6 +1,6 @@
 ## Interface: 11402
 ## Author: Lag
-## Version: v2.0.1
+## Version: v2.0.2
 ## Dependencies: AtlasLootClassic
 ## LoadOnDemand: 1
 

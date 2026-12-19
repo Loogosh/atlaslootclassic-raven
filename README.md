@@ -1,6 +1,6 @@
 # AtlasLootClassic for Raven
 
-Package: `AtlasLootClassic` + `_Data` + `_Options` + `_DungeonsAndRaids` + `_Factions` + `_Collections` + `_Crafting` + `_PvP` · Interface **11402** · Version **v2.0.1**
+Package: `AtlasLootClassic` + `_Data` + `_Options` + `_DungeonsAndRaids` + `_Factions` + `_Collections` + `_Crafting` + `_PvP` · Interface **11402** · Version **v2.0.2**
 
 ## About
 
