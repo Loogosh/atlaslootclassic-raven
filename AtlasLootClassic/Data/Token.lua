@@ -443,6 +443,13 @@ function Token.GetTokenType(itemID)
 	return ( itemID and TOKEN[itemID] ) and (TOKEN[itemID].type or TOKEN_TYPE_DEFAULT) or nil
 end
 
+function Token.Register(data)
+	if type(data) ~= "table" then return end
+	for itemID, info in pairs(data) do
+		TOKEN[itemID] = info
+	end
+end
+
 --[==[@debug@
 function Token.GetFullTokenTable()
 	return TOKEN

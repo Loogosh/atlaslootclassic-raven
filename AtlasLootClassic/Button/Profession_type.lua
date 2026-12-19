@@ -5,6 +5,7 @@ local ItemQuery = Item_ButtonType.Query
 local AL = AtlasLoot.Locales
 local GetAlTooltip = AtlasLoot.Tooltip.GetTooltip
 local Profession = AtlasLoot.Data.Profession
+local Recipe = AtlasLoot.Data.Recipe
 
 --lua
 local str_match = string.match
@@ -32,12 +33,26 @@ AtlasLoot.ClickHandler:Add(
 		},
 	},
 	{
-		{ "ChatLink", 		AL["Chat Link"], 			AL["Add profession link into chat"] },
+		{ "ChatLink", 		AL["Chat Link"], 			AL["Chat open: insert link. Chat closed: announce craft reagents."] },
 		{ "DressUp", 		AL["Dress up"], 			AL["Shows the item in the Dressing room"] },
 		{ "ShowExtraItems", AL["Show extra items"], 	AL["Shows extra items (tokens,mats)"] },
 		{ "WoWHeadLink", 	AL["Show WowHead link"], 	AL["Shows a copyable link for WoWHead"] },
 	}
 )
+
+local function IsChatEditOpen()
+	if ChatEdit_GetActiveWindow then
+		local eb = ChatEdit_GetActiveWindow()
+		if eb and eb.IsVisible and eb:IsVisible() then
+			return true
+		end
+	end
+	if ChatFrameEditBox and ChatFrameEditBox:IsVisible() then
+		return true
+	end
+	local df = DEFAULT_CHAT_FRAME and DEFAULT_CHAT_FRAME.editBox
+	return df and df:IsVisible() or false
+end
 
 function Prof.OnSet(button, second)
 	if not ProfClickHandler then
@@ -58,6 +73,13 @@ function Prof.OnSet(button, second)
 		button.Profession = button.__atlaslootinfo.type[2]
 		button.SpellID = button.__atlaslootinfo.type[2]
 		Prof.Refresh(button)
+		-- Auto-show teachable recipe (Outline / Pattern) as secondary icon.
+		if Recipe and Recipe.GetRecipeForSpell and not button.__atlaslootinfo.secType then
+			local recipeItem = Recipe.GetRecipeForSpell(button.SpellID)
+			if recipeItem then
+				button:SetSecType('Item', recipeItem)
+			end
+		end
 	end
 end
 
@@ -85,6 +107,24 @@ function Prof.OnEnter(button)
 	if AtlasLoot.db.showIDsInTT then
 		tooltip:AddDoubleLine("SpellID:", format(WHITE_TEXT, button.SpellID))
 	end
+	-- How to learn this craft (Outline / Pattern item).
+	if Recipe and Recipe.GetRecipeForSpell and button.SpellID then
+		local rid = Recipe.GetRecipeForSpell(button.SpellID)
+		if rid then
+			local rname = GetItemInfo(rid)
+			tooltip:AddLine(' ')
+			if rname then
+				tooltip:AddLine('Learn from: '..rname, 0.4, 0.85, 1)
+			else
+				tooltip:AddLine('Learn from: recipe item '..tostring(rid), 0.4, 0.85, 1)
+			end
+			tooltip:AddDoubleLine('Recipe itemID:', format(WHITE_TEXT, rid))
+			local rdata = Recipe.GetRecipeData and Recipe.GetRecipeData(rid)
+			if rdata and rdata[2] and rdata[2] > 0 then
+				tooltip:AddLine(format('Requires skill %d', rdata[2]), 0.8, 0.8, 0.8)
+			end
+		end
+	end
 	tooltip:Show()
 end
 
@@ -96,6 +136,12 @@ function Prof.OnMouseAction(button, mouseButton)
 	if not mouseButton then return end
 	mouseButton = ProfClickHandler:Get(mouseButton)
 	if mouseButton == "ChatLink" then
+		-- Turtle parity: chat closed → announce reagents; chat open → insert link.
+		if not IsChatEditOpen() and button.SpellID and Profession.IsProfessionSpell(button.SpellID) then
+			if Profession.AnnounceReagents(button.SpellID) then
+				return
+			end
+		end
 		if button.ItemID and button.type ~= "secButton" then
 			local itemInfo, itemLink = GetItemInfo(button.ItemID)
 			AtlasLoot.Button:AddChatLink(itemLink)
@@ -152,7 +198,22 @@ function Prof.Refresh(button)
 			else
 				button.name:SetText(PROF_COLOR..spellName)
 			end
-			button.extra:SetText(Profession.GetSpellDescriptionWithRank(button.SpellID))
+			local desc = Profession.GetSpellDescriptionWithRank(button.SpellID) or ''
+			if Recipe and Recipe.GetRecipeForSpell then
+				local rid = Recipe.GetRecipeForSpell(button.SpellID)
+				if rid then
+					local rname = GetItemInfo(rid)
+					local tag = 'Recipe'
+					if rname then
+						local colon = rname:find(':')
+						if colon and colon > 1 and colon < 20 then
+							tag = rname:sub(1, colon - 1)
+						end
+					end
+					desc = desc .. '  |cff66ccff[' .. tag .. ']|r'
+				end
+			end
+			button.extra:SetText(desc)
 		end
 		if itemCount and itemCount > 1 then
 			button.count:SetText(itemCount)

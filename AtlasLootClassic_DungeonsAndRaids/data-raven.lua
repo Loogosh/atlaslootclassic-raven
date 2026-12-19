@@ -25,198 +25,211 @@ data["RC_LowerKarazhanHalls"] = {
 	LevelRange = {62, 62, 63},
 	MaxPlayers = 10,
 	items = {
-		{
-			name = "Brood Queen Araxxna",
-			npcID = 61221,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 61739 }, -- Formula: Enchant Boots - Vampirism
-				{ 2, 8547 }, -- Formula: Powerful Smelling Salts
-				{ 3, 58401 }, -- Schematic: Giga-Charged Arcane Reflector
-				{ 4, 61177 }, -- Recipe: Potion of Quickness
-				{ 5, 61178 }, -- Plans: Thorium Spurs
-				{ 6, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
-				{ 7, 13517 }, -- Recipe: Alchemist's Stone
-				{ 8, 61189 }, -- Plans: Dawnstone Hammer
-				{ 9, 61190 }, -- Pattern: Gloves of Unwinding Mystery
-				{ 10, 61191 }, -- Schematic: Intricate Gyroscope Goggles
-				{ 11, 61192 }, -- Pattern: Inscribed Runic Bracers
-				{ 12, 61219 }, -- Formula: Enchant Boots - Superior Stamina
-				{ 13, 70001 }, -- Formula: Enchant Gloves - Arcane Power
-				{ 14, 37011 }, -- Araxxna's Hatchling
-				{ 15, 51217 }, -- Fashion Coin
-				{ 16, 58275 }, -- Handbook of Noxious Assault IV
-				{ 17, 61243 }, -- Vial of Potent Venoms
-				{ 18, 61260 }, -- Flamescorched Hood
-				{ 19, 61268 }, -- Sigil of the Brood
-				{ 20, 61270 }, -- Pendant of Shadra's Chosen
-				{ 21, 61297 }, -- Marshtreader Slippers
-				{ 22, 61244 }, -- Leggings of Shrouding Winds
-				{ 23, 61245 }, -- Bracers of Brambled Vines
-				{ 24, 61269 }, -- Clutchweave Robe
-				{ 25, 61272 }, -- Deepstone Boots
-				{ 26, 61278 }, -- Vampiric Kris
-				{ 27, 61283 }, -- Darkgrasp Gloves
-				{ 28, 61816 }, -- Araxxna's Husk
-				{ 29, 70102 }, -- Plans: Encrusted Gemstone Ring
-				{ 30, 41987 }, -- Crest of Heroism (quest drop)
-			},
-		},
-		{
-			name = "Clawlord Howlfang",
-			npcID = 61223,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 61739 }, -- Formula: Enchant Boots - Vampirism
-				{ 2, 8547 }, -- Formula: Powerful Smelling Salts
-				{ 3, 58401 }, -- Schematic: Giga-Charged Arcane Reflector
-				{ 4, 61177 }, -- Recipe: Potion of Quickness
-				{ 5, 61178 }, -- Plans: Thorium Spurs
-				{ 6, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
-				{ 7, 13517 }, -- Recipe: Alchemist's Stone
-				{ 8, 61189 }, -- Plans: Dawnstone Hammer
-				{ 9, 61190 }, -- Pattern: Gloves of Unwinding Mystery
-				{ 10, 61191 }, -- Schematic: Intricate Gyroscope Goggles
-				{ 11, 61192 }, -- Pattern: Inscribed Runic Bracers
-				{ 12, 61219 }, -- Formula: Enchant Boots - Superior Stamina
-				{ 13, 70001 }, -- Formula: Enchant Gloves - Arcane Power
-				{ 14, 51217 }, -- Fashion Coin
-				{ 15, 55552 }, -- Guide: Aspect of the Wolf VII
-				{ 16, 61248 }, -- Beasthunter's Blunderbuss
-				{ 17, 61249 }, -- Pelt of the Great Howler
-				{ 18, 61273 }, -- Earthbreaker Belt
-				{ 19, 61281 }, -- Shadeweave Boots
-				{ 20, 61293 }, -- Idol of the Moonfang
-				{ 21, 61250 }, -- Reedwoven Tunic
-				{ 22, 61263 }, -- Tooth of the Packlord
-				{ 23, 61271 }, -- Boots of Blazing Steps
-				{ 24, 61274 }, -- Pulverizer Gauntlets
-				{ 25, 61285 }, -- Duskwrapped Leggings
-				{ 26, 61290 }, -- Zephyrian Girdle
-				{ 27, 61451 }, -- Sliver of Hope
-				{ 28, 70102 }, -- Plans: Encrusted Gemstone Ring
-				{ 29, 70226 }, -- Ancient Warfare Text
-				{ 30, 41987 }, -- Crest of Heroism (quest drop)
-			},
-		},
-		{
-			name = "Grizikil",
-			npcID = 61224,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 61739 }, -- Formula: Enchant Boots - Vampirism
-				{ 2, 8547 }, -- Formula: Powerful Smelling Salts
-				{ 3, 58401 }, -- Schematic: Giga-Charged Arcane Reflector
-				{ 4, 61177 }, -- Recipe: Potion of Quickness
-				{ 5, 61178 }, -- Plans: Thorium Spurs
-				{ 6, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
-				{ 7, 13517 }, -- Recipe: Alchemist's Stone
-				{ 8, 61189 }, -- Plans: Dawnstone Hammer
-				{ 9, 61190 }, -- Pattern: Gloves of Unwinding Mystery
-				{ 10, 61191 }, -- Schematic: Intricate Gyroscope Goggles
-				{ 11, 61192 }, -- Pattern: Inscribed Runic Bracers
-				{ 12, 61219 }, -- Formula: Enchant Boots - Superior Stamina
-				{ 13, 70001 }, -- Formula: Enchant Gloves - Arcane Power
-				{ 14, 51217 }, -- Fashion Coin
-				{ 15, 61251 }, -- Medivh's Foresight
-				{ 16, 61253 }, -- Aetherforged Gauntlets
-				{ 17, 61276 }, -- Hyperchromatic Deflector
-				{ 18, 61291 }, -- Darkflame Helm
-				{ 19, 61292 }, -- Totem of Crackling Thunder
-				{ 20, 61252 }, -- Red Hat of Destruction
-				{ 21, 61261 }, -- Battlescarred Cloak
-				{ 22, 61267 }, -- Sparkgrasp Gloves
-				{ 23, 61288 }, -- Nightwoven Belt
-				{ 24, 61289 }, -- Aurious Boots
-				{ 25, 61298 }, -- Overgrown Gloves
-				{ 26, 61450 }, -- The Mind's Key
-				{ 27, 70102 }, -- Plans: Encrusted Gemstone Ring
-				{ 28, 41392 }, -- Comically Large Candle (quest drop)
-				{ 29, 41987 }, -- Crest of Heroism (quest drop)
-			},
-		},
-		{
-			name = "Lord Blackwald II",
-			npcID = 61222,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 42166 }, -- Lord Blackwald II’s Riding Whistle
-				{ 3, 61184 }, -- The Scythe of Elune
-				{ 4, 61739 }, -- Formula: Enchant Boots - Vampirism
-				{ 5, 8547 }, -- Formula: Powerful Smelling Salts
-				{ 6, 58401 }, -- Schematic: Giga-Charged Arcane Reflector
-				{ 7, 61177 }, -- Recipe: Potion of Quickness
-				{ 8, 61178 }, -- Plans: Thorium Spurs
-				{ 9, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
-				{ 10, 13517 }, -- Recipe: Alchemist's Stone
-				{ 11, 61189 }, -- Plans: Dawnstone Hammer
-				{ 12, 61190 }, -- Pattern: Gloves of Unwinding Mystery
-				{ 13, 61191 }, -- Schematic: Intricate Gyroscope Goggles
-				{ 14, 61192 }, -- Pattern: Inscribed Runic Bracers
-				{ 15, 61219 }, -- Formula: Enchant Boots - Superior Stamina
-				{ 16, 70001 }, -- Formula: Enchant Gloves - Arcane Power
-				{ 17, 61246 }, -- Sabatons of the Endless March
-				{ 18, 61247 }, -- Shadowbringer
-				{ 19, 61262 }, -- Royal Signet of Blackwald II
-				{ 20, 61266 }, -- Rune Infused Gauntlets
-				{ 21, 61443 }, -- Libram of the Faithful
-				{ 22, 61255 }, -- Tuning Fork of Charged Lightning
-				{ 23, 61279 }, -- Slateplate Leggings
-				{ 24, 61282 }, -- Deepshadow Bracers
-				{ 25, 61286 }, -- Bloodfang Effigy
-				{ 26, 61287 }, -- Gusthewn Chestplate
-				{ 27, 61294 }, -- Dark Rider's Signet
-				{ 28, 61449 }, -- Searhide Bracers
-				{ 29, 70102 }, -- Plans: Encrusted Gemstone Ring
-				{ 30, 70226 }, -- Ancient Warfare Text
-				{ 101, 41987 }, -- Crest of Heroism (quest drop)
-			},
-		},
-		{
-			name = "Moroes",
-			npcID = 61225,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 13517 }, -- Recipe: Alchemist's Stone
-				{ 2, 61189 }, -- Plans: Dawnstone Hammer
-				{ 3, 61190 }, -- Pattern: Gloves of Unwinding Mystery
-				{ 4, 61191 }, -- Schematic: Intricate Gyroscope Goggles
-				{ 5, 61192 }, -- Pattern: Inscribed Runic Bracers
-				{ 6, 61219 }, -- Formula: Enchant Boots - Superior Stamina
-				{ 7, 70001 }, -- Formula: Enchant Gloves - Arcane Power
-				{ 8, 61739 }, -- Formula: Enchant Boots - Vampirism
-				{ 9, 8547 }, -- Formula: Powerful Smelling Salts
-				{ 10, 58401 }, -- Schematic: Giga-Charged Arcane Reflector
-				{ 11, 61177 }, -- Recipe: Potion of Quickness
-				{ 12, 61178 }, -- Plans: Thorium Spurs
-				{ 13, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
-				{ 14, 51217 }, -- Fashion Coin
-				{ 15, 61256 }, -- Leggings of the Misty Marsh
-				{ 16, 61257 }, -- Cloudplate Wristguards
-				{ 17, 61264 }, -- Ansirem's Runeweaver
-				{ 18, 61265 }, -- Leggings of the Inferno
-				{ 19, 61275 }, -- Breastplate of Earthen Might
-				{ 20, 61277 }, -- Fist of the Forgotten Order
-				{ 21, 61284 }, -- Vest of Encroaching Darkness
-				{ 22, 61299 }, -- Shawl of the Castellan
-				{ 23, 61453 }, -- Anasterian's Legacy
-				{ 24, 61454 }, -- Rod of Resuscitation
-				{ 25, 61674 }, -- Overcharged Ley Energy
-				{ 26, 70102 }, -- Plans: Encrusted Gemstone Ring
-				{ 27, 41987 }, -- Crest of Heroism (quest drop)
-				{ 28, 61231 }, -- Key to the Upper Chambers (quest drop)
-			},
-		},
-		{
+		{ -- LKHRolfen
 			name = "Master Blacksmith Rolfen",
 			npcID = 61319,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 61805 }, -- Plans: Towerforge Demolisher
-				{ 2, 61806 }, -- Plans: Towerforge Pauldrons
-				{ 3, 61807 }, -- Plans: Towerforge Breastplate
-				{ 4, 61808 }, -- Plans: Towerforge Crown
+				{ 1,  61805 }, -- Plans: Towerforge Demolisher
+				{ 2,  61806 }, -- Plans: Towerforge Pauldrons
+				{ 3,  61807 }, -- Plans: Towerforge Breastplate
+				{ 4,  61808 }, -- Plans: Towerforge Crown
+			},
+		},
+	
+		{ -- LKHBroodQueenAraxxna
+			name = "Brood Queen Araxxna",
+			npcID = 61221,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  61297 }, -- Marshtreader Slippers
+				{ 2,  61260 }, -- Flamescorched Hood
+				{ 3,  61268 }, -- Sigil of the Brood
+				{ 4,  61243 }, -- Vial of Potent Venoms
+				{ 5,  61270 }, -- Pendant of Shadra's Chosen
+				{ 10,  61739 }, -- Formula: Enchant Boots - Vampirism
+				{ 11,  61219 }, -- Formula: Enchant Boots - Superior Stamina
+				{ 12,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 13,  13517 }, -- Recipe: Alchemists' Stone
+				{ 14,  61189 }, -- Plans: Dawnstone Hammer
+				{ 15,  61190 }, -- Pattern: Gloves of Unwinding Mystery
+				{ 16,  61269 }, -- Clutchweave Robe
+				{ 17,  61245 }, -- Bracers of Brambled Vines
+				{ 18,  61283 }, -- Darkgrasp Gloves
+				{ 19,  61272 }, -- Deepstone Boots
+				{ 20,  61244 }, -- Leggings of Shrouding Winds
+				{ 21,  61278 }, -- Vampiric Kris
+				{ 22,  61816 }, -- Araxxna's Husk
+				{ 24,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+				{ 25,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 26,  70001 }, -- Formula: Enchant Gloves - Arcane Power
+				{ 27,  61178 }, -- Plans: Thorium Spurs
+				{ 28,  61177 }, -- Recipe: Potion of Quickness
+				{ 29,  61192 }, -- Pattern: Inscribed Runic Bracers
+				{ 30,  61191 }, -- Schematic: Intricate Gyroscope Goggles
+			},
+		},
+		
+		{ -- LKHGrizikil
+			name = "Grizikil",
+			npcID = 61224,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  61291 }, -- Darkflame Helm
+				{ 2,  61253 }, -- Aetherforged Gauntlets
+				{ 3,  61276 }, -- Hyperchromatic Deflector
+				{ 4,  61292 }, -- Totem of Crackling Thunder
+				{ 5,  61251 }, -- Medivh's Foresight
+				{ 10,  61739 }, -- Formula: Enchant Boots - Vampirism
+				{ 11,  61219 }, -- Formula: Enchant Boots - Superior Stamina
+				{ 12,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 13,  13517 }, -- Recipe: Alchemists' Stone
+				{ 14,  61189 }, -- Plans: Dawnstone Hammer
+				{ 15,  61190 }, -- Pattern: Gloves of Unwinding Mystery
+				{ 16,  61252 }, -- Red Hat of Destruction
+				{ 17,  61261 }, -- Battlescarred Cloak
+				{ 18,  61267 }, -- Sparkgrasp Gloves
+				{ 19,  61288 }, -- Nightwoven Belt
+				{ 20,  61289 }, -- Aurious Boots
+				{ 21,  61298 }, -- Overgrown Gloves
+				{ 22,  61450 }, -- The Mind's Key
+				{ 24,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+				{ 25,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 26,  70001 }, -- Formula: Enchant Gloves - Arcane Power
+				{ 27,  61178 }, -- Plans: Thorium Spurs
+				{ 28,  61177 }, -- Recipe: Potion of Quickness
+				{ 29,  61192 }, -- Pattern: Inscribed Runic Bracers
+				{ 30,  61191 }, -- Schematic: Intricate Gyroscope Goggles
+			},
+		},
+		
+		{ -- LKHClawlordHowlfang
+			name = "Clawlord Howlfang",
+			npcID = 61223,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  61281 }, -- Shadeweave Boots
+				{ 2,  61273 }, -- Earthbreaker Belt
+				{ 3,  61249 }, -- Pelt of the Great Howler
+				{ 4,  61293 }, -- Idol of the Moonfang
+				{ 5,  61248 }, -- Beasthunter's Blunderbuss
+				{ 10,  61739 }, -- Formula: Enchant Boots - Vampirism
+				{ 11,  61219 }, -- Formula: Enchant Boots - Superior Stamina
+				{ 12,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 13,  13517 }, -- Recipe: Alchemists' Stone
+				{ 14,  61189 }, -- Plans: Dawnstone Hammer
+				{ 15,  61190 }, -- Pattern: Gloves of Unwinding Mystery
+				{ 16,  61250 }, -- Reedwoven Tunic
+				{ 17,  61285 }, -- Duskwrapped Leggings
+				{ 18,  61271 }, -- Boots of Blazing Steps
+				{ 19,  61274 }, -- Pulverizer Gauntlets
+				{ 20,  61290 }, -- Zephyrian Girdle
+				{ 21,  61263 }, -- Tooth of the Packlord
+				{ 22,  61451 }, -- Sliver of Hope
+				{ 24,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+				{ 25,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 26,  70001 }, -- Formula: Enchant Gloves - Arcane Power
+				{ 27,  61178 }, -- Plans: Thorium Spurs
+				{ 28,  61177 }, -- Recipe: Potion of Quickness
+				{ 29,  61192 }, -- Pattern: Inscribed Runic Bracers
+				{ 30,  61191 }, -- Schematic: Intricate Gyroscope Goggles
+			},
+		},
+		
+		{ -- LKHLordBlackwaldII
+			name = "Lord Blackwald II",
+			npcID = 61222,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  61266 }, -- Rune Infused Gauntlets
+				{ 2,  61246 }, -- Sabatons of the Endless March
+				{ 3,  61262 }, -- Royal Signet of Blackwald II
+				{ 4,  61247 }, -- Shadowbringer
+				{ 5,  61443 }, -- Libram of the Faithful
+				{ 7,  61184 }, -- The Scythe of Elune
+				{ 10,  61739 }, -- Formula: Enchant Boots - Vampirism
+				{ 11,  61219 }, -- Formula: Enchant Boots - Superior Stamina
+				{ 12,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 13,  13517 }, -- Recipe: Alchemists' Stone
+				{ 14,  61189 }, -- Plans: Dawnstone Hammer
+				{ 15,  61190 }, -- Pattern: Gloves of Unwinding Mystery
+				{ 16,  61282 }, -- Deepshadow Bracers
+				{ 17,  61449 }, -- Searhide Bracers
+				{ 18,  61279 }, -- Slateplate Leggings
+				{ 19,  61287 }, -- Gusthewn Chestplate
+				{ 20,  61294 }, -- Dark Rider's Signet
+				{ 21,  61255 }, -- Tuning Fork of Charged Lightning
+				{ 22,  61286 }, -- Bloodfang Effigy
+				{ 24,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+				{ 25,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 26,  70001 }, -- Formula: Enchant Gloves - Arcane Power
+				{ 27,  61178 }, -- Plans: Thorium Spurs
+				{ 28,  61177 }, -- Recipe: Potion of Quickness
+				{ 29,  61192 }, -- Pattern: Inscribed Runic Bracers
+				{ 30,  61191 }, -- Schematic: Intricate Gyroscope Goggles
+			},
+		},
+		
+		{ -- LKHMoroes
+			name = "Moroes",
+			npcID = 61225,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  61284 }, -- Vest of Encroaching Darkness
+				{ 2,  61256 }, -- Leggings of the Misty Marsh
+				{ 3,  61265 }, -- Leggings of the Inferno
+				{ 4,  61257 }, -- Cloudplate Wristguards
+				{ 5,  61275 }, -- Breastplate of Earthen Might
+				{ 8,  61674 }, -- Overcharged Ley Energy
+				{ 10,  61739 }, -- Formula: Enchant Boots - Vampirism
+				{ 11,  61219 }, -- Formula: Enchant Boots - Superior Stamina
+				{ 12,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 13,  13517 }, -- Recipe: Alchemists' Stone
+				{ 14,  61189 }, -- Plans: Dawnstone Hammer
+				{ 15,  61190 }, -- Pattern: Gloves of Unwinding Mystery
+				{ 16,  61277 }, -- Fist of the Forgotten Order
+				{ 17,  61264 }, -- Ansirem's Runeweaver
+				{ 18,  61299 }, -- Shawl of the Castellan
+				{ 19,  61454 }, -- Rod of Resuscitation
+				{ 20,  61453 }, -- Anasterian's Legacy
+				{ 22,  61231 }, -- Key to the Upper Chambers
+				{ 24,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+				{ 25,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 26,  70001 }, -- Formula: Enchant Gloves - Arcane Power
+				{ 27,  61178 }, -- Plans: Thorium Spurs
+				{ 28,  61177 }, -- Recipe: Potion of Quickness
+				{ 29,  61192 }, -- Pattern: Inscribed Runic Bracers
+				{ 30,  61191 }, -- Schematic: Intricate Gyroscope Goggles
+			},
+		},
+		
+		{ -- LKHTrash
+			name = "Trash Mobs",
+			[NORMAL_DIFF] = {
+				{ 1,  51326 }, -- Scribbled Cooking Notes
+				{ 2,  61666 }, -- Recipe: Le Fishe Au Chocolat
+				{ 4,  61254 }, -- Reedmesh Belt
+				{ 5,  61288 }, -- Nightwoven Belt
+				{ 6,  61280 }, -- Granitized Bracers
+				{ 7,  61290 }, -- Zephyrian Girdle
+				{ 9,  61295 }, -- Dawnstone Bludgeon
+				{ 10,  61452 }, -- Skycleaver
+				{ 12,  92002 }, -- Tome of Portals: Theramore
+				{ 13,  92004 }, -- Tome of Portals: Stonard
+				{ 15,  8547 }, -- Formula: Powerful Smelling Salts
+				{ 16,  61177 }, -- Recipe: Potion of Quickness
+				{ 17,  61178 }, -- Plans: Thorium Spurs
+				{ 18,  61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance
+				{ 19,  58401 }, -- Schematic: Giga-Charged Arcane Reflector
+			},
+		},
+		{ -- LKHEnchants
+			name = "LKH Enchants",
+			[NORMAL_DIFF] = {
+				{ 1,  92005 }, -- Invocation of Shattering
+				{ 2,  92006 }, -- Invocation of Greater Protection
+				{ 3,  92007 }, -- Invocation of Expansive Mind
+				{ 4,  92008 }, -- Invocation of Greater Arcane Fortitude
 			},
 		},
 	},
@@ -232,18 +245,92 @@ data["RC_EmeraldSanctum"] = {
 	LevelRange = {63, 63, 63},
 	MaxPlayers = 40,
 	items = {
-		{
+		{ -- ESErennius
 			name = "Erennius",
 			npcID = 60747,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 61652 }, -- Claw of Erennius
-				{ 2, 20381 }, -- Dreamscale
-				{ 3, 61197 }, -- Fading Dream Fragment
-				{ 4, 61198 }, -- Small Dream Shard
+				{ 1,  61652 }, -- Claw of Erennius
+				{ 2,  61650 }, -- Jadestone Skewer
+				{ 3,  61651 }, -- Jadestone Mallet
+				{ 4,  61740 }, -- Claw of Senthos
+				{ 16,  61198 }, -- Small Dream Shard
+				{ 17,  61197 }, -- Fading Dream Fragment
+				{ 18,  20381 }, -- Dreamscale
 			},
 		},
-		{
+		
+		{ -- ESSolnius1
+			name = "Solnius the Awakener",
+			[NORMAL_DIFF] = {
+				{ 1,  61206 }, -- Robe of the Dreamways
+				{ 2,  61211 }, -- Sandals of Lucidity
+				{ 3,  61213 }, -- Talonwind Gauntlets
+				{ 4,  61239 }, -- Ancient Jade Leggings
+				{ 5,  61210 }, -- Veil of Nightmare
+				{ 6,  61212 }, -- Sanctum Bark Wraps
+				{ 7,  61207 }, -- Jadestone Helmet
+				{ 8,  61214 }, -- Mantle of the Wakener
+				{ 9,  61205 }, -- Ring of Nature's Duality
+				{ 10,  61209 }, -- Shard of Nightmare
+				{ 11,  41076 }, -- Aspect of Seradane
+				{ 12,  61237 }, -- Mallet of the Awakening
+				{ 13,  61238 }, -- Scaleshield of Emerald Flight
+				{ 14,  61448 }, -- Axe of Dormant Slumber
+				{ 15,  61208 }, -- Staff of the Dreamer
+				{ 16,  61455 }, -- Idol of the Emerald Rot
+				{ 17,  61203 }, -- Libram of the Dreamguard
+				{ 18,  61204 }, -- Totem of the Stonebreaker
+				{ 19,  61215 }, -- Head of Solnius
+				{ 20,  61444 }, -- Smoldering Dream Essence
+				{ 21,  51361 }, -- Glyph of the Dreamkin
+				{ 22,  61196 }, -- Bag of Vast Consciousness
+				{ 23,  61733 }, -- Formula: Eternal Dreamstone Shard
+				{ 24,  61217 }, -- Formula: Enchant Chest - Mighty Mana
+				{ 25,  70000 }, -- Formula: Enchant Gloves - Nature Power
+				{ 26,  61218 }, -- Recipe: Elixir of Greater Nature Power
+				{ 27,  61428 }, -- Pattern: Dreamhide Mantle
+				{ 28,  61432 }, -- Pattern: Dreamthread Mantle
+				{ 29,  61424 }, -- Plans: Dreamsteel Mantle
+				{ 30,  30018 }, -- Emerald Drake
+				{ 31,  61195 },
+				{ 32,  61194 },
+				{ 33,  61193 },
+				{ 34,  61445 },
+			},
+		},
+		{ -- ESHardMode
+			name = "Favor of Erennius (ES Hard Mode)",
+			[NORMAL_DIFF] = {
+				{ 1,  61524 }, -- Naturecaller's Tunic
+				{ 2,  61522 }, -- Choker of the Emerald Lord
+				{ 3,  61527 }, -- Breath of Solnius
+				{ 5,  61523 }, -- Crystal Sword of the Blossom
+				{ 6,  61525 }, -- Nature's Call
+				{ 7,  61526 }, -- Jadestone Protector
+				{ 9,  61197 }, -- Fading Dream Fragment
+			},
+		},
+		{ -- ESTrash
+			name = "Trash Mobs",
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 1,  84502 }, -- Verdant Dreamer's Boots
+				{ 2,  84505 }, -- Infused Wildthorn Bracers
+				{ 3,  84506 }, -- Sleeper's Ring
+				{ 4,  84504 }, -- Lasher's Whip
+				{ 5,  84501 }, -- Corrupted Reed
+				{ 6,  84500 }, -- Lucid Nightmare
+				{ 7,  84509 }, -- Emerald Rod
+				{ 8,  84503 }, -- Nature's Gift
+				{ 10,  61198 }, -- Small Dream Shard
+				{ 11,  20381 }, -- Dreamscale
+				{ 12,  61197 }, -- Fading Dream Fragment
+				{ 14,  54001 }, -- Dream Frog
+			},
+		},
+		
+{
 			name = "Solnius",
 			npcID = 60748,
 			Level = 63,
@@ -299,14 +386,8 @@ data["RC_EmeraldSanctum"] = {
 				{ 119, 42298 }, -- Splinter of Aln (quest drop)
 			},
 		},
-		{
-			name = "Trash Mobs",
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1, 54001 }, -- Dream Frog (0.08%)
-			},
-		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -315,6 +396,7 @@ data["RC_EmeraldSanctum"] = {
 				{ 3, 33332, [QUEST_EXTRA_ITTYPE] = 42005 }, -- Thil'phoral, the Omen of Aln (The Rift Calls)
 			},
 		},
+	
 	},
 }
 
@@ -328,24 +410,388 @@ data["RC_TowerofKarazhan"] = {
 	LevelRange = {63, 63, 63},
 	MaxPlayers = 40,
 	items = {
-		{
+		{ -- UKHGnarlmoon
+			name = "Keeper Gnarlmoon",
+			npcID = 61939,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55078 }, -- Ley-attuned Choker
+				{ 2,  55084 }, -- Torn Wings of Midnight
+				{ 3,  55081 }, -- Manadrenched Feather Slippers
+				{ 4,  55285 }, -- Crite's Holy Hands
+				{ 6,  55079 }, -- Ravenkeeper's Frenzied Embrace
+				{ 7,  55080 }, -- Bloodmoon, Sickle of the Murderous Flight
+				{ 8,  55082 }, -- Idol of Laceration
+				{ 9,  55083 }, -- Crown of the Wildpack
+			},
+		},
+		
+		{ -- UKHIncantagos
+			name = "Ley-Watcher Incantagos",
+			npcID = 61946,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55086 }, -- Magehunter Belt
+				{ 2,  55099 }, -- Leysteel Legplates
+				{ 3,  55089 }, -- Bands of the Surgebreaker
+				{ 4,  55507 }, -- Choker of Terminal Arcanum
+				{ 6,  55085 }, -- Magispark Leggings
+				{ 7,  55087 }, -- Jewel of Wild Magics
+				{ 8,  55090 }, -- Scaleshield of Azure Flight
+				{ 9,  55091 }, -- Loop of Infused Renewal
+				{ 16,  41403 }, -- Enchanted Amethyst
+				{ 17,  55133 }, -- Claw of the Mageweaver
+				{ 18,  55134 }, -- Rod of Permafrost
+				{ 19,  55135 }, -- Shard of Leyflow
+				{ 21,  41485 }, -- Pristine Ley Crystal
+				{ 22,  41373 }, -- Draconic Focus
+			},
+		},
+		
+		{ -- UKHAnomalus
 			name = "Anomalus",
 			npcID = 61951,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55092 }, -- Manahide Slippers
-				{ 3, 55095 }, -- Cloak of the Bloody Ravager
-				{ 4, 55096 }, -- Phase-shifting Crossbow
-				{ 5, 55279 }, -- Branch of Resolute Defense
-				{ 6, 55093 }, -- Remains of Overwhelming Power
-				{ 7, 55097 }, -- Choker of Chromatic Power
-				{ 8, 55098 }, -- Gloves of Nourishment
-				{ 9, 55106 }, -- Bindings of Contained Magic
-				{ 10, 41412 }, -- Cosmic Residue (quest drop)
+				{ 1,  55092 }, -- Manahide Slippers
+				{ 2,  55095 }, -- Cloak of the Bloody Ravager
+				{ 3,  55096 }, -- Phase-shifting Crossbow
+				{ 4,  55279 }, -- Branch of Resolute Defense
+				{ 6,  55093 }, -- Remains of Overwhelming Power
+				{ 7,  55106 }, -- Bindings of Contained Magic
+				{ 8,  55097 }, -- Choker of Chromatic Power
+				{ 9,  55098 }, -- Gloves of Nourishment
+				{ 11,  41485 }, -- Pristine Ley Crystal
+				{ 12,  41412 }, -- Cosmic Residue
 			},
 		},
-		{
+		
+		{ -- UKHEcho
+			name = "Echo of Medivh",
+			npcID = 61958,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55108 }, -- Dreadslayer Shoulderblades
+				{ 2,  55109 }, -- Legwraps of Meticulous Planning
+				{ 3,  55276 }, -- Forgotten Raven's Mallet
+				{ 4,  55110 }, -- Libram of the Eternal Tower
+				{ 6,  55107 }, -- Gloves of Leyline Convergence
+				{ 7,  55111 }, -- Eye of Dormant Corruption
+				{ 8,  55112 }, -- Pendant of Forgiven Mistakes
+				{ 9,  55094 }, -- Medivh's Hindsight
+				{ 11,  41485 }, -- Pristine Ley Crystal
+				{ 12,  41414 }, -- Anima of the Guardian
+			},
+		},
+		
+		{ -- UKHKing
+			name = "King (Chess fight)",
+			[NORMAL_DIFF] = {
+				{ 1,  55088 }, -- Dragonclaw Gauntlets
+				{ 2,  55100 }, -- Checkmate
+				{ 3,  55101 }, -- King's Edict
+				{ 4,  55103 }, -- Royal Seal of Greymane
+				{ 5,  55102 }, -- Insomnius' Retribution
+				{ 6,  55104 }, -- Pawn's Advance
+				{ 7,  55105 }, -- Bishop's Reverence
+				{ 8,  55274 }, -- Chain-Cloak of the Rookguard
+				{ 10,  20739 }, -- Mechanical Horse
+				{ 12,  41485 }, -- Pristine Ley Crystal
+				{ 16,  55483 }, -- Ethereal Boots of Conquest
+				{ 17,  55484 }, -- Ethereal Boots of Ascendancy
+				{ 19,  55482 }, -- Ephemeral Pendant
+				{ 20,  47274 },
+				{ 21,  47232 },
+				{ 22,  47238 },
+				{ 23,  47310 },
+				{ 24,  47316 },
+				{ 25,  47394 },
+				{ 26,  47400 },
+				{ 27,  47406 },
+				{ 28,  47064 },
+				{ 29,  47070 },
+				{ 30,  47076 },
+				{ 31,  47322 },
+				{ 32,  47328 },
+				{ 33,  47184 },
+				{ 34,  47190 },
+				{ 35,  47196 },
+				{ 36,  47112 },
+				{ 37,  47118 },
+				{ 38,  47275 },
+				{ 39,  47233 },
+				{ 40,  47239 },
+				{ 41,  47311 },
+				{ 42,  47317 },
+				{ 43,  47395 },
+				{ 44,  47401 },
+				{ 45,  47407 },
+				{ 46,  47065 },
+				{ 47,  47071 },
+				{ 48,  47077 },
+				{ 49,  47323 },
+				{ 50,  47329 },
+				{ 51,  47185 },
+				{ 52,  47191 },
+				{ 53,  47197 },
+				{ 54,  47113 },
+				{ 55,  47119 },
+			},
+		},
+		{ -- UKHSanvTasdal
+			name = "Sanv Tas'dal",
+			npcID = 59981,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55113 }, -- Dreadslayer Horns
+				{ 2,  55114 }, -- Totem of Broken Earth
+				{ 3,  55115 }, -- Riftcarver's Implement
+				{ 4,  55116 }, -- Raka'shishi, Spear of the Adrift Hunt
+				{ 5,  55117 }, -- Girdle of the Faded Primals
+				{ 6,  55118 }, -- Kum'isha's Tattered Drape
+				{ 7,  55119 }, -- Forgotten Hide Helm
+				{ 9,  69001 }, -- Tiny Warp Stalker
+				{ 11,  41485 }, -- Pristine Ley Crystal
+				{ 16,  55485 }, -- Shifting Mantle of Conquest
+				{ 17,  55486 }, -- Shifting Mantle of Ascendancy
+				{ 19,  55482 }, -- Ephemeral Pendant
+				{ 20,  47271 },
+				{ 21,  47229 },
+				{ 22,  47235 },
+				{ 23,  47307 },
+				{ 24,  47313 },
+				{ 25,  47391 },
+				{ 26,  47397 },
+				{ 27,  47403 },
+				{ 28,  47061 },
+				{ 29,  47067 },
+				{ 30,  47073 },
+				{ 31,  47319 },
+				{ 32,  47325 },
+				{ 33,  47181 },
+				{ 34,  47187 },
+				{ 35,  47193 },
+				{ 36,  47109 },
+				{ 37,  47115 },
+				{ 38,  47275 },
+				{ 39,  47233 },
+				{ 40,  47239 },
+				{ 41,  47311 },
+				{ 42,  47317 },
+				{ 43,  47395 },
+				{ 44,  47401 },
+				{ 45,  47407 },
+				{ 46,  47065 },
+				{ 47,  47071 },
+				{ 48,  47077 },
+				{ 49,  47323 },
+				{ 50,  47329 },
+				{ 51,  47185 },
+				{ 52,  47191 },
+				{ 53,  47197 },
+				{ 54,  47113 },
+				{ 55,  47119 },
+			},
+		},
+		
+		{ -- UKHRupturan
+			name = "Rupturan the Broken",
+			npcID = 59961,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55120 }, -- Al'Kazeth, Claw of Ruptured Elements
+				{ 2,  55121 }, -- Bulwark of Enduring Earth
+				{ 3,  55122 }, -- Earthquake Leggings
+				{ 4,  55123 }, -- Loop of Hardened Slate
+				{ 5,  55124 }, -- Pure Jewel of Draenor
+				{ 6,  55125 }, -- Handwraps of Dead Winds
+				{ 7,  55126 }, -- Mantle of the Drifting Stars
+				{ 9,  41485 }, -- Pristine Ley Crystal
+				{ 16,  55487 }, -- Fractured Crown of Conquest
+				{ 17,  55488 }, -- Fractured Crown of Ascendancy
+				{ 19,  55482 }, -- Ephemeral Pendant
+				{ 20,  47270 },
+				{ 21,  47228 },
+				{ 22,  47234 },
+				{ 23,  47306 },
+				{ 24,  47312 },
+				{ 25,  47390 },
+				{ 26,  47396 },
+				{ 27,  47402 },
+				{ 28,  47060 },
+				{ 29,  47066 },
+				{ 30,  47072 },
+				{ 31,  47318 },
+				{ 32,  47324 },
+				{ 33,  47180 },
+				{ 34,  47186 },
+				{ 35,  47192 },
+				{ 36,  47108 },
+				{ 37,  47114 },
+				{ 38,  47275 },
+				{ 39,  47233 },
+				{ 40,  47239 },
+				{ 41,  47311 },
+				{ 42,  47317 },
+				{ 43,  47395 },
+				{ 44,  47401 },
+				{ 45,  47407 },
+				{ 46,  47065 },
+				{ 47,  47071 },
+				{ 48,  47077 },
+				{ 49,  47323 },
+				{ 50,  47329 },
+				{ 51,  47185 },
+				{ 52,  47191 },
+				{ 53,  47197 },
+				{ 54,  47113 },
+				{ 55,  47119 },
+			},
+		},
+		
+		{ -- UKHKruul
+			name = "Kruul",
+			npcID = 59991,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55127 }, -- Shar'tateth, the Shattered Edge
+				{ 2,  55129 }, -- Desecration
+				{ 3,  55128 }, -- Comet Signaller
+				{ 4,  55130 }, -- Wristwraps of Exiled Radiance
+				{ 5,  55131 }, -- Shieldrender Talisman
+				{ 6,  55132 }, -- Pendant of Purified Demon's Blood
+				{ 7,  55506 }, -- Worldbreaker Girdle
+				{ 8,  55510 }, -- Fragments of Aldrach
+				{ 9,  55511 }, -- Hellflame
+				{ 11,  41485 }, -- Pristine Ley Crystal
+				{ 16,  55489 }, -- Brutal Leggings of Conquest
+				{ 17,  55490 }, -- Brutal Leggings of Ascendancy
+				{ 19,  55482 }, -- Ephemeral Pendant
+				{ 20,  47273 },
+				{ 21,  47231 },
+				{ 22,  47237 },
+				{ 23,  47309 },
+				{ 24,  47315 },
+				{ 25,  47393 },
+				{ 26,  47399 },
+				{ 27,  47405 },
+				{ 28,  47063 },
+				{ 29,  47069 },
+				{ 30,  47075 },
+				{ 31,  47321 },
+				{ 32,  47327 },
+				{ 33,  47183 },
+				{ 34,  47189 },
+				{ 35,  47195 },
+				{ 36,  47111 },
+				{ 37,  47117 },
+				{ 38,  47275 },
+				{ 39,  47233 },
+				{ 40,  47239 },
+				{ 41,  47311 },
+				{ 42,  47317 },
+				{ 43,  47395 },
+				{ 44,  47401 },
+				{ 45,  47407 },
+				{ 46,  47065 },
+				{ 47,  47071 },
+				{ 48,  47077 },
+				{ 49,  47323 },
+				{ 50,  47329 },
+				{ 51,  47185 },
+				{ 52,  47191 },
+				{ 53,  47197 },
+				{ 54,  47113 },
+				{ 55,  47119 },
+			},
+		},
+		
+		{ -- UKHMephistroth
+			name = "Mephistroth",
+			npcID = 93333,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  55351 }, -- Turalyon's Hope
+				{ 2,  55353 }, -- Mephistroth's Cunning
+				{ 3,  55356 }, -- Netherwrought Bracers
+				{ 4,  55513 }, -- Tunic of Demonic Deception
+				{ 5,  55357 }, -- Sash of the Grand Betrayal
+				{ 6,  55512 }, -- Forgotten Hide Pauldrons
+				{ 7,  55352 }, -- Cloak of Rapid Regeneration
+				{ 8,  55354 }, -- Khadgar's Guidance
+				{ 9,  55355 }, -- Memory of the Last Guardian
+				{ 11,  55346 }, -- Rain of Spiders
+				{ 12,  55347 }, -- Thunderfall, Stormhammer of the Chief Thane
+				{ 13,  55348 }, -- Kirel'narak, the Death Sentence
+				{ 14,  55349 }, -- Nethraka, Wing of Oblivion
+				{ 15,  55350 }, -- Censer of Soulwarding
+				{ 16,  92082 }, -- Felforged Dreadhound
+				{ 17,  41485 }, -- Pristine Ley Crystal
+				{ 19,  55579 }, -- Heart of Mephistroth
+				{ 20,  55515 }, -- Felforged Nathrezan Veil
+				{ 21,  55516 }, -- Felforged Nathrezan Circlet
+				{ 22,  55517 }, -- Felforged Nathrezan Aureole
+				{ 24,  55491 }, -- Nathrezim Armor of Treachery
+				{ 25,  55492 }, -- Nathrezim Armor of Deceit
+				{ 27,  55482 }, -- Ephemeral Pendant
+				{ 29,  41447 }, -- Soul of the Dreadlord
+				{ 30,  47272 },
+				{ 31,  47230 },
+				{ 32,  47236 },
+				{ 33,  47308 },
+				{ 34,  47314 },
+				{ 35,  47392 },
+				{ 36,  47398 },
+				{ 37,  47404 },
+				{ 38,  47062 },
+				{ 39,  47068 },
+				{ 40,  47074 },
+				{ 41,  47320 },
+				{ 42,  47326 },
+				{ 43,  47182 },
+				{ 44,  47188 },
+				{ 45,  47194 },
+				{ 46,  47110 },
+				{ 47,  47116 },
+				{ 48,  47275 },
+				{ 49,  47233 },
+				{ 50,  47239 },
+				{ 51,  47311 },
+				{ 52,  47317 },
+				{ 53,  47395 },
+				{ 54,  47401 },
+				{ 55,  47407 },
+				{ 56,  47065 },
+				{ 57,  47071 },
+				{ 58,  47077 },
+				{ 59,  47323 },
+				{ 60,  47329 },
+				{ 61,  47185 },
+				{ 62,  47191 },
+				{ 63,  47197 },
+				{ 64,  47113 },
+				{ 65,  47119 },
+			},
+		},
+		
+		{ -- UKHTrash
+			name = "Trash Mobs",
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 1,  55275 }, -- Slivers of Nullification
+				{ 2,  55277 }, -- The End of All Ambitions
+				{ 3,  55278 }, -- Ques' Gauntlets of Precision
+				{ 4,  55280 }, -- Boots of Elemental Fury
+				{ 5,  55281 }, -- Gauntlets of Elemental Fury
+				{ 6,  55282 }, -- Boots of the Grand Crusader
+				{ 7,  55283 }, -- Gauntlets of the Grand Crusader
+				{ 8,  55284 }, -- Dragunovi's Sash of Dominion
+				{ 9,  55286 }, -- Ring of Holy Light
+				{ 10,  55508 }, -- Brand of Karazhan
+			},
+		},
+		
+{
 			name = "Corrupted Ashbringer",
 			npcID = 60064,
 			Level = 63,
@@ -362,24 +808,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 10, 41414 }, -- Anima of the Guardian (quest drop)
 			},
 		},
-		{
-			name = "Echo of Medivh",
-			npcID = 61958,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55094 }, -- Medivh's Hindsight
-				{ 3, 55107 }, -- Gloves of Leyline Convergence
-				{ 4, 55111 }, -- Eye of Dormant Corruption
-				{ 5, 55112 }, -- Pendant of Forgiven Mistakes
-				{ 6, 55108 }, -- Dreadslayer Shoulderblades
-				{ 7, 55109 }, -- Legwraps of Meticulous Planning
-				{ 8, 55110 }, -- Libram of the Eternal Tower
-				{ 9, 55276 }, -- Forgotten Raven's Mallet
-				{ 10, 41414 }, -- Anima of the Guardian (quest drop)
-			},
-		},
-		{
+		
+{
 			name = "Echo of Sargeras",
 			npcID = 60063,
 			Level = 63,
@@ -396,22 +826,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 10, 41414 }, -- Anima of the Guardian (quest drop)
 			},
 		},
-		{
-			name = "Keeper Gnarlmoon",
-			npcID = 61939,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 55078 }, -- Ley-attuned Choker
-				{ 2, 55081 }, -- Manadrenched Feather Slippers
-				{ 3, 55084 }, -- Torn Wings of Midnight
-				{ 4, 55285 }, -- Crite's Holy Hands
-				{ 5, 55079 }, -- Ravenkeeper's Frenzied Embrace
-				{ 6, 55080 }, -- Bloodmoon, Sickle of the Murderous Flight
-				{ 7, 55082 }, -- Idol of Laceration
-				{ 8, 55083 }, -- Crown of the Wildpack
-			},
-		},
-		{
+		
+{
 			name = "King",
 			npcID = 59967,
 			Level = 63,
@@ -431,138 +847,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 13, 55484 }, -- Ethereal Boots of Ascendancy
 			},
 		},
-		{
-			name = "Kruul",
-			npcID = 59991,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55511 }, -- Hellflame
-				{ 3, 55127 }, -- Shar'tateth, the Shattered Edge
-				{ 4, 55128 }, -- Comet Signaller
-				{ 5, 55129 }, -- Desecration
-				{ 6, 55130 }, -- Wristwraps of Exiled Radiance
-				{ 7, 55131 }, -- Shieldrender Talisman
-				{ 8, 55132 }, -- Pendant of Purified Demon's Blood
-				{ 9, 55506 }, -- Worldbreaker Girdle
-				{ 10, 55510 }, -- Fragments of Aldrach
-				{ 11, 55482 }, -- Ephemeral Pendant
-				{ 12, 55489 }, -- Brutal Leggings of Conquest
-				{ 13, 55490 }, -- Brutal Leggings of Ascendancy
-			},
-		},
-		{
-			name = "Ley-Watcher Incantagos",
-			npcID = 61946,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41403 }, -- Enchanted Amethyst
-				{ 2, 41485 }, -- Pristine Ley Crystal
-				{ 3, 55085 }, -- Magispark Leggings
-				{ 4, 55087 }, -- Jewel of Wild Magics
-				{ 5, 55090 }, -- Scaleshield of Azure Flight
-				{ 6, 55091 }, -- Loop of Infused Renewal
-				{ 7, 55086 }, -- Magehunter Belt
-				{ 8, 55089 }, -- Bands of the Surgebreaker
-				{ 9, 55099 }, -- Leysteel Legplates
-				{ 10, 55507 }, -- Choker of Terminal Arcanum
-				{ 11, 41373 }, -- Draconic Focus (quest drop)
-			},
-		},
-		{
-			name = "Mephistroth",
-			npcID = 93333,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55351 }, -- Turalyon's Hope
-				{ 3, 55352 }, -- Cloak of Rapid Regeneration
-				{ 4, 55353 }, -- Mephistroth's Cunning
-				{ 5, 55354 }, -- Khadgar's Guidance
-				{ 6, 55355 }, -- Memory of the Last Guardian
-				{ 7, 55356 }, -- Netherwrought Bracers
-				{ 8, 55357 }, -- Sash of the Grand Betrayal
-				{ 9, 55512 }, -- Forgotten Hide Pauldrons
-				{ 10, 55513 }, -- Tunic of Demonic Deception
-				{ 11, 55346 }, -- Rain of Spiders
-				{ 12, 55347 }, -- Thunderfall, Stormhammer of the Chief Thane
-				{ 13, 55348 }, -- Kirel'narak, the Death Sentence
-				{ 14, 55349 }, -- Nethraka, Wing of Oblivion
-				{ 15, 55350 }, -- Censer of Soulwarding
-				{ 16, 55482 }, -- Ephemeral Pendant
-				{ 17, 55491 }, -- Nathrezim Armor of Treachery
-				{ 18, 55492 }, -- Nathrezim Armor of Deceit
-				{ 19, 55579 }, -- Heart of Mephistroth
-				{ 20, 92082 }, -- Felforged Dreadhound
-				{ 21, 41447 }, -- Soul of the Dreadlord (quest drop)
-			},
-		},
-		{
-			name = "Rupturan the Broken",
-			npcID = 59961,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55120 }, -- Al'Kazeth, Claw of Ruptured Elements
-				{ 3, 55121 }, -- Bulwark of Enduring Earth
-				{ 4, 55122 }, -- Earthquake Leggings
-				{ 5, 55123 }, -- Loop of Hardened Slate
-				{ 6, 55124 }, -- Pure Jewel of Draenor
-				{ 7, 55125 }, -- Handwraps of Dead Winds
-				{ 8, 55126 }, -- Mantle of the Drifting Stars
-				{ 9, 55482 }, -- Ephemeral Pendant
-				{ 10, 55487 }, -- Fractured Crown of Conquest
-				{ 11, 55488 }, -- Fractured Crown of Ascendancy
-			},
-		},
-		{
-			name = "Sanv Tas'dal",
-			npcID = 59981,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 41485 }, -- Pristine Ley Crystal
-				{ 2, 55113 }, -- Dreadslayer Horns
-				{ 3, 55114 }, -- Totem of Broken Earth
-				{ 4, 55115 }, -- Riftcarver's Implement
-				{ 5, 55116 }, -- Raka'shishi, Spear of the Adrift Hunt
-				{ 6, 55117 }, -- Girdle of the Faded Primals
-				{ 7, 55118 }, -- Kum'isha's Tattered Drape
-				{ 8, 55119 }, -- Forgotten Hide Helm
-				{ 9, 55482 }, -- Ephemeral Pendant
-				{ 10, 55485 }, -- Shifting Mantle of Conquest
-				{ 11, 55486 }, -- Shifting Mantle of Ascendancy
-				{ 12, 69001 }, -- Tiny Warp Stalker
-			},
-		},
-		{
-			name = "Trash Mobs",
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1, 37006 }, -- Skitterweb Hatchling (4%)
-				{ 2, 51326 }, -- Scribbled Cooking Notes (1%)
-				{ 3, 55275 }, -- Slivers of Nullification (0.25%)
-				{ 4, 55278 }, -- Ques' Gauntlets of Precision (0.25%)
-				{ 5, 55281 }, -- Gauntlets of Elemental Fury (0.25%)
-				{ 6, 55282 }, -- Boots of the Grand Crusader (0.25%)
-				{ 7, 55283 }, -- Gauntlets of the Grand Crusader (0.25%)
-				{ 8, 55508 }, -- Brand of Karazhan (0.25%)
-				{ 9, 55277 }, -- The End of All Ambitions (0.25%)
-				{ 10, 55286 }, -- Ring of Holy Light (0.25%)
-				{ 11, 55280 }, -- Boots of Elemental Fury (0.25%)
-				{ 12, 55284 }, -- Dragunovi's Sash of Domination (0.25%)
-				{ 13, 61452 }, -- Skycleaver (0.15%)
-				{ 14, 61254 }, -- Reedmesh Belt (0.15%)
-				{ 15, 61280 }, -- Granitized Bracers (0.15%)
-				{ 16, 61288 }, -- Nightwoven Belt (0.15%)
-				{ 17, 61295 }, -- Dawnstone Bludgeon (0.15%)
-				{ 18, 61290 }, -- Zephyrian Girdle (0.15%)
-				{ 19, 13364 }, -- Fras Siabi's Advertisement (0.03%)
-				{ 20, 61177 }, -- Recipe: Potion of Quickness (0.03%)
-				{ 21, 61178 }, -- Plans: Thorium Spurs (0.03%)
-				{ 22, 61180 }, -- Formula: Enchant Cloak - Greater Arcane Resistance (0.03%)
-			},
-		},
-		{
+		
+{
 			name = "Quests (1 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -598,7 +884,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55487, [QUEST_EXTRA_ITTYPE] = 41578 }, -- Fractured Crown of Conquest (Helm of the Talon)
 			},
 		},
-		{
+		
+{
 			name = "Quests (2 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -634,7 +921,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 47394, [QUEST_EXTRA_ITTYPE] = 41582 }, -- Boots of the Talon (Boots of the Talon)
 			},
 		},
-		{
+		
+{
 			name = "Quests (3 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -670,7 +958,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55489, [QUEST_EXTRA_ITTYPE] = 41587 }, -- Brutal Leggings of Conquest (Nathrezim Pants)
 			},
 		},
-		{
+		
+{
 			name = "Quests (4 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -706,7 +995,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 47272, [QUEST_EXTRA_ITTYPE] = 41592 }, -- Chestguard of the Brotherhood (Chest of the Brotherhood)
 			},
 		},
-		{
+		
+{
 			name = "Quests (5 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -742,7 +1032,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 14342, [QUEST_EXTRA_ITTYPE] = 41598 }, -- Mooncloth (Robes of Pestilence)
 			},
 		},
-		{
+		
+{
 			name = "Quests (6 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -778,7 +1069,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55488, [QUEST_EXTRA_ITTYPE] = 41602 }, -- Fractured Crown of Ascendancy (Trickster Helm)
 			},
 		},
-		{
+		
+{
 			name = "Quests (7 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -814,7 +1106,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55488, [QUEST_EXTRA_ITTYPE] = 41608 }, -- Fractured Crown of Ascendancy (Ravenstalker Helm)
 			},
 		},
-		{
+		
+{
 			name = "Quests (8 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -850,7 +1143,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55488, [QUEST_EXTRA_ITTYPE] = 41614 }, -- Fractured Crown of Ascendancy (Stormhowl Helm)
 			},
 		},
-		{
+		
+{
 			name = "Quests (9 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -886,7 +1180,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 47184, [QUEST_EXTRA_ITTYPE] = 41618 }, -- Stormhowl Sabatons (Stormhowl Boots)
 			},
 		},
-		{
+		
+{
 			name = "Quests (10 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -922,7 +1217,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 55490, [QUEST_EXTRA_ITTYPE] = 41623 }, -- Brutal Leggings of Ascendancy (Legs of the Guardian)
 			},
 		},
-		{
+		
+{
 			name = "Quests (11 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -958,7 +1254,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 12360, [QUEST_EXTRA_ITTYPE] = 41628 }, -- Arcanite Bar (Lionheart Chest)
 			},
 		},
-		{
+		
+{
 			name = "Quests (12 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -994,7 +1291,8 @@ data["RC_TowerofKarazhan"] = {
 				{ 30, 20725, [QUEST_EXTRA_ITTYPE] = 41714 }, -- Nexus Crystal (The Solution Is Right Here)
 			},
 		},
-		{
+		
+{
 			name = "Quests (13 of 13)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1003,6 +1301,7 @@ data["RC_TowerofKarazhan"] = {
 				{ 3, 41485, [QUEST_EXTRA_ITTYPE] = 41714 }, -- Pristine Ley Crystal (The Solution Is Right Here)
 			},
 		},
+	
 	},
 }
 
@@ -1016,203 +1315,270 @@ data["RC_TimbermawHold"] = {
 	LevelRange = {63, 63, 63},
 	MaxPlayers = 20,
 	items = {
-		{
-			name = "Archdruid Kronn",
-			npcID = 62938,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 33084 }, -- Pristine Chromatic Scale
-				{ 2, 33264 }, -- Furbolg Medicine Footwraps
-				{ 3, 33265 }, -- Drape of Bestial Ferocity
-				{ 4, 33266 }, -- Archdruid's Protection
-				{ 5, 33267 }, -- Mantle of the Den Watcher
-				{ 6, 33268 }, -- Beacon of the Emerald Dream
-				{ 7, 33269 }, -- Signet of Screaming Nightmares
-				{ 8, 33270 }, -- Slumberweave Cloak
-				{ 9, 33333 }, -- Furbolg Medicine Wristwraps
-				{ 10, 33334 }, -- Timbermaw Protectors
-				{ 11, 33341 }, -- Pendant of Relentless Assault
-				{ 12, 33342 }, -- Legguards of the Den Watcher
-				{ 13, 33343 }, -- Earth Warder's Visage
-				{ 14, 33344 }, -- Moonblessed Bracers
-				{ 15, 33345 }, -- Treads of the Pathfinder
-				{ 16, 33346 }, -- Ursa's Rampage
-				{ 17, 42187 }, -- Formula: Enchant Cloak - Agility
-				{ 18, 42284 }, -- Formula: Timberheart Dreamcatcher
-				{ 19, 42285 }, -- Recipe: Mixologist Stone
-			},
-		},
-		{
-			name = "Chieftain Partath",
-			npcID = 62941,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 33271 }, -- Pendant of the Bountiful
-				{ 2, 33272 }, -- Earth Warder's Grasp
-				{ 3, 33273 }, -- Sash of the Pathfinder
-				{ 4, 33274 }, -- Moonblessed Spaulders
-				{ 5, 33275 }, -- Signet of Howling Nightmares
-				{ 6, 33276 }, -- Unity of the Timbermaw
-				{ 7, 33277 }, -- Will of the Chieftain
-				{ 8, 33278 }, -- Maw of Gluttony
-				{ 9, 33335 }, -- Ritualistic Headdress
-				{ 10, 41987 }, -- Crest of Heroism
-				{ 11, 42287 }, -- Plans: Ceremonial Furbolg Pendant
-				{ 12, 42288 }, -- Plans: Denwatcher
-			},
-		},
-		{
+		{ -- TMHKarrsh
 			name = "Karrsh the Sentinel",
 			npcID = 62934,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 33237 }, -- Timbermaw Defenders
-				{ 2, 33238 }, -- Karrsh's Memento
-				{ 3, 33239 }, -- Weaponmaster's Gauntlets
-				{ 4, 33240 }, -- Furbolg Medicine Handwraps
-				{ 5, 33241 }, -- Bramblehide Breastplate
-				{ 6, 33242 }, -- Claw of Reckless Abandon
-				{ 7, 33333 }, -- Furbolg Medicine Wristwraps
-				{ 8, 33334 }, -- Timbermaw Protectors
-				{ 9, 33341 }, -- Pendant of Relentless Assault
-				{ 10, 33342 }, -- Legguards of the Den Watcher
-				{ 11, 33343 }, -- Earth Warder's Visage
-				{ 12, 33344 }, -- Moonblessed Bracers
-				{ 13, 33345 }, -- Treads of the Pathfinder
-				{ 14, 33346 }, -- Ursa's Rampage
-				{ 15, 42170 }, -- Pendant of the Sentinel (quest drop)
+				{ 1,  33346 }, -- Ursa's Rampage
+				{ 2,  33345 }, -- Treads of the Pathfinder
+				{ 3,  33241 }, -- Bramblehide Breastplate
+				{ 4,  33242 }, -- Claw of Reckless Abandon
+				{ 5,  33237 }, -- Timbermaw Defenders
+				{ 6,  33238 }, -- Karrsh's Memento
+				{ 7,  33239 }, -- Weaponmaster's Gauntlets
+				{ 8,  33240 }, -- Furbolg Medicine Handwraps
+				{ 9,  33333 }, -- Furbolg Medicine Wristwraps
+				{ 10,  33334 }, -- Timbermaw Protectors
+				{ 11,  33341 }, -- Pendant of Relentless Assault
+				{ 12,  33342 }, -- Legguards of the Den Watcher
+				{ 13,  33343 }, -- Earth Warder's Visage
+				{ 14,  33344 }, -- Moonblessed Bracers
+				{ 16,  42170 }, -- Pendant of the Sentinel
 			},
 		},
-		{
-			name = "Ormanos the Cracked",
-			npcID = 62935,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 33091 }, -- Totem of Ancient Rites
-				{ 2, 33257 }, -- Stonebound Wristguards
-				{ 3, 33258 }, -- Visor of the Mending Cracks
-				{ 4, 33259 }, -- Ormanos' Hollow Finger
-				{ 5, 33260 }, -- Sliver of Corrupted Draenethyst
-				{ 6, 33261 }, -- Crown of Draenic Corruption
-				{ 7, 33262 }, -- Wall of Earthen Attunement
-				{ 8, 33263 }, -- Promised Salvation
-				{ 9, 33338 }, -- Ritualistic Gloves
-				{ 10, 41987 }, -- Crest of Heroism
-				{ 11, 42189 }, -- Formula: Enchant 2H Weapon - Nature Damage
-				{ 12, 42292 }, -- Plans: Crystalized Topaz Gemstone
-			},
-		},
-		{
-			name = "Peroth'arn",
-			npcID = 60686,
-			Level = 63,
-			[NORMAL_DIFF] = {
-				{ 1, 33306 }, -- Cloak of Unwavering Will
-				{ 2, 33307 }, -- Choker of Endless Insomnia
-				{ 3, 33308 }, -- Whispering Fragment of Aln
-				{ 4, 33310 }, -- Mantle of the Usurper
-				{ 5, 33311 }, -- Bindings of Relentless Wrath
-				{ 6, 33309 }, -- Var'adel, Twig of the Dreamfountain
-				{ 7, 33313 }, -- Vestments of Purgatorial Flames
-				{ 8, 33314 }, -- Eyes of the Sightless
-				{ 9, 33315 }, -- Girdle of Withered Spirits
-				{ 10, 33316 }, -- Kilt of Futile Sacrifices
-				{ 11, 33317 }, -- Royal Highborne Guardbelt
-				{ 12, 33312 }, -- The Herald of Nightmares
-				{ 13, 42295 }, -- Mass of Writhing Tentacles
-				{ 14, 42307 }, -- Runed Elementium Key
-			},
-		},
-		{
+		
+		{ -- TMHRotgrowl
 			name = "Rotgrowl",
 			npcID = 62936,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 135 }, -- Recipe: Honeycomb Delight
-				{ 2, 33243 }, -- Relentless Tracker's Wristguards
-				{ 3, 33244 }, -- Kodiak's Collar
-				{ 4, 33245 }, -- Tealeaf Waistwrap
-				{ 5, 33246 }, -- Twig of Untamed Magics
-				{ 6, 33247 }, -- Denrender, Hatchet of the Subterranean Hunter
-				{ 7, 33248 }, -- Fetish of the Endless Bond
-				{ 8, 33333 }, -- Furbolg Medicine Wristwraps
-				{ 9, 33334 }, -- Timbermaw Protectors
-				{ 10, 33341 }, -- Pendant of Relentless Assault
-				{ 11, 33342 }, -- Legguards of the Den Watcher
-				{ 12, 33343 }, -- Earth Warder's Visage
-				{ 13, 33344 }, -- Moonblessed Bracers
-				{ 14, 33345 }, -- Treads of the Pathfinder
-				{ 15, 33346 }, -- Ursa's Rampage
+				{ 1,  33346 }, -- Ursa's Rampage
+				{ 2,  33345 }, -- Treads of the Pathfinder
+				{ 3,  33247 }, -- Denrender, Hatchet of the Subterranean Hunter
+				{ 4,  33248 }, -- Fetish of the Endless Bond
+				{ 5,  33243 }, -- Relentless Tracker's Wristguards
+				{ 6,  33244 }, -- Kodiak's Collar
+				{ 7,  33245 }, -- Tealeaf Waistwrap
+				{ 8,  33246 }, -- Twig of Untamed Magics
+				{ 9,  33333 }, -- Furbolg Medicine Wristwraps
+				{ 10,  33334 }, -- Timbermaw Protectors
+				{ 11,  33341 }, -- Pendant of Relentless Assault
+				{ 12,  33342 }, -- Legguards of the Den Watcher
+				{ 13,  33343 }, -- Earth Warder's Visage
+				{ 14,  33344 }, -- Moonblessed Bracers
+				{ 16,  135 }, -- Recipe: Honeycomb Delight
 			},
 		},
-		{
+		
+		{ -- TMHLoktanag
+			name = "Loktanag the Vile",
+			[NORMAL_DIFF] = {
+				{ 1,  33253 }, -- Heart of Decay
+				{ 2,  33254 }, -- Shield of Wailing Souls
+				{ 3,  33255 }, -- Leggings of Pulsating Pustules
+				{ 4,  33256 }, -- Corrosion
+				{ 5,  33249 }, -- Asphyxiating Root
+				{ 6,  33250 }, -- Spore-laden Girdle
+				{ 7,  33251 }, -- Drape of Contagion
+				{ 8,  33252 }, -- Hazardous Environment Stompers
+				{ 10,  41987 }, -- Crest of Heroism
+				{ 12,  42289 }, -- Pattern: Deeproot Sash
+				{ 13,  42290 }, -- Pattern: Witherhide Gloves
+				{ 16,  33340 }, -- Ritualistic Boots
+				{ 17,  33385 },
+				{ 18,  33391 },
+				{ 19,  33397 },
+				{ 20,  33679 },
+				{ 21,  33403 },
+			},
+		},
+		{ -- TMHOrmanos
+			name = "Ormanos the Cracked",
+			npcID = 62935,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  33091 }, -- Totem of Ancient Rites
+				{ 2,  33261 }, -- Crown of Draenic Corruption
+				{ 3,  33262 }, -- Wall of Earthen Attunement
+				{ 4,  33263 }, -- Promised Salvation
+				{ 5,  33257 }, -- Stonebound Wristguards
+				{ 6,  33258 }, -- Visor of the Mending Cracks
+				{ 7,  33259 }, -- Ormanos' Hollow Finger
+				{ 8,  33260 }, -- Sliver of Corrupted Draenethyst
+				{ 10,  41987 }, -- Crest of Heroism
+				{ 12,  42189 }, -- Formula: Enchant 2H Weapon - Nature Damage
+				{ 13,  42292 }, -- Plans: Crystalized Topaz Gemstone
+				{ 16,  33338 }, -- Ritualistic Gloves
+				{ 17,  33383 },
+				{ 18,  33389 },
+				{ 19,  33395 },
+				{ 20,  33677 },
+				{ 21,  33401 },
+			},
+		},
+		
+		{ -- TMHPartath
+			name = "Chieftain Partath",
+			npcID = 62941,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  33275 }, -- Signet of Howling Nightmares
+				{ 2,  33276 }, -- Unity of the Timbermaw
+				{ 3,  33277 }, -- Will of the Chieftain
+				{ 4,  33278 }, -- Maw of Gluttony
+				{ 5,  33271 }, -- Pendant of the Bountiful
+				{ 6,  33272 }, -- Earth Warder's Grasp
+				{ 7,  33273 }, -- Sash of the Pathfinder
+				{ 8,  33274 }, -- Moonblessed Spaulders
+				{ 10,  41987 }, -- Crest of Heroism
+				{ 12,  42287 }, -- Plans: Ceremonial Furbolg Pendant
+				{ 13,  42288 }, -- Plans: Denwatcher
+				{ 16,  33335 }, -- Ritualistic Headdress
+				{ 17,  33380 },
+				{ 18,  33386 },
+				{ 19,  33392 },
+				{ 20,  33674 },
+				{ 21,  33398 },
+			},
+		},
+		
+		{ -- TMHKronn
+			name = "Archdruid Kronn",
+			npcID = 62938,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  33346 }, -- Ursa's Rampage
+				{ 2,  33345 }, -- Treads of the Pathfinder
+				{ 3,  33268 }, -- Beacon of the Emerald Dream
+				{ 4,  33269 }, -- Signet of Screaming Nightmares
+				{ 5,  33270 }, -- Slumberweave Cloak
+				{ 6,  33084 }, -- Pristine Chromatic Scale
+				{ 7,  33264 }, -- Furbolg Medicine Footwraps
+				{ 8,  33265 }, -- Drape of Bestial Ferocity
+				{ 9,  33266 }, -- Archdruid's Protection
+				{ 10,  33267 }, -- Mantle of the Den Watcher
+				{ 11,  33333 }, -- Furbolg Medicine Wristwraps
+				{ 12,  33334 }, -- Timbermaw Protectors
+				{ 13,  33341 }, -- Pendant of Relentless Assault
+				{ 14,  33342 }, -- Legguards of the Den Watcher
+				{ 15,  33343 }, -- Earth Warder's Visage
+				{ 16,  33344 }, -- Moonblessed Bracers
+				{ 18,  42187 }, -- Formula: Enchant Cloak - Agility
+				{ 19,  42284 }, -- Formula: Timberheart Dreamcatcher
+				{ 20,  42285 }, -- Recipe: Mixologist Stone
+			},
+		},
+		
+		{ -- TMHSelenaxx
 			name = "Selenaxx Foulheart",
 			npcID = 62940,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 33279 }, -- Pauldrons of Sinister Intent
-				{ 2, 33280 }, -- Treads of the Blighted Messenger
-				{ 3, 33281 }, -- Foulthorn Ring
-				{ 4, 33282 }, -- Fluctuating Rod
-				{ 5, 33283 }, -- Fang of the First Called
-				{ 6, 33284 }, -- Claw of the Befouler
-				{ 7, 33285 }, -- Recurve of the Last Stand
-				{ 8, 33286 }, -- Crystal Encrusted Girdle
-				{ 9, 33336 }, -- Ritualistic Mantle
-				{ 10, 41987 }, -- Crest of Heroism
-				{ 11, 42188 }, -- Formula: Enchant Cloak - Greater Shadow Resistance
-				{ 12, 42190 }, -- Formula: Enchant 2H Weapon - Shadow Damage
-				{ 13, 42224 }, -- Geode Shards (quest drop)
+				{ 1,  33283 }, -- Fang of the First Called
+				{ 2,  33284 }, -- Claw of the Befouler
+				{ 3,  33285 }, -- Recurve of the Last Stand
+				{ 4,  33286 }, -- Crystal Encrusted Girdle
+				{ 5,  33279 }, -- Pauldrons of Sinister Intent
+				{ 6,  33280 }, -- Treads of the Blighted Messenger
+				{ 7,  33281 }, -- Foulthorn Ring
+				{ 8,  33282 }, -- Fluctuating Rod
+				{ 10,  41987 }, -- Crest of Heroism
+				{ 11,  42224 }, -- Geode Shards
+				{ 13,  42188 }, -- Formula: Enchant Cloak - Greater Shadow Resistance
+				{ 14,  42190 }, -- Formula: Enchant 2H Weapon - Shadow Damage
+				{ 16,  33336 }, -- Ritualistic Mantle
+				{ 17,  33381 },
+				{ 18,  33387 },
+				{ 19,  33393 },
+				{ 20,  33675 },
+				{ 21,  33399 },
 			},
 		},
-		{
+		
+		{ -- TMHTrioch
 			name = "Trioch the Devourer",
 			npcID = 62946,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 33088 }, -- Libram of the Exorciser
-				{ 2, 33287 }, -- Hydrascale Seal
-				{ 3, 33288 }, -- Cloak of the Unfortunate
-				{ 4, 33289 }, -- Digested Slayer's Pauldrons
-				{ 5, 33290 }, -- Igniter's Scorchcloth
-				{ 6, 33291 }, -- Pysan's New Greatsword
-				{ 7, 33292 }, -- Elberetha's Scepter of Agitation
-				{ 8, 33293 }, -- Trifang Shredders
-				{ 9, 33339 }, -- Ritualistic Leggings
-				{ 10, 41987 }, -- Crest of Heroism
-				{ 11, 42291 }, -- Pattern: Timberclaw Bracers
+				{ 1,  33088 }, -- Libram of the Exorciser
+				{ 2,  33291 }, -- Pysan's New Greatsword
+				{ 3,  33292 }, -- Elberetha's Scepter of Agitation
+				{ 4,  33293 }, -- Trifang Shredders
+				{ 5,  33287 }, -- Hydrascale Seal
+				{ 6,  33288 }, -- Cloak of the Unfortunate
+				{ 7,  33289 }, -- Digested Slayer's Pauldrons
+				{ 8,  33290 }, -- Igniter's Scorchcloth
+				{ 10,  41987 }, -- Crest of Heroism
+				{ 12,  42291 }, -- Pattern: Timberclaw Bracers
+				{ 16,  33339 }, -- Ritualistic Leggings
+				{ 17,  33384 },
+				{ 18,  33390 },
+				{ 19,  33396 },
+				{ 20,  33678 },
+				{ 21,  33402 },
 			},
 		},
-		{
+		
+		{ -- TMHUrsol
 			name = "Ursol",
 			npcID = 62947,
 			Level = 63,
 			[NORMAL_DIFF] = {
-				{ 1, 33294 }, -- Droplet of Nordrassil
-				{ 2, 33295 }, -- Breastcage of Ironbark
-				{ 3, 33296 }, -- Shard of Dreams
-				{ 4, 33297 }, -- Dreamwind Threads
-				{ 5, 33298 }, -- Cuffs of the Enlightened
-				{ 6, 33299 }, -- Maw of Spewing Malignity
-				{ 7, 33300 }, -- Cenarius' Teachings
-				{ 8, 33301 }, -- Spaulders of Unresolved Regrets
-				{ 9, 33302 }, -- Forlorn Hope
-				{ 10, 33303 }, -- Gloves of Sudden Betrayal
-				{ 11, 33304 }, -- Ironweave Chaincloak
-				{ 12, 33305 }, -- Vor’ethil, the Broken Shadow
-				{ 13, 33337 }, -- Ritualistic Tunic
-				{ 14, 42177 }, -- Pendant of Dreams
-				{ 15, 58312 }, -- Glyph of the Tainted Wild God
+				{ 1,  33294 }, -- Droplet of Nordrassil
+				{ 2,  33295 }, -- Breastcage of Ironbark
+				{ 3,  33296 }, -- Shard of Dreams
+				{ 4,  33297 }, -- Dreamwind Threads
+				{ 5,  33298 }, -- Cuffs of the Enlightened
+				{ 6,  33299 }, -- Maw of Spewing Malignity
+				{ 7,  33300 }, -- Cenarius' Teachings
+				{ 8,  33301 }, -- Spaulders of Unresolved Regrets
+				{ 9,  33302 }, -- Forlorn Hope
+				{ 10,  33303 }, -- Gloves of Sudden Betrayal
+				{ 11,  33304 }, -- Ironweave Chaincloak
+				{ 12,  33305 }, -- Vor’ethil, the Broken Shadow
+				{ 13,  58312 }, -- Glyph of the Tainted Wild God
+				{ 16,  33337 }, -- Ritualistic Tunic
+				{ 18,  42177 }, -- Pendant of Dreams
+				{ 19,  42306 }, -- Corrupted Hide of Ursol
+				{ 20,  33382 },
+				{ 21,  33388 },
+				{ 22,  33394 },
+				{ 23,  33676 },
+				{ 24,  33400 },
+				{ 25,  33327 },
+				{ 26,  33328 },
+				{ 27,  33329 },
+				{ 28,  33324 },
+				{ 29,  33325 },
+				{ 30,  33326 },
 			},
 		},
-		{
+		
+		{ -- TMHPerotharn
+			name = "Peroth'arn",
+			npcID = 60686,
+			Level = 63,
+			[NORMAL_DIFF] = {
+				{ 1,  33306 }, -- Cloak of Unwavering Will
+				{ 2,  33307 }, -- Choker of Endless Insomnia
+				{ 3,  33308 }, -- Whispering Fragment of Aln
+				{ 4,  33309 }, -- Var'adel, Twig of the Dreamfountain
+				{ 5,  33310 }, -- Mantle of the Usurper
+				{ 6,  33311 }, -- Bindings of Relentless Wrath
+				{ 7,  33312 }, -- The Herald of Nightmares
+				{ 8,  33313 }, -- Vestments of Purgatorial Flames
+				{ 9,  33314 }, -- Eyes of the Sightless
+				{ 10,  33315 }, -- Girdle of Withered Spirits
+				{ 11,  33316 }, -- Kilt of Futile Sacrifices
+				{ 12,  33317 }, -- Royal Highborne Guardbelt
+				{ 16,  42295 }, -- Mass of Writhing Tentacles
+				{ 17,  42307 }, -- Runed Elementium Key
+				{ 18,  33332 },
+				{ 19,  33330 },
+				{ 20,  33331 },
+			},
+		},
+		
+{
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1, 42171 }, -- Withermaw Totem (1%)
 			},
 		},
-		{
+		
+{
 			name = "Quests (1 of 2)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1248,7 +1614,8 @@ data["RC_TimbermawHold"] = {
 				{ 30, 33388, [QUEST_EXTRA_ITTYPE] = 42025 }, -- Embrace of the Ursa (Embrace of Nature)
 			},
 		},
-		{
+		
+{
 			name = "Quests (2 of 2)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1272,6 +1639,7 @@ data["RC_TimbermawHold"] = {
 				{ 18, 33679, [QUEST_EXTRA_ITTYPE] = 42028 }, -- Path of the Deer (Path of Nature)
 			},
 		},
+	
 	},
 }
 
@@ -1284,99 +1652,109 @@ data["RC_StormwindVault"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {62, 62, 62},
 	items = {
-		{
+		{ -- SWVAszoshGrimflame
 			name = "Aszosh Grimflame",
 			npcID = 80853,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60504 }, -- Dreadskin Gloves
-				{ 3, 60418 }, -- Sealbreaker Staff
-				{ 4, 60419 }, -- Necrolyte's Visage
-				{ 5, 60425 }, -- Shadowguard Robe
-				{ 6, 60431 }, -- Almanac of Savagery
-				{ 7, 60434 }, -- Greaves of the Elite Guard
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  60504 }, -- Dreadskin Gloves
+				{ 2,  60418 }, -- Sealbreaker Staff
+				{ 3,  60419 }, -- Necrolyte's Visage
+				{ 4,  60425 }, -- Shadowguard Robe
+				{ 5,  60431 }, -- Almanac of Savagery
+				{ 6,  60434 }, -- Greaves of the Elite Guard
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
-			name = "Black Bride",
-			npcID = 80850,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60408 }, -- Crown of Lost Memories
-				{ 3, 60409 }, -- Banshee's Veil
-				{ 4, 60410 }, -- Willbreaker
-				{ 5, 60411 }, -- Boots of Crying Rivers
-				{ 6, 60436 }, -- Sightless Leather Hood
-				{ 7, 70226 }, -- Ancient Warfare Text
-				{ 8, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
-			name = "Damian",
-			npcID = 80854,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60421 }, -- Damien's Sorrow
-				{ 3, 60423 }, -- Bracers of Lost Souls
-				{ 4, 60427 }, -- Skullrattler
-				{ 5, 60433 }, -- Pauldrons of the Elite Guard
-				{ 6, 60500 }, -- Cloak of Atonement
-				{ 7, 60422 }, -- The Ripper
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41463 }, -- Pouch of Surgical Daggers (quest drop)
-				{ 10, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
+		
+		{ -- SWVThamGrarr
 			name = "Tham'Grarr",
 			npcID = 80852,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60502 }, -- Unstable Belt
-				{ 3, 60415 }, -- Ring of Twin Regeneration
-				{ 4, 60416 }, -- Skull of Grarr
-				{ 5, 60417 }, -- Skull of Tham
-				{ 6, 60424 }, -- Grellskin Gloves
-				{ 7, 60435 }, -- Sabatons of the Elite Guard
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  60502 }, -- Unstable Belt
+				{ 2,  60415 }, -- Ring of Twin Regeneration
+				{ 3,  60416 }, -- Skull of Grarr
+				{ 4,  60417 }, -- Skull of Tham
+				{ 5,  60424 }, -- Grellskin Gloves
+				{ 6,  60435 }, -- Sabatons of the Elite Guard
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- SWVBlackBride
+			name = "Black Bride",
+			npcID = 80850,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  60408 }, -- Crown of Lost Memories
+				{ 2,  60409 }, -- Banshee's Veil
+				{ 3,  60410 }, -- Willbreaker
+				{ 4,  60411 }, -- Boots of Crying Rivers
+				{ 5,  60436 }, -- Sightless Leather Hood
+				{ 7,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- SWVDamian
+			name = "Damian",
+			npcID = 80854,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  60421 }, -- Damien's Sorrow
+				{ 2,  60423 }, -- Bracers of Lost Souls
+				{ 3,  60427 }, -- Skullrattler
+				{ 4,  60433 }, -- Pauldrons of the Elite Guard
+				{ 5,  60500 }, -- Cloak of Atonement
+				{ 7,  60422 }, -- The Ripper
+				{ 9,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- SWVVolkanCruelblade
 			name = "Volkan Cruelblade",
 			npcID = 80851,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60412 }, -- Blackteeth Necklace
-				{ 3, 60413 }, -- The Cruel Blade
-				{ 4, 60414 }, -- Blademaster's Blindfold
-				{ 5, 60432 }, -- Gauntlets of the Elite Guard
-				{ 6, 60503 }, -- Leggings of Alacrity
-				{ 7, 70226 }, -- Ancient Warfare Text
-				{ 8, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  60412 }, -- Blackteeth Necklace
+				{ 2,  60413 }, -- The Cruel Blade
+				{ 3,  60414 }, -- Blademaster's Blindfold
+				{ 4,  60432 }, -- Gauntlets of the Elite Guard
+				{ 5,  60503 }, -- Leggings of Alacrity
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- SWVVaultArmoryEquipment
+			name = "Arc'tiras",
+			[NORMAL_DIFF] = {
+				{ 1,  40003 }, -- Vault's Defender
+				{ 2,  60505 }, -- Ring of the Elder Warden
+				{ 3,  60506 }, -- Vigilance
+				{ 4,  60501 }, -- Whip of Encouragement
+				{ 6,  60420 }, -- Amulet of Warding
+				{ 7,  60426 }, -- Guard-Captain's Chestplate
+				{ 8,  60429 }, -- Arcanite Shackles
+				{ 9,  60430 }, -- Runewarder's Boots
+				{ 11,  83570 }, -- Technique: Die by the Sword
+				{ 13,  51217 }, -- Fashion Coin
+			},
+		},
+		{ -- SWVTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 61594 }, -- Magus Blade (0.02%)
-				{ 2, 61593 }, -- Shadow Silk Cloak (0.02%)
-				{ 3, 61563 }, -- Grimoire of Grells (0.02%)
-				{ 4, 61590 }, -- Helmet of the Elite Guard (0.02%)
-				{ 5, 61591 }, -- Leggings of the Elite Guard (0.02%)
-				{ 6, 61592 }, -- Arcanic Bracers (0.02%)
-				{ 7, 61595 }, -- Sharpened Iron Bar (0.02%)
+				{ 1,  61592 }, -- Arcanic Bracers
+				{ 2,  61590 }, -- Helmet of the Elite Guard
+				{ 3,  61591 }, -- Leggings of the Elite Guard
+				{ 4,  61593 }, -- Shadow Silk Cloak
+				{ 6,  61563 }, -- Grimoire of Grells
+				{ 7,  61594 }, -- Magus Blade
+				{ 8,  61595 }, -- Sharpened Iron Bar
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1394,6 +1772,7 @@ data["RC_StormwindVault"] = {
 				{ 12, 41463, [QUEST_EXTRA_ITTYPE] = 41550 }, -- Pouch of Surgical Daggers (The Ripper)
 			},
 		},
+	
 	},
 }
 
@@ -1406,145 +1785,145 @@ data["RC_TheBlackMorass"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {62, 62, 62},
 	items = {
-		{
-			name = "Antnormi",
-			npcID = 65125,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 47413 }, -- Recipe: Concoction of the Arcane Giant
-				{ 2, 47415 }, -- Recipe: Concoction of the Dreamwater
-				{ 3, 50203 }, -- Corrupted Sand
-				{ 4, 50427 }, -- Time-blackened Chestpiece
-				{ 5, 61053 }, -- Timeloop Headguard
-				{ 6, 61046 }, -- Shadowreaper
-				{ 7, 50429 }, -- Spear of the Endless Hunt
-				{ 8, 61037 }, -- Breastplate of the Lost Champion
-				{ 9, 51217 }, -- Fashion Coin
-				{ 10, 61014 }, -- Temporal Anomaly
-				{ 11, 61031 }, -- Riftweaver
-				{ 12, 61027 }, -- Epaulets of the Forgotten Past
-				{ 13, 61040 }, -- Gloves of the Unknown
-				{ 14, 61043 }, -- Eye of the Abyss
-				{ 15, 70226 }, -- Ancient Warfare Text
-				{ 16, 6708 }, -- _ (quest drop)
-				{ 17, 41700 }, -- Lunar Token (quest drop)
-				{ 18, 41985 }, -- Crest of Valor (quest drop)
-				{ 19, 51044 }, -- Antnormi's Head (quest drop)
-			},
-		},
-		{
+		{ -- COTBMChronar
 			name = "Chronar",
 			npcID = 65113,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 50203 }, -- Corrupted Sand
-				{ 2, 61016 }, -- Time-Lost Claymore
-				{ 3, 61018 }, -- Cloak of Elemental Warding
-				{ 4, 61019 }, -- Wand of the Eclipse
-				{ 5, 61036 }, -- Boots of the Riftwalker
-				{ 6, 61047 }, -- Monolith Headguard
-				{ 7, 61048 }, -- Girdle of Distant Stars
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41458 }, -- Time-Worn Spear (quest drop)
-				{ 10, 41985 }, -- Crest of Valor (quest drop)
-				{ 11, 60496 }, -- Head of Chronar (quest drop)
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  61016 }, -- Time-Lost Claymore
+				{ 4,  61018 }, -- Cloak of Elemental Warding
+				{ 5,  61019 }, -- Wand of the Eclipse
+				{ 6,  61036 }, -- Boots of the Riftwalker
+				{ 7,  61047 }, -- Monolith Headguard
+				{ 8,  61048 }, -- Girdle of Distant Stars
+				{ 10,  60496 }, -- Head of Chronar
 			},
 		},
-		{
-			name = "Drifting Avatar of Sand",
-			npcID = 61316,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 50203 }, -- Corrupted Sand
-				{ 2, 61015 }, -- Hollowbone Choker
-				{ 3, 61024 }, -- Greaves of the Elusive
-				{ 4, 61033 }, -- Nightwind Leggings
-				{ 5, 61038 }, -- Pauldrons of the Timeless
-				{ 6, 61042 }, -- Stormfist
-				{ 7, 61044 }, -- Gavel of the Northwind
-				{ 8, 61057 }, -- Arcanic Gloves
-				{ 9, 61020 }, -- Lodestone
-				{ 10, 70226 }, -- Ancient Warfare Text
-				{ 11, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
+		
+		{ -- COTBMEpidamu
 			name = "Epidamu",
 			npcID = 61575,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 50203 }, -- Corrupted Sand
-				{ 2, 50431 }, -- Extremely Well Crafted Cuffs
-				{ 3, 61032 }, -- Band of Infinite Possibilities
-				{ 4, 61041 }, -- Imbued Planar Belt
-				{ 5, 61045 }, -- Nexus Shoulderpads
-				{ 6, 61055 }, -- Tome of Riftmancy
-				{ 7, 61056 }, -- Arcanoweave Boots
-				{ 8, 61698 }, -- Totem of the Calming River
-				{ 9, 61700 }, -- Fabric of Time
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  50431 }, -- Extremely Well Crafted Cuffs
+				{ 4,  61032 }, -- Band of Infinite Possibilities
+				{ 5,  61041 }, -- Imbued Planar Belt
+				{ 6,  61045 }, -- Nexus Shoulderpads
+				{ 7,  61055 }, -- Tome of Riftmancy
+				{ 8,  61056 }, -- Arcanoweave Boots
+				{ 9,  61700 }, -- Fabric of Time
+				{ 10,  61698 }, -- Totem of the Calming River
 			},
 		},
-		{
-			name = "Mossheart",
-			npcID = 65124,
+		
+		{ -- COTBMDriftingAvatar
+			name = "Drifting Avatar of Sand",
+			npcID = 61316,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 50203 }, -- Corrupted Sand
-				{ 2, 61050 }, -- Gauntlets of the Bogbeast
-				{ 3, 61051 }, -- Blackthorn Band
-				{ 4, 61059 }, -- Mossheart's Heart
-				{ 5, 61060 }, -- Thornweave Mask
-				{ 6, 61061 }, -- Regenerating Robe
-				{ 7, 61062 }, -- Corroded Plate Belt
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  61015 }, -- Hollowbone Choker
+				{ 4,  61024 }, -- Greaves of the Elusive
+				{ 5,  61033 }, -- Nightwind Leggings
+				{ 6,  61038 }, -- Pauldrons of the Timeless
+				{ 7,  61042 }, -- Stormfist
+				{ 8,  61044 }, -- Gavel of the Northwind
+				{ 9,  61057 }, -- Arcanic Gloves
+				{ 11,  61020 }, -- Lodestone
 			},
 		},
-		{
-			name = "Rotmaw",
-			npcID = 65122,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 61023 }, -- Breastplate of the Wild Hunt
-				{ 2, 61025 }, -- Pyreflame Lantern
-				{ 3, 61029 }, -- Crocolisk Tooth Necklace
-				{ 4, 61030 }, -- The Murkfisher
-				{ 5, 61034 }, -- Band of the Marsh Bog
-				{ 6, 61063 }, -- Rotmaw's Tooth
-				{ 7, 61699 }, -- Idol of Savagery
-				{ 8, 61701 }, -- Wraps of the Transmogrified
-				{ 9, 50203 }, -- Corrupted Sand
-				{ 10, 70226 }, -- Ancient Warfare Text
-				{ 11, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
+		
+		{ -- COTBMTimeLordEpochronos
 			name = "Time-Lord Epochronos",
 			npcID = 65116,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 50203 }, -- Corrupted Sand
-				{ 2, 50428 }, -- Ancient Clutch
-				{ 3, 50430 }, -- Magic-infused Cloak
-				{ 4, 61017 }, -- Shoulderguards of the Defiler
-				{ 5, 61021 }, -- Shadowshifter Armguards
-				{ 6, 61022 }, -- Dagger of the Currents
-				{ 7, 61028 }, -- Bulwark of the Crimson Guard
-				{ 8, 61054 }, -- Azurite Legguards
-				{ 9, 61058 }, -- Leggings of the Nullifier
-				{ 10, 61049 }, -- Chronobreaker
-				{ 11, 70226 }, -- Ancient Warfare Text
-				{ 12, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  50428 }, -- Ancient Clutch
+				{ 4,  50430 }, -- Magic-infused Cloak
+				{ 5,  61017 }, -- Shoulderguards of the Defiler
+				{ 6,  61021 }, -- Shadowshifter Armguards
+				{ 7,  61028 }, -- Bulwark of the Crimson Guard
+				{ 8,  61054 }, -- Azurite Legguards
+				{ 9,  61058 }, -- Leggings of the Nullifier
+				{ 10,  61022 }, -- Dagger of the Currents
+				{ 12,  61049 }, -- Chronobreaker
 			},
 		},
-		{
+		
+		{ -- COTBMMossheart
+			name = "Mossheart",
+			npcID = 65124,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  61050 }, -- Gauntlets of the Bogbeast
+				{ 4,  61051 }, -- Blackthorn Band
+				{ 5,  61059 }, -- Mossheart's Heart
+				{ 6,  61060 }, -- Thornweave Mask
+				{ 7,  61061 }, -- Regenerating Robe
+				{ 8,  61062 }, -- Corroded Plate Belt
+			},
+		},
+		
+		{ -- COTBMRotmaw
+			name = "Rotmaw",
+			npcID = 65122,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  61023 }, -- Breastplate of the Wild Hunt
+				{ 4,  61025 }, -- Pyreflame Lantern
+				{ 5,  61029 }, -- Crocolisk Tooth Necklace
+				{ 6,  61030 }, -- The Murkfisher
+				{ 7,  61034 }, -- Band of the Marsh Bog
+				{ 8,  61063 }, -- Rotmaw's Tooth
+				{ 9,  61699 }, -- Idol of Savagery
+				{ 10,  61701 }, -- Wraps of the Transmogrified
+			},
+		},
+		
+		{ -- COTBMAntnormi
+			name = "Antnormi",
+			npcID = 65125,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  50427 }, -- Time-blackened Chestpiece
+				{ 4,  61053 }, -- Timeloop Headguard
+				{ 6,  61046 }, -- Shadowreaper
+				{ 7,  50429 }, -- Spear of the Endless Hunt
+				{ 8,  61037 }, -- Breastplate of the Lost Champion
+				{ 10,  61031 }, -- Riftweaver
+				{ 11,  61027 }, -- Epaulets of the Forgotten Past
+				{ 12,  61040 }, -- Gloves of the Unknown
+				{ 14,  61014 }, -- Temporal Anomaly
+				{ 15,  61043 }, -- Eye of the Abyss
+				{ 16,  51044 }, -- Antnormi's Head
+				{ 18,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- COTTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 54003 }, -- Infinite Frog (0.03%)
+				{ 1,  50203 }, -- Corrupted Sand
+				{ 3,  61564 }, -- Chromie's Broken Pocket Watch
+				{ 4,  61565 }, -- Crochide Wrists
+				{ 5,  61571 }, -- Leeching Fang
+				{ 6,  61570 }, -- Old Champion's Helmet
+				{ 7,  61568 }, -- Overcharged Belt
+				{ 8,  61569 }, -- Time Frozen Bow
+				{ 9,  61567 }, -- Timewarper's Staff
+				{ 10,  61566 }, -- Windchanneler
+				{ 12,  54003 }, -- Infinite Frog
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1562,6 +1941,7 @@ data["RC_TheBlackMorass"] = {
 				{ 12, 82953, [QUEST_EXTRA_ITTYPE] = 80605 }, -- X-54 Guardian Ocular Implants (The First Opening of The Dark Portal)
 			},
 		},
+	
 	},
 }
 
@@ -1574,134 +1954,159 @@ data["RC_KarazhanCrypt"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {61, 61, 62},
 	items = {
-		{
-			name = "Alarus",
-			npcID = 91928,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 70226 }, -- Ancient Warfare Text
-				{ 3, 83464 }, -- Mantle of Twisted Damnation
-				{ 4, 83465 }, -- Shroud of Haunted Torment
-				{ 5, 83466 }, -- Baneforged Leggings
-				{ 6, 83467 }, -- Cryptwatcher's Call
-				{ 7, 83468 }, -- Corpsekeeper's Charge
-				{ 8, 83469 }, -- Cryptstone Circlet
-				{ 9, 83470 }, -- Wraithscale Leggings
-				{ 10, 83471 }, -- Staff of Alarus
-				{ 11, 83472 }, -- Cover of the Necromancer
-				{ 12, 83571 }, -- Codex: Shadow Mend
-				{ 13, 6708 }, -- _ (quest drop)
-				{ 14, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
-			name = "Archlich Enkhraz",
-			npcID = 91916,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 70226 }, -- Ancient Warfare Text
-				{ 3, 80010 }, -- Midnight
-				{ 4, 83453 }, -- Tome of Shivering Secrets
-				{ 5, 83454 }, -- Deathrune Leggings
-				{ 6, 83455 }, -- Frostchain Greaves
-				{ 7, 83456 }, -- Shroud of the Archlich
-				{ 8, 83457 }, -- Glacier Pendant
-				{ 9, 83452 }, -- Windbreaker
-				{ 10, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
-			name = "Corpsemuncher",
-			npcID = 91917,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 70057 }, -- Crown of Eternal Sacrifice
-				{ 3, 83459 }, -- Consumer Shackles
-				{ 4, 83460 }, -- Deepearth Signet
-				{ 5, 83461 }, -- Cryptkeeper's Pike
-				{ 6, 83462 }, -- Cadaverlink Vest
-				{ 7, 83463 }, -- Rotworm Grips
-				{ 8, 83458 }, -- Wormheart
-				{ 9, 70226 }, -- Ancient Warfare Text
-				{ 10, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
-			name = "Hivaxxis",
-			npcID = 91929,
-			Level = 62,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 70226 }, -- Ancient Warfare Text
-				{ 3, 83447 }, -- Clutch of Hivaxxis
-				{ 4, 83448 }, -- Amice of the Webweaver
-				{ 5, 83449 }, -- Darksoul Band
-				{ 6, 83450 }, -- Soul of the Spider
-				{ 7, 83451 }, -- Cowl of Mivax
-				{ 8, 83446 }, -- Venom's Touch
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
-			},
-		},
-		{
+		{ -- KCMarrowspike
 			name = "Marrowspike",
 			npcID = 91920,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 70226 }, -- Ancient Warfare Text
-				{ 3, 83441 }, -- Splintercage Breastplate
-				{ 4, 83442 }, -- Miasma Walkers
-				{ 5, 83443 }, -- The Crown of Shattering
-				{ 6, 83444 }, -- Bonewall
-				{ 7, 83445 }, -- Marrowclaw Knuckles
-				{ 8, 83440 }, -- Boneshatter Maul
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  83441 }, -- Splintercage Breastplate
+				{ 2,  83442 }, -- Miasma Walkers
+				{ 3,  83443 }, -- The Crown of Shattering
+				{ 4,  83444 }, -- Bonewall
+				{ 5,  83445 }, -- Marrowclaw Knuckles
+				{ 6,  83440 }, -- Boneshatter Maul
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
-			name = "Commander Andreon",
-			npcID = 91919,
-			Level = 61,
+		
+		{ -- KCHivaxxis
+			name = "Hivaxxis",
+			npcID = 91929,
+			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 14047 }, -- Runecloth
-				{ 2, 7972 }, -- Ichor of Undeath
-				{ 3, 8948 }, -- Dried King Bolete
-				{ 4, 12808 }, -- Essence of Undeath
-				{ 5, 8766 }, -- Morning Glory Dew
-				{ 6, 13446 }, -- Major Healing Potion
-				{ 7, 13444 }, -- Major Mana Potion
-				{ 8, 10306 }, -- Scroll of Spirit IV
-				{ 9, 50188 }, -- Deathforge Belt
-				{ 10, 50189 }, -- Ring of Authority
-				{ 11, 50190 }, -- Boots of the Holy Mentor
-				{ 12, 50191 }, -- Frostchain Gauntlets
-				{ 13, 50192 }, -- Band of Arcane Dampening
-				{ 14, 50193 }, -- Gravewalker Pauldrons
-				{ 15, 51217 }, -- Fashion Coin
-				{ 16, 70226 }, -- Ancient Warfare Text
-				{ 17, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  83447 }, -- Clutch of Hivaxxis
+				{ 2,  83448 }, -- Amice of the Webweaver
+				{ 3,  83449 }, -- Darksoul Band
+				{ 4,  83450 }, -- Soul of the Spider
+				{ 5,  83451 }, -- Cowl of Mivax
+				{ 6,  83446 }, -- Venom's Touch
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- KCCorpsemuncher
+			name = "Corpsemuncher",
+			npcID = 91917,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  70057 }, -- Crown of Eternal Sacrifice
+				{ 2,  83459 }, -- Consumer Shackles
+				{ 3,  83460 }, -- Deepearth Signet
+				{ 4,  83461 }, -- Cryptkeeper's Pike
+				{ 5,  83462 }, -- Cadaverlink Vest
+				{ 6,  83463 }, -- Rotworm Grips
+				{ 7,  83458 }, -- Wormheart
+				{ 9,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- KCGuardCaptainGort
 			name = "Guard Captain Gort",
 			npcID = 92935,
 			Level = 62,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60792 }, -- Pauldrons of Elusiveness
-				{ 3, 60793 }, -- Signet of Expertise
-				{ 4, 60794 }, -- Battle Bishop's Robe
-				{ 5, 60795 }, -- Naturalist Wristbands
-				{ 6, 60790 }, -- Memento of the Lost
-				{ 7, 60791 }, -- Skullcrushing Gauntlets
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  60792 }, -- Pauldrons of Elusiveness
+				{ 2,  60793 }, -- Signet of Expertise
+				{ 3,  60794 }, -- Battle Bishop's Robe
+				{ 4,  60795 }, -- Naturalist Wristbands
+				{ 5,  60790 }, -- Memento of the Lost
+				{ 6,  60791 }, -- Skullcrushing Gauntlets
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- KCArchlichEnkhraz
+			name = "Archlich Enkhraz",
+			npcID = 91916,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  83453 }, -- Tome of Shivering Secrets
+				{ 2,  83454 }, -- Deathrune Leggings
+				{ 3,  83455 }, -- Frostchain Greaves
+				{ 4,  83456 }, -- Shroud of the Archlich
+				{ 5,  83457 }, -- Glacier Pendant
+				{ 6,  83452 }, -- Windbreaker
+				{ 8,  80010 }, -- Midnight
+				{ 10,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- KCCommanderAndreon
+			name = "Commander Andreon",
+			npcID = 91919,
+			Level = 61,
+			[NORMAL_DIFF] = {
+				{ 1,  50188 }, -- Deathforge Belt
+				{ 2,  50189 }, -- Ring of Authority
+				{ 3,  50190 }, -- Boots of the Holy Mentor
+				{ 4,  50191 }, -- Frostchain Gauntlets
+				{ 5,  50192 }, -- Band of Arcane Dampening
+				{ 6,  50193 }, -- Gravewalker Pauldrons
+				{ 8,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- KCAlarus
+			name = "Alarus",
+			npcID = 91928,
+			Level = 62,
+			[NORMAL_DIFF] = {
+				{ 1,  83465 }, -- Shroud of Haunted Torment
+				{ 2,  83466 }, -- Baneforged Leggings
+				{ 3,  83467 }, -- Cryptwatcher's Call
+				{ 4,  83468 }, -- Corpsekeeper's Charge
+				{ 6,  83469 }, -- Cryptstone Circlet
+				{ 7,  83470 }, -- Wraithscale Leggings
+				{ 8,  83471 }, -- Staff of Alarus
+				{ 9,  83472 }, -- Cover of the Necromancer
+				{ 11,  83464 }, -- Mantle of Twisted Damnation
+				{ 13,  83571 }, -- Codex: Shadow Mend
+				{ 15,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- KCTreasure
+			name = "Half-Buried Treasure Chest",
+			[NORMAL_DIFF] = {
+				{ 1,  5823 }, -- Poisonous Mushroom
+				{ 2,  11938 }, -- Sack of Gems
+				{ 3,  13456 }, -- Greater Frost Protection Potion
+				{ 4,  60799 }, -- Gauntlets of the Lost Crusader
+				{ 5,  60800 }, -- Femur Club
+				{ 6,  60801 }, -- Tome of Dark Powers
+				{ 7,  60802 }, -- Shawl of the Forgotten
+				{ 8,  60796 }, -- Blade of Rotting
+				{ 9,  60797 }, -- Rotskin Leggings
+				{ 10,  60798 }, -- Loop of the Forgotten
+			},
+		},
+		{ -- KCTrash
+			name = "Trash Mobs",
+			[NORMAL_DIFF] = {
+				{ 1,  60803 }, -- Claw of Darkness
+				{ 2,  60804 }, -- Shade of Reminisce
+				{ 3,  60805 }, -- Clutch of the Damned
+				{ 4,  60806 }, -- Coldheart Icicle
+				{ 5,  60807 }, -- Grave Robber's Treads
+				{ 6,  60808 }, -- Bone Fracture
+				{ 7,  60809 }, -- Remains of the Lost
+				{ 8,  18742 }, -- Stratholme Militia Shoulderguard
+				{ 9,  18743 }, -- Gracious Cape
+				{ 10,  17061 }, -- Juno's Shadow
+				{ 11,  18741 }, -- Morlune's Bracer
+				{ 12,  18744 }, -- Plaguebat Fur Gloves
+				{ 13,  18745 }, -- Sacred Cloth Leggings
+				{ 14,  18736 }, -- Plaguehound Leggings
+				{ 15,  18698 }, -- Tattered Leather Hood
+				{ 16,  18699 }, -- Icy Tomb Spaulders
+				{ 17,  14536 }, -- Bonebrace Hauberk
+				{ 18,  18700 }, -- Malefic Bracers
+				{ 19,  18702 }, -- Belt of the Ordained
+				{ 20,  18697 }, -- Coldstone Slippers
+				{ 21,  18701 }, -- Innervating Band
+			},
+		},
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1709,6 +2114,7 @@ data["RC_KarazhanCrypt"] = {
 				{ 2, 92045, [QUEST_EXTRA_ITTYPE] = 41374 }, -- Recipe: Empowering Herbal Salad (No Honor Among Chefs)
 			},
 		},
+	
 	},
 }
 
@@ -1721,83 +2127,91 @@ data["RC_CrescentGrove"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {34, 34, 38},
 	items = {
-		{
+		{ -- TCGGrovetenderEngryss
 			name = "Grovetender Engryss",
 			npcID = 92107,
 			Level = 34,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 83220 }, -- Groveweald Tribal Necklace
-				{ 3, 83221 }, -- Thornroot Maul
-				{ 4, 83222 }, -- Groveweald Elder Cuffs
-				{ 5, 83223 }, -- Furbolg Battle Grips
-				{ 6, 83224 }, -- Horn of Engryss
-				{ 7, 60176 }, -- Groveweald Badge (quest drop)
+				{ 1,  83220 }, -- Groveweald Tribal Necklace
+				{ 2,  83221 }, -- Thornroot Maul
+				{ 3,  83222 }, -- Groveweald Elder Cuffs
+				{ 4,  83223 }, -- Furbolg Battle Grips
+				{ 6,  83224 }, -- Horn of Engryss
+				{ 8,  60176 }, -- Groveweald Badge
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- TCGKeeperRanathos
 			name = "Keeper Ranathos",
 			npcID = 92109,
 			Level = 35,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 83225 }, -- Bow of the Grove
-				{ 3, 83226 }, -- Bands of Ranathos
-				{ 4, 83227 }, -- Glademender's Robes
-				{ 5, 83228 }, -- Treads of the Keeper
-				{ 6, 83229 }, -- Circlet of Cenarius
+				{ 1,  83225 }, -- Bow of the Grove
+				{ 2,  83227 }, -- Glademender's Robes
+				{ 3,  83226 }, -- Bands of Ranathos
+				{ 4,  83228 }, -- Treads of the Keeper
+				{ 6,  83229 }, -- Circlet of Cenarius
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- TCGHighPriestessAlathea
 			name = "High Priestess A'lathea",
 			npcID = 92108,
 			Level = 36,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 83208 }, -- Circlet of the Crescent Moon
-				{ 3, 83209 }, -- Sentinel's Moonslicer
-				{ 4, 83211 }, -- Moontouched Shoulders
-				{ 5, 83210 }, -- Crescent Sigil
-				{ 6, 41301 }, -- A'lathea's Vow To Elune (quest drop)
+				{ 1,  83208 }, -- Circlet of the Crescent Moon
+				{ 2,  83209 }, -- Sentinel's Moonslicer
+				{ 3,  83211 }, -- Moontouched Shoulders
+				{ 5,  83210 }, -- Crescent Sigil
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- TCGFenektistheDeceiver
 			name = "Fenektis the Deceiver",
 			npcID = 92111,
 			Level = 37,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 83212 }, -- Felflame Shard
-				{ 3, 83213 }, -- Trickster's Wraps
-				{ 4, 83214 }, -- Betrayer
-				{ 5, 83215 }, -- Blackflame Wand
+				{ 1,  83212 }, -- Felflame Shard
+				{ 2,  83213 }, -- Trickster's Wraps
+				{ 3,  83214 }, -- Betrayer
+				{ 4,  83215 }, -- Blackflame Wand
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- TCGMasterRaxxieth
 			name = "Master Raxxieth",
 			npcID = 92110,
 			Level = 38,
 			[NORMAL_DIFF] = {
-				{ 1, 60258 }, -- Crown of Corruption
-				{ 2, 51217 }, -- Fashion Coin
-				{ 3, 83216 }, -- Blood-Spattered Helm
-				{ 4, 83217 }, -- Ring of Demonic Fury
-				{ 5, 83218 }, -- Shadowthread Cloak
-				{ 6, 83219 }, -- Slayer's Edge
-				{ 7, 6707 }, -- _ (quest drop)
+				{ 1,  60258 }, -- Crown of Corruption
+				{ 3,  83216 }, -- Bloodforged Helm
+				{ 4,  83217 }, -- Ring of Demonic Fury
+				{ 5,  83218 }, -- Shadowthread Cloak
+				{ 6,  83219 }, -- Slayer's Edge
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- TCGTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 83230 }, -- Warden's Vest (33.3%)
-				{ 2, 83232 }, -- Thornstrand Sash (33.3%)
-				{ 3, 83231 }, -- Crescent Grove Staff (33.3%)
-				{ 4, 60446 }, -- Groveweald Mark (10%)
+				{ 1,  83203 }, -- Lifeflow Necklace
+				{ 2,  83204 }, -- Canopy Cloak
+				{ 3,  83207 }, -- Feymist Robe
+				{ 4,  83201 }, -- Grizzlehide Brawlers
+				{ 5,  83206 }, -- Living Moss Gauntlets
+				{ 6,  83202 }, -- Grizzlehide Belt
+				{ 7,  83200 }, -- Verdant Cane
+				{ 8,  83205 }, -- Thornwood Claw
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1816,6 +2230,7 @@ data["RC_CrescentGrove"] = {
 				{ 13, 60472, [QUEST_EXTRA_ITTYPE] = 40326 }, -- Kalanar's Mallet (Kalanar's Mallet)
 			},
 		},
+	
 	},
 }
 
@@ -1828,100 +2243,103 @@ data["RC_HateforgeQuarry"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {52, 52, 57},
 	items = {
-		{
-			name = "Corrosis",
-			npcID = 60829,
-			Level = 52,
-			[NORMAL_DIFF] = {
-				{ 1, 80670 }, -- Sludge-drenched Sabatons
-				{ 2, 80671 }, -- Toxic Ripper
-				{ 3, 80672 }, -- Venomsight Mask
-				{ 4, 80673 }, -- Murkwater Leggings
-				{ 5, 80674 }, -- Corrosive Core
-				{ 6, 41003 }, -- Essence of Corrosis (quest drop)
-			},
-		},
-		{
-			name = "Engineer Figgles",
-			npcID = 60736,
-			Level = 54,
-			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60539 }, -- Decoy Dragonling Remote
-				{ 3, 60540 }, -- The Creator's Goggles
-				{ 4, 60541 }, -- Electroconductive Mitts
-				{ 5, 60542 }, -- Figgle's Coveralls
-				{ 6, 60543 }, -- Wrench of Creation
-				{ 7, 60545 }, -- Techrifle X-TREME 5200
-				{ 8, 70226 }, -- Ancient Warfare Text
-			},
-		},
-		{
+		{ -- HQHighForemanBargulBlackhammer
 			name = "High Foreman Bargul Blackhammer",
 			npcID = 60735,
 			Level = 54,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60565 }, -- Hateforged Cleaver
-				{ 3, 60566 }, -- Visor of Command
-				{ 4, 60567 }, -- Blackhammer Pauldrons
-				{ 5, 60568 }, -- Incendosaur Skin Boots
-				{ 6, 60569 }, -- Taskmaster's Tag
-				{ 7, 60570 }, -- Dark Iron Hooked Net
-				{ 8, 70226 }, -- Ancient Warfare Text
-				{ 9, 41460 }, -- Fingerbreaker (quest drop)
-				{ 10, 41985 }, -- Crest of Valor (quest drop)
-				{ 11, 61462 }, -- Hammer of Hate (quest drop)
+				{ 1,  60566 }, -- Visor of Command
+				{ 2,  60569 }, -- Taskmaster's Tag
+				{ 3,  60567 }, -- Blackhammer Pauldrons
+				{ 4,  60568 }, -- Incendosaur Skin Boots
+				{ 5,  60570 }, -- Dark Iron Hooked Net
+				{ 6,  60565 }, -- Hateforged Cleaver
+				{ 8,  60775 }, -- Manual: Intervene
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- HQEngineerFiggles
+			name = "Engineer Figgles",
+			npcID = 60736,
+			Level = 54,
+			[NORMAL_DIFF] = {
+				{ 1,  60540 }, -- The Creator's Goggles
+				{ 2,  60542 }, -- Figgle's Coveralls
+				{ 3,  60541 }, -- Electroconductive Mitts
+				{ 4,  60543 }, -- Wrench of Creation
+				{ 5,  60545 }, -- Techrifle X-TREME 5200
+				{ 7,  60539 }, -- Decoy Dragonling Remote
+				{ 9,  13325 }, -- Fluorescent Green Mechanostrider
+				{ 11,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- HQCorrosis
+			name = "Corrosis",
+			npcID = 60829,
+			Level = 52,
+			[NORMAL_DIFF] = {
+				{ 1,  80672 }, -- Venomsight Mask
+				{ 2,  80673 }, -- Murkwater Leggings
+				{ 3,  80670 }, -- Sludge-drenched Sabatons
+				{ 4,  80671 }, -- Toxic Ripper
+				{ 5,  80674 }, -- Corossive Core
+			},
+		},
+		
+		{ -- HQHatereaverAnnihilator
 			name = "Hatereaver Annihilator",
 			npcID = 60734,
 			Level = 55,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60559 }, -- Hatereaver Cog
-				{ 3, 60561 }, -- Flameforged Lugnut
-				{ 4, 60562 }, -- Ragereaver's Helm
-				{ 5, 60563 }, -- Blackstone Stompers
-				{ 6, 60564 }, -- Empowered Power Core
-				{ 7, 60560 }, -- Steamrigged Servohammer
-				{ 8, 70226 }, -- Ancient Warfare Text
+				{ 1,  60562 }, -- Ragereaver's Helm
+				{ 2,  60564 }, -- Empowered Power Core
+				{ 3,  60563 }, -- Blackstone Stompers
+				{ 4,  60561 }, -- Flameforged Lugnut
+				{ 5,  60559 }, -- Hatereaver Cog
+				{ 7,  60560 }, -- Steamrigged Servohammer
+				{ 9,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- HQHargeshDoomcaller
 			name = "Har'gesh Doomcaller",
 			npcID = 60737,
 			Level = 57,
 			[NORMAL_DIFF] = {
-				{ 1, 51217 }, -- Fashion Coin
-				{ 2, 60551 }, -- Pendant of the Faceless
-				{ 3, 51045 }, -- Toxic Talisman
-				{ 4, 51046 }, -- Call of Shadow
-				{ 5, 51047 }, -- Sacrosanct Epaulets
-				{ 6, 51048 }, -- The Veil of Hatred
-				{ 7, 60546 }, -- Doomcaller Staff
-				{ 8, 60547 }, -- Band of Calamity
-				{ 9, 60548 }, -- Cuffs of Dawnfall
-				{ 10, 60549 }, -- Shawl of End Times
-				{ 11, 60550 }, -- Shadowruned Girdle
-				{ 12, 70226 }, -- Ancient Warfare Text
-				{ 13, 6707 }, -- _ (quest drop)
-				{ 14, 41985 }, -- Crest of Valor (quest drop)
+				{ 1,  51045 }, -- Toxic Talisman
+				{ 2,  51047 }, -- Sacrosanct Epaulets
+				{ 3,  51048 }, -- The Veil of Hatred
+				{ 4,  51046 }, -- Call of Shadow
+				{ 6,  60549 }, -- Shawl of End Times
+				{ 7,  60548 }, -- Cuffs of Dawnfall
+				{ 8,  60550 }, -- Shadowruned Girdle
+				{ 9,  60547 }, -- Band of Calamity
+				{ 10,  60546 }, -- Doomcaller Staff
+				{ 12,  60551 }, -- Pendant of the Faceless
+				{ 14,  51217 }, -- Fashion Coin
 			},
 		},
-		{
+		
+		{ -- HQTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 60706 }, -- Ash-Covered Scroll (6%)
-				{ 2, 60704 }, -- Worn Gear (6%)
-				{ 3, 60708 }, -- Battered Horn (6%)
-				{ 4, 60710 }, -- Battered Horn (6%)
-				{ 5, 60705 }, -- Cracked Power Core (6%)
+				{ 1,  84010 }, -- Plans: Hateforge Belt
+				{ 2,  84011 }, -- Plans: Hateforge Boots
+				{ 3,  84012 }, -- Plans: Hateforge Grips
+				{ 4,  84013 }, -- Plans: Hateforge Cuirass
+				{ 5,  84014 }, -- Plans: Hateforge Helmet
+				{ 6,  84015 }, -- Plans: Hateforge Leggings
+				{ 8,  60616 }, -- Shadowcaller Axe
+				{ 9,  60582 }, -- Incendosaur Skin Gloves
+				{ 10,  60572 }, -- Incendosaur Skin Pauldrons
+				{ 11,  60612 }, -- Mixologist Goggles
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -1952,6 +2370,7 @@ data["RC_HateforgeQuarry"] = {
 				{ 25, 41801, [QUEST_EXTRA_ITTYPE] = 41733 }, -- Energized Relic Mechanism (Rebuilding the Relic)
 			},
 		},
+	
 	},
 }
 
@@ -1964,132 +2383,134 @@ data["RC_GilneasCity"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {44, 44, 49},
 	items = {
-		{
+		{ -- GCMatthiasHoltz
 			name = "Matthias Holtz",
 			npcID = 61419,
 			Level = 44,
 			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61304 }, -- Gilneas Shackles
-				{ 4, 61305 }, -- Darkwatch Pants
-				{ 5, 61306 }, -- Worgen Hunter Grips
-				{ 6, 61307 }, -- Worgen Hunter Musket
+				{ 1,  61305 }, -- Darkwatch Pants
+				{ 2,  61304 }, -- Gilneas Shackles
+				{ 3,  61306 }, -- Worgen Hunter Grips
+				{ 5,  61307 }, -- Worgen Hunter Musket
 			},
 		},
-		{
+		
+		{ -- GCPackmasterRagetooth
 			name = "Packmaster Ragetooth",
 			npcID = 61420,
 			Level = 44,
 			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61300 }, -- Packmaster Gloves
-				{ 4, 61301 }, -- Shaderun Boots
-				{ 5, 61302 }, -- Wolfheart Necklace
-				{ 6, 61303 }, -- Orb of Aka'thar
+				{ 1,  61301 }, -- Shaderun Boots
+				{ 2,  61300 }, -- Packmaster Gloves
+				{ 3,  61302 }, -- Wolfheart Necklace
+				{ 5,  61303 }, -- Orb of Aka'thar
 			},
 		},
-		{
-			name = "Dustivan Blackcowl",
-			npcID = 61422,
-			Level = 46,
-			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61334 }, -- Cloak of the Dark Veil
-				{ 4, 61330 }, -- Dagger of Sinister Secrets
-				{ 5, 61331 }, -- Blackcowl Sash
-				{ 6, 61332 }, -- Ring of Electrical Binding
-				{ 7, 61333 }, -- Hookblade Cleaver
-				{ 8, 41357 }, -- Tarnished Citrine Choker (quest drop)
-				{ 9, 61626 }, -- Ebonmere Deed (quest drop)
-			},
-		},
-		{
+		
+		{ -- GCJudgeSutherland
 			name = "Judge Sutherland",
 			npcID = 61421,
 			Level = 46,
 			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61308 }, -- Gavel of Gilnean Justice
-				{ 4, 61309 }, -- Mantle of Law
-				{ 5, 61310 }, -- Sash of Conviction
-				{ 6, 61311 }, -- Sutherland's Cuffs
-				{ 7, 61312 }, -- The Black Pendant
+				{ 1,  61309 }, -- Mantle of Law
+				{ 2,  61311 }, -- Sutherland's Cuffs
+				{ 3,  61310 }, -- Sash of Conviction
+				{ 4,  61308 }, -- Gavel of Gilnean Justice
+				{ 6,  61312 }, -- The Black Pendant
 			},
 		},
-		{
-			name = "Horsemaster Levvin",
-			npcID = 61605,
-			Level = 47,
+		
+		{ -- GCDustivanBlackcowl
+			name = "Dustivan Blackcowl",
+			npcID = 61422,
+			Level = 46,
 			[NORMAL_DIFF] = {
-				{ 1, 61734 }, -- Horsemaster Belt
-				{ 2, 61735 }, -- Stablehand Broom
-				{ 3, 61736 }, -- Horse Rustler Drape
-				{ 4, 61737 }, -- Stablemaster's Nightlight
+				{ 1,  61331 }, -- Blackcowl Sash
+				{ 2,  61332 }, -- Ring of Electrical Binding
+				{ 3,  61330 }, -- Dagger of Sinister Secrets
+				{ 4,  61333 }, -- Hookblade Cleaver
+				{ 6,  61334 }, -- Cloak of the Dark Veil
+				{ 8,  61626 }, -- Ebonmere Deed
 			},
 		},
-		{
+		
+		{ -- GCMarshalMagnusGreystone
 			name = "Marshal Magnus Greystone",
 			npcID = 61423,
 			Level = 47,
 			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61368 }, -- Greymane Tabard
-				{ 4, 113 }, -- Plans: Truesilver Belt Buckle
-				{ 5, 61313 }, -- Greymane Helmet
-				{ 6, 61314 }, -- Marshal's Blocker
-				{ 7, 61315 }, -- Band of Piercing Shadows
-				{ 8, 61316 }, -- Chainlinked Cloak
-				{ 9, 61317 }, -- Scriptures of Blood
+				{ 1,  61313 }, -- Greymane Helmet
+				{ 2,  61315 }, -- Band of Piercing Shadows
+				{ 3,  61314 }, -- Marshal's Blocker
+				{ 4,  61316 }, -- Chainlinked Cloak
+				{ 6,  61317 }, -- Scriptures of Blood
+				{ 8,  61368 }, -- Greymane Tabard
 			},
 		},
-		{
+		
+		{ -- GCHorsemasterLevvin
+			name = "Horsemaster Levvin",
+			npcID = 61605,
+			Level = 47,
+			[NORMAL_DIFF] = {
+				{ 1,  61734 }, -- Horsemaster Belt
+				{ 2,  61736 }, -- Horse Rustler Drape
+				{ 3,  61735 }, -- Stablehand Broom
+				{ 4,  61737 }, -- Stablemaster's Nightlight
+				{ 6,  83157 }, -- Greymane Charger
+			},
+		},
+		
+		{ -- GCHarlowFamilyChest
+			name = "Harlow Family Chest",
+			[NORMAL_DIFF] = {
+				{ 1,  61319 }, -- Regal Robes of the Regent
+				{ 2,  61321 }, -- Wildfeather Bracers
+				{ 3,  61320 }, -- Ashen Leggings
+				{ 4,  61318 }, -- Fleshslasher
+				{ 6,  61322 }, -- Resurging Necklace
+			},
+		},
+		{ -- GCGennGreymane
 			name = "Genn Greymane",
 			npcID = 61418,
 			Level = 49,
 			[NORMAL_DIFF] = {
-				{ 1, 61680 }, -- Rusted Pocket Watch
-				{ 2, 61681 }, -- Torn Handkerchief
-				{ 3, 61323 }, -- Swiftcaster's Chapeau
-				{ 4, 61324 }, -- Greymane Shoulders
-				{ 5, 61325 }, -- Regal Goldforged Breastplate
-				{ 6, 61326 }, -- Robe of Light's Ambassador
-				{ 7, 61327 }, -- Boots of Espionage
-				{ 8, 61328 }, -- Wolfblood
-				{ 9, 61329 }, -- Sack of Gruesome Eminence
-				{ 10, 61406 }, -- Mark of the Worgen
-				{ 11, 61738 }, -- Formula: Enchant Bracer - Vampirism
-				{ 12, 69000 }, -- Gilnean Raven
-				{ 13, 6707 }, -- _ (quest drop)
-				{ 14, 61352 }, -- Genn Greymane's Head (quest drop)
-				{ 15, 61496 }, -- The Greymane Crown (quest drop)
+				{ 1,  61323 }, -- Swiftcaster's Chapeau
+				{ 2,  61326 }, -- Robe of Light's Ambassador
+				{ 3,  61327 }, -- Boots of Espionage
+				{ 4,  61325 }, -- Regal Goldforged Breastplate
+				{ 5,  61324 }, -- Greymane Shoulders
+				{ 6,  61328 }, -- Wolfblood
+				{ 7,  61329 }, -- Sack of Gruesome Eminence
+				{ 9,  61406 }, -- Mark of the Worgen
+				{ 11,  61738 }, -- Formula: Enchant Bracer - Vampirism
+				{ 12,  69000 }, -- Gilnean Raven
+				{ 14,  61352 }, -- Genn Greymane's Head
+				{ 15,  61496 }, -- The Greymane Crown
 			},
 		},
-		{
+		
+		{ -- GCTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 61692 }, -- Broken Helmet (6%)
-				{ 2, 61686 }, -- Broken Protector (6%)
-				{ 3, 61682 }, -- Broken Walking Cane (6%)
-				{ 4, 61687 }, -- Noble's Pendant (6%)
-				{ 5, 61690 }, -- Cleric's Bent Staff (6%)
-				{ 6, 61689 }, -- Worn Tome (6%)
-				{ 7, 61684 }, -- Tuft of Worgen Hair (6%)
-				{ 8, 61688 }, -- Worgen Claw (6%)
-				{ 9, 61683 }, -- Battered Arbalest (6%)
-				{ 10, 61685 }, -- Punctured Quiver (6%)
-				{ 11, 61376 }, -- Greymane Gauntlets (0.08%)
-				{ 12, 61377 }, -- Greymane Sabatons (0.08%)
-				{ 13, 61378 }, -- Greymane Legplates (0.08%)
-				{ 14, 61379 }, -- Greymane Vambraces (0.08%)
+				{ 1,  61598 }, -- Wraps of the Pauper
+				{ 2,  61336 }, -- Knife Juggler Gloves
+				{ 3,  61597 }, -- Conspirator's Trickpockets
+				{ 4,  61335 }, -- Dragonbane Pauldrons
+				{ 5,  61339 }, -- Pauldrons of the Justicar
+				{ 6,  61337 }, -- Libram of the Justicar
+				{ 7,  61338 }, -- Staff of Ushered Ruination
+				{ 8,  61596 }, -- Defender's Glaive
+				{ 10,  61376 }, -- Greymane Gauntlets
+				{ 11,  61377 }, -- Greymane Sabatons
+				{ 12,  61378 }, -- Greymane Legplates
+				{ 13,  61379 }, -- Greymane Vambraces
 			},
 		},
-		{
+		
+{
 			name = "Quests (1 of 2)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2125,7 +2546,8 @@ data["RC_GilneasCity"] = {
 				{ 30, 61796, [QUEST_EXTRA_ITTYPE] = 41113 }, -- Portrait of Mia Greymane (A Royal Heist)
 			},
 		},
-		{
+		
+{
 			name = "Quests (2 of 2)",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2136,6 +2558,7 @@ data["RC_GilneasCity"] = {
 				{ 5, 61802, [QUEST_EXTRA_ITTYPE] = 41385 }, -- Celia's Journal (Gilnean Pricolich)
 			},
 		},
+	
 	},
 }
 
@@ -2148,208 +2571,170 @@ data["RC_DragonmawRetreat"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {27, 27, 32},
 	items = {
-		{
-			name = "Cavernweb Broodmother",
-			npcID = 62066,
-			Level = 27,
-			[NORMAL_DIFF] = {
-				{ 1, 1081 }, -- Crisp Spider Meat
-				{ 2, 2251 }, -- Gooey Spider Leg
-				{ 3, 1074 }, -- Hard Spider Leg Tip
-				{ 4, 878 }, -- Fist-sized Spinneret
-				{ 5, 3182 }, -- Spider's Silk
-				{ 6, 1288 }, -- Large Venom Sac
-				{ 7, 5637 }, -- Large Fang
-				{ 8, 37009 }, -- Cavernweb Hatchling
-				{ 9, 58039 }, -- Fang of the Broodmother
-				{ 10, 58040 }, -- Cavernweb Cuffs
-				{ 11, 58041 }, -- Fangmother Essence
-				{ 12, 58042 }, -- Venomtouched Gloves
-				{ 13, 58043 }, -- Cavern Silk Trousers
-				{ 14, 41834 }, -- Broodmother's Sac (quest drop)
-			},
-		},
-		{
+		{ -- DMRGowlfang
 			name = "Gowlfang",
 			npcID = 62057,
 			Level = 28,
 			[NORMAL_DIFF] = {
-				{ 1, 41571 }, -- Snickerclaw
-				{ 2, 41572 }, -- Gowlfang's Collar
-				{ 3, 41573 }, -- Mosshide Trousers
-				{ 4, 41574 }, -- Gnoll Battle Gloves
-				{ 5, 41575 }, -- Gnoll Hide Cuffs
-				{ 6, 41829 }, -- Head of Gowlfang (quest drop)
+				{ 1,  41571 }, -- Snickerclaw
+				{ 2,  41572 }, -- Gowlfang's Collar
+				{ 3,  41573 }, -- Mosshide Trousers
+				{ 4,  41574 }, -- Gnoll Battle Gloves
+				{ 5,  41575 }, -- Gnoll Hide Cuffs
+				{ 7,  41829 }, -- Head of Gowlfang
 			},
 		},
-		{
+		
+		{ -- DMRBroodmother
+			name = "Cavernweb Broodmother",
+			npcID = 62066,
+			Level = 27,
+			[NORMAL_DIFF] = {
+				{ 1,  58039 }, -- Fang of the Broodmother
+				{ 2,  58043 }, -- Cavern Silk Trousers
+				{ 3,  58042 }, -- Venomtouched Gloves
+				{ 4,  58041 }, -- Fangmother Essence
+				{ 5,  58040 }, -- Cavernweb Cuffs
+				{ 7,  37009 }, -- Cavernweb Hatchling
+				{ 9,  41834 }, -- Broodmother's Sac
+			},
+		},
+		
+		{ -- DMRWebMaster
 			name = "Web Master Torkon",
 			npcID = 62067,
 			Level = 29,
 			[NORMAL_DIFF] = {
-				{ 1, 4306 }, -- Silk Cloth
-				{ 2, 2592 }, -- Wool Cloth
-				{ 3, 4538 }, -- Snapvine Watermelon
-				{ 4, 929 }, -- Healing Potion
-				{ 5, 1205 }, -- Melon Juice
-				{ 6, 41566 }, -- Webmaster's Ring
-				{ 7, 41567 }, -- Cavernrock Stompers
-				{ 8, 41568 }, -- Torkon's Belt
-				{ 9, 41569 }, -- Tattered Orcish Shawl
-				{ 10, 41570 }, -- Idol of Nethalakk
-				{ 11, 41874 }, -- Fragment of Algoron
+				{ 1,  41566 }, -- Webmaster's Ring
+				{ 2,  41568 }, -- Torkon's Belt
+				{ 3,  41567 }, -- Cavernrock Stompers
+				{ 4,  41569 }, -- Tattered Orcish Shawl
+				{ 5,  41570 }, -- Idol of Nethalakk
+				{ 7,  41874 }, -- Fragment of Algoron
 			},
 		},
-		{
-			name = "Slagfist Destroyer",
-			npcID = 62068,
-			Level = 30,
-			[NORMAL_DIFF] = {
-				{ 1, 4306 }, -- Silk Cloth
-				{ 2, 2592 }, -- Wool Cloth
-				{ 3, 3770 }, -- Mutton Chop
-				{ 4, 4377 }, -- Heavy Blasting Powder
-				{ 5, 4364 }, -- Coarse Blasting Powder
-				{ 6, 1205 }, -- Melon Juice
-				{ 7, 4363 }, -- Copper Modulator
-				{ 8, 4371 }, -- Bronze Tube
-				{ 9, 929 }, -- Healing Potion
-				{ 10, 4382 }, -- Bronze Framework
-				{ 11, 1478 }, -- Scroll of Protection II
-				{ 12, 41558 }, -- The Slagbinder
-				{ 13, 41559 }, -- Rock Carver
-				{ 14, 41560 }, -- Shalestone Amulet
-				{ 15, 41719 }, -- Stonelink Leggings
-			},
-		},
-		{
+		
+		{ -- DMRGarlok
 			name = "Garlok Flamekeeper",
 			npcID = 62071,
 			Level = 31,
 			[NORMAL_DIFF] = {
-				{ 1, 4306 }, -- Silk Cloth
-				{ 2, 2592 }, -- Wool Cloth
-				{ 3, 6986 }, -- Crimson Lotus
-				{ 4, 1708 }, -- Sweet Nectar
-				{ 5, 1710 }, -- Greater Healing Potion
-				{ 6, 4338 }, -- Mageweave Cloth
-				{ 7, 3827 }, -- Mana Potion
-				{ 8, 1711 }, -- Scroll of Stamina II
-				{ 9, 2290 }, -- Scroll of Intellect II
-				{ 10, 41578 }, -- Flamekeeper's Robe
-				{ 11, 41579 }, -- Sash of Flamebinding
-				{ 12, 41580 }, -- Udor's Pendant
-				{ 13, 41581 }, -- The Bane of Althazz
+				{ 1,  41578 }, -- Flamekeeper's Robe
+				{ 2,  41579 }, -- Sash of Flamebinding
+				{ 3,  41580 }, -- Udor's Pendant
+				{ 4,  41581 }, -- The Bane of Althazz
 			},
 		},
-		{
+		
+		{ -- DMRHalgan
 			name = "Halgan Redbrand",
 			npcID = 62069,
 			Level = 31,
 			[NORMAL_DIFF] = {
-				{ 1, 4306 }, -- Silk Cloth
-				{ 2, 2592 }, -- Wool Cloth
-				{ 3, 6986 }, -- Crimson Lotus
-				{ 4, 1708 }, -- Sweet Nectar
-				{ 5, 1710 }, -- Greater Healing Potion
-				{ 6, 4338 }, -- Mageweave Cloth
-				{ 7, 3827 }, -- Mana Potion
-				{ 8, 1711 }, -- Scroll of Stamina II
-				{ 9, 2290 }, -- Scroll of Intellect II
-				{ 10, 76 }, -- Plans: Refined Dwarven Necklace
-				{ 11, 77 }, -- Plans: Ancient Dwarven Gemstone
-				{ 12, 58044 }, -- Ceremonial Dwarven Staff
-				{ 13, 58045 }, -- Ancient Legplates
-				{ 14, 58046 }, -- Shield of Galoraz
-				{ 15, 58047 }, -- Grasp of Ancestors
+				{ 1,  58044 }, -- Ceremonial Dwarven Staff
+				{ 2,  58046 }, -- Shield of Galoraz
+				{ 3,  58047 }, -- Grasp of Ancestors
+				{ 4,  58045 }, -- Ancient Legplates
 			},
 		},
-		{
+		
+		{ -- DMRSlagfist
+			name = "Slagfist Destroyer",
+			npcID = 62068,
+			Level = 30,
+			[NORMAL_DIFF] = {
+				{ 1,  41560 }, -- Shalestone Amulet
+				{ 2,  41719 }, -- Stonelink Leggings
+				{ 3,  41558 }, -- The Slagbinder
+				{ 4,  41559 }, -- Rock Carver
+			},
+		},
+		
+		{ -- DMROverlord
 			name = "Overlord Blackheart",
 			npcID = 62070,
 			Level = 31,
 			[NORMAL_DIFF] = {
-				{ 1, 4306 }, -- Silk Cloth
-				{ 2, 2592 }, -- Wool Cloth
-				{ 3, 6986 }, -- Crimson Lotus
-				{ 4, 1708 }, -- Sweet Nectar
-				{ 5, 1710 }, -- Greater Healing Potion
-				{ 6, 4338 }, -- Mageweave Cloth
-				{ 7, 3827 }, -- Mana Potion
-				{ 8, 1711 }, -- Scroll of Stamina II
-				{ 9, 2290 }, -- Scroll of Intellect II
-				{ 10, 74 }, -- Pattern: Dragonmaw Gloves
-				{ 11, 41724 }, -- Dragonmaw Shoulders
-				{ 12, 41725 }, -- Dragonmaw Battle Bow
-				{ 13, 41726 }, -- Slaver's Gauntlets
-				{ 14, 41727 }, -- Blackheart Armor
-				{ 15, 41841 }, -- Blackheart's Head (quest drop)
+				{ 1,  41726 }, -- Slaver's Gauntlets
+				{ 2,  41725 }, -- Dragonmaw Battle Bow
+				{ 3,  41724 }, -- Dragonmaw Shoulders
+				{ 4,  41727 }, -- Blackheart Armor
+				{ 6,  74 }, -- Pattern: Dragonmaw Gloves
+				{ 8,  41841 }, -- Blackheart's Head
 			},
 		},
-		{
+		
+		{ -- DMRElderHollowblood
 			name = "Elder Hollowblood",
 			npcID = 62038,
 			Level = 32,
 			[NORMAL_DIFF] = {
-				{ 1, 31 }, -- Formula: Enchant Boots - Lesser Intellect
-				{ 2, 41720 }, -- Earthweaver Kilt
-				{ 3, 41721 }, -- Bulwark of the Old Horde
-				{ 4, 41722 }, -- Rockspeaker Bracers
-				{ 5, 41723 }, -- Cudgel of Binding
+				{ 1,  41721 }, -- Bulwark of the Old Horde
+				{ 2,  41722 }, -- Rockspeaker Bracers
+				{ 3,  41720 }, -- Earthweaver Kilt
+				{ 4,  41723 }, -- Cudgel of Binding
+				{ 6,  31 }, -- Formula: Enchant Boots - Lesser Intellect
 			},
 		},
-		{
+		
+		{ -- DMRSearistrasz
 			name = "Searistrasz",
 			npcID = 62072,
 			Level = 32,
 			[NORMAL_DIFF] = {
-				{ 1, 41561 }, -- Flame of Eternal Searing
-				{ 2, 41562 }, -- Flamescale Pike
-				{ 3, 41563 }, -- Flamelash Boots
-				{ 4, 41564 }, -- Emberclaw
-				{ 5, 41565 }, -- Cloak of Draconic Madness
+				{ 1,  41561 }, -- Flame of Eternal Searing
+				{ 2,  41562 }, -- Flamescale Pike
+				{ 3,  41563 }, -- Flamelash Boots
+				{ 4,  41564 }, -- Emberclaw
+				{ 5,  41565 }, -- Cloak of Draconic Madness
 			},
 		},
-		{
+		
+		{ -- DMRZuluhed
 			name = "Zuluhed the Whacked",
 			npcID = 62037,
 			Level = 32,
 			[NORMAL_DIFF] = {
-				{ 1, 69 }, -- Pattern: Dragonmaw Armor Kit
-				{ 2, 71 }, -- Plans: Gold Belt Buckle
-				{ 3, 41711 }, -- Letter from Korlag Doomsong
-				{ 4, 41845 }, -- Algo'rath the Unbinder
-				{ 5, 41846 }, -- Cindermaw Leggings
-				{ 6, 41847 }, -- Chieftain's Baton
-				{ 7, 41848 }, -- Dragontrance Ring
-				{ 8, 58099 }, -- Dragonmaw Helmet
-				{ 9, 41895 }, -- Shard of the Demon Soul
-				{ 10, 41981 }, -- Letter from Korlag Doomsong
-				{ 11, 6707 }, -- _ (quest drop)
+				{ 1,  58099 }, -- Dragonmaw Helmet
+				{ 2,  41846 }, -- Cindermaw Leggings
+				{ 3,  41847 }, -- Chieftain's Baton
+				{ 4,  41845 }, -- Algo'rath the Unbinder
+				{ 5,  41848 }, -- Dragontrance Ring
+				{ 7,  41895 }, -- Shard of the Demon Soul
+				{ 9,  69 }, -- Pattern: Dragonmaw Armor Kit
+				{ 10,  71 }, -- Plans: Gold Belt Buckle
+				{ 12,  41981 }, -- Letter from Korlag Doomsong
+				{ 13,  41711 }, -- Letter from Korlag Doomsong
+				{ 14,  58234 },
+				{ 15,  58235 },
+				{ 16,  58236 },
 			},
 		},
-		{
+		
+		{ -- DMRTrash
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 41576 }, -- Dragonmaw Relic (6.4%)
-				{ 2, 41577 }, -- Orcish War Trophy (6.4%)
-				{ 3, 58111 }, -- Dragonmaw Hauberk (0.11%)
-				{ 4, 58113 }, -- Dragonmaw Bracers (0.11%)
-				{ 5, 58115 }, -- Dragonmaw Greaves (0.11%)
-				{ 6, 58114 }, -- Dragonmaw Leggings (0.11%)
-				{ 7, 58109 }, -- Kindling Signet (0.01%)
-				{ 8, 58102 }, -- Dragonmaw Bulwark (0.01%)
-				{ 9, 58103 }, -- Drakeflame Girdle (0.01%)
-				{ 10, 58104 }, -- Magmascarred Cloak (0.01%)
-				{ 11, 58105 }, -- Bindings of the Forebearer (0.01%)
-				{ 12, 58106 }, -- Coal-Dusted Worker's Vest (0.01%)
-				{ 13, 58107 }, -- Ancestor's Wisdom (0.01%)
-				{ 14, 58108 }, -- Drakeskin Gloves (0.01%)
-				{ 15, 58110 }, -- Lantern-Helm of the Deep (0.01%)
+				{ 1,  58103 }, -- Drakeflame Girdle
+				{ 2,  58106 }, -- Coal-Dusted Worker's Vest
+				{ 3,  58107 }, -- Ancestor's Wisdom
+				{ 4,  58102 }, -- Dragonmaw Bulwark
+				{ 5,  58104 }, -- Magmascarred Cloak
+				{ 6,  58108 }, -- Drakeskin Gloves
+				{ 7,  58109 }, -- Kindling Signet
+				{ 8,  58110 }, -- Lantern-Helm of the Deep
+				{ 9,  58105 }, -- Bindings of the Forebearer
+				{ 11,  58111 }, -- Dragonmaw Hauberk
+				{ 12,  58115 }, -- Dragonmaw Greaves
+				{ 13,  58114 }, -- Dragonmaw Leggings
+				{ 14,  58113 }, -- Dragonmaw Bracers
+				{ 16,  70104 }, -- Plans: Gemmed Citrine Pendant
+				{ 17,  70153 }, -- Plans: Farraki Ceremony Totem
+				{ 18,  70186 }, -- Plans: Blackrock Ironclamps
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2377,6 +2762,7 @@ data["RC_DragonmawRetreat"] = {
 				{ 22, 41876, [QUEST_EXTRA_ITTYPE] = 41774 }, -- Lower Reserve Key (Pedestal of Unity)
 			},
 		},
+	
 	},
 }
 
@@ -2389,117 +2775,202 @@ data["RC_StormwroughtRuins"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {34, 34, 38},
 	items = {
-		{
-			name = "Dagar the Glutton",
-			npcID = 62547,
-			Level = 34,
-			[NORMAL_DIFF] = {
-				{ 1, 58130 }, -- Maneater Cleaver
-				{ 2, 58132 }, -- Gluttonous Buckle
-				{ 3, 58133 }, -- Handmaiden's Bracelet
-				{ 4, 58176 }, -- Stormreaver Hood
-			},
-		},
-		{
+		{ -- SWROronok
 			name = "Oronok Torn-Heart",
 			npcID = 62548,
 			Level = 34,
 			[NORMAL_DIFF] = {
-				{ 1, 58135 }, -- Dagger of Whispered Madness
-				{ 2, 58136 }, -- Shadeweave Drape
-				{ 3, 58137 }, -- Netherbranch
-				{ 4, 58177 }, -- Stormreaver Robe
-				{ 5, 41797 }, -- The Pendant of Uth'okk (quest drop)
+				{ 1,  58135 }, -- Dagger of Whispered Madness
+				{ 2,  58137 }, -- Netherbranch
+				{ 3,  58136 }, -- Shadeweave Drape
+				{ 4,  58177 }, -- Stormreaver Robe
+				{ 6,  41797 }, -- The Pendant of Uth'okk
 			},
 		},
-		{
-			name = "Librarian Theodorus",
-			npcID = 62552,
-			Level = 35,
+		
+		{ -- SWRDagar
+			name = "Dagar the Glutton",
+			npcID = 62547,
+			Level = 34,
 			[NORMAL_DIFF] = {
-				{ 1, 58138 }, -- Librarian's Encyclopedia
-				{ 2, 58139 }, -- Libram of Virtue
-				{ 3, 58140 }, -- Broken Goldrimmed Monocle
-				{ 4, 58141 }, -- Boots of Silence
-				{ 5, 41940 }, -- Compendium of Successful Trade (quest drop)
+				{ 1,  58133 }, -- Handmaiden's Bracelet
+				{ 2,  58176 }, -- Stormreaver Hood
+				{ 3,  58132 }, -- Gluttonous Buckle
+				{ 4,  58130 }, -- Maneater Cleaver
 			},
 		},
-		{
-			name = "Chieftain Stormsong",
-			npcID = 62551,
-			Level = 36,
-			[NORMAL_DIFF] = {
-				{ 1, 75 }, -- Pattern: Stormreaver Gloves
-				{ 2, 58146 }, -- Totem of Tides
-				{ 3, 58147 }, -- Stormreaver Mantle
-				{ 4, 58148 }, -- Treads of the Unknown
-				{ 5, 58149 }, -- Band of Subservience
-			},
-		},
-		{
+		
+		{ -- SWRDukeBalor
 			name = "Duke Balor the IV",
 			npcID = 62549,
 			Level = 36,
 			[NORMAL_DIFF] = {
-				{ 1, 58142 }, -- Robes of the Dukedom
-				{ 2, 58143 }, -- Kelpie's Legacy
-				{ 3, 58144 }, -- Vander Legguards
-				{ 4, 58145 }, -- Light's Sermon
-				{ 5, 41857 }, -- Balor Sigil Ring (quest drop)
-				{ 6, 41921 }, -- Crown of Balor (quest drop)
-				{ 7, 41937 }, -- Balor Sigil Ring (quest drop)
+				{ 1,  58143 }, -- Kelpie's Legacy
+				{ 2,  58144 }, -- Vander Legguards
+				{ 3,  58145 }, -- Light's Sermon
+				{ 4,  58142 }, -- Robes of the Dukedom
+				{ 6,  41921 }, -- Crown of Balor
+				{ 7,  41857 }, -- Balor Sigil Ring
+				{ 8,  41937 }, -- Balor Sigil Ring
 			},
 		},
-		{
-			name = "Mycellakos",
-			npcID = 62664,
+		
+		{ -- SWRLibrarian
+			name = "Librarian Theodorus",
+			npcID = 62552,
+			Level = 35,
+			[NORMAL_DIFF] = {
+				{ 1,  58139 }, -- Libram of Virtue
+				{ 2,  58138 }, -- Librarian's Encyclopedia
+				{ 3,  58141 }, -- Boots of Silence
+				{ 4,  58140 }, -- Broken Goldrimmed Monocle
+				{ 6,  41940 }, -- Compendium of Successful Trade
+			},
+		},
+		
+		{ -- SWRChieftain
+			name = "Chieftain Stormsong",
+			npcID = 62551,
 			Level = 36,
 			[NORMAL_DIFF] = {
-				{ 1, 58179 }, -- Idol of Propagation
-				{ 2, 58180 }, -- Core of Mycellakos
-				{ 3, 58181 }, -- Fungal Threads
-				{ 4, 58182 }, -- Rusted Anchor
-				{ 5, 41926 }, -- Heart of Mycellakos (quest drop)
+				{ 1,  58146 }, -- Totem of Tides
+				{ 2,  58147 }, -- Stormreaver Mantle
+				{ 3,  58148 }, -- Treads of the Unknown
+				{ 4,  58149 }, -- Band of Subservience
+				{ 6,  75 }, -- Pattern: Stormreaver Gloves
 			},
 		},
-		{
-			name = "Eldermaw the Primordial",
-			npcID = 62661,
-			Level = 37,
-			[NORMAL_DIFF] = {
-				{ 1, 58187 }, -- Primordial Pauldrons
-				{ 2, 58188 }, -- Jaw of the Ancient
-				{ 3, 58189 }, -- Pants of Forgotten Ages
-				{ 4, 58190 }, -- Razorskin Cape
-			},
-		},
-		{
-			name = "Subjugator Halthas Shadecrest",
-			npcID = 62652,
-			Level = 37,
-			[NORMAL_DIFF] = {
-				{ 1, 83 }, -- Recipe: Elixir of Rapid Growth
-				{ 2, 58183 }, -- Rod of Subjugation
-				{ 3, 58184 }, -- Obedient Shackles
-				{ 4, 58185 }, -- Leechmist Vine
-				{ 5, 58186 }, -- Crown of Oppression
-			},
-		},
-		{
+		
+		{ -- SWRDeathlord
 			name = "Deathlord Tidebane",
 			npcID = 62550,
 			Level = 38,
 			[NORMAL_DIFF] = {
-				{ 1, 24 }, -- Formula: Enchant Bracer - Agility
-				{ 2, 70 }, -- Plans: Steel Belt Buckle
-				{ 3, 58150 }, -- Deathedge Sabre
-				{ 4, 58151 }, -- Salt-encrusted Compass
-				{ 5, 58152 }, -- Cloak of Black Fortitude
-				{ 6, 58153 }, -- Shattered Soul Ring
-				{ 7, 58276 }, -- Hull of Forlorn Souls
+				{ 1,  58150 }, -- Deathedge Sabre
+				{ 2,  58151 }, -- Salt-encrusted Compass
+				{ 3,  58152 }, -- Cloak of Black Fortitude
+				{ 4,  58153 }, -- Shattered Soul Ring
+				{ 5,  58276 }, -- Hull of Forlorn Souls
+				{ 7,  950 }, -- Stormwrought Deathsteed
+				{ 9,  24 }, -- Formula: Enchant Bracer - Agility
+				{ 10,  70 }, -- Plans: Steel Belt Buckle
 			},
 		},
-		{
+		
+		{ -- SWRSubjugator
+			name = "Subjugator Halthas Shadecrest",
+			npcID = 62652,
+			Level = 37,
+			[NORMAL_DIFF] = {
+				{ 1,  58183 }, -- Rod of Subjugation
+				{ 2,  58186 }, -- Crown of Oppression
+				{ 3,  58185 }, -- Leechmist Vine
+				{ 4,  58184 }, -- Obedient Shackles
+				{ 6,  83 }, -- Recipe: Elixir of Rapid Growth
+			},
+		},
+		
+		{ -- SWRMycellakos
+			name = "Mycellakos",
+			npcID = 62664,
+			Level = 36,
+			[NORMAL_DIFF] = {
+				{ 1,  58182 }, -- Rusted Anchor
+				{ 2,  58181 }, -- Fungal Threads
+				{ 3,  58180 }, -- Core of Mycellakos
+				{ 4,  58179 }, -- Idol of Propagation
+				{ 6,  41926 }, -- Heart of Mycellakos
+			},
+		},
+		
+		{ -- SWREldermaw
+			name = "Eldermaw the Primordial",
+			npcID = 62661,
+			Level = 37,
+			[NORMAL_DIFF] = {
+				{ 1,  58187 }, -- Primordial Pauldrons
+				{ 2,  58190 }, -- Razorskin Cape
+				{ 3,  58189 }, -- Pants of Forgotten Ages
+				{ 4,  58188 }, -- Jaw of the Ancient
+			},
+		},
+		
+		{ -- SWRLadyDrazare
+			name = "Lady Drazare",
+			npcID = 62665,
+			Level = 38,
+			[NORMAL_DIFF] = {
+				{ 1,  58193 }, -- Demon Hair Bow
+				{ 2,  58192 }, -- Vest of Dark Desires
+				{ 3,  58194 }, -- Nethershard Sickle
+				{ 4,  58191 }, -- Whip of Shared Secrets
+				{ 6,  41942 }, -- Arthur's Soul Fragment
+			},
+		},
+		
+		{ -- SWRRemains
+			name = "Remains of the Innocent",
+			npcID = 62670,
+			Level = 38,
+			[NORMAL_DIFF] = {
+				{ 1,  58195 }, -- Tiny Bracelet
+				{ 2,  58196 }, -- Bloodied Almanac
+				{ 3,  58197 }, -- Northwind Guard Breaches
+				{ 4,  58198 }, -- Dissolved Hookblade
+				{ 6,  41938 }, -- Etched Toy Sword
+			},
+		},
+		
+		{ -- SWRMergothid
+			name = "Mergothid",
+			[NORMAL_DIFF] = {
+				{ 1,  58203 }, -- Chainmail of Writhing Miasma
+				{ 2,  58200 }, -- Eyes of the Beholder
+				{ 3,  58204 }, -- Treads of Forgotten Empathy
+				{ 4,  58202 }, -- Twisted Demon Crystal
+				{ 5,  58201 }, -- Mantle of the Disciple
+				{ 6,  58199 }, -- Spine of Dentarg
+				{ 9,  41939 }, -- Broken Bloodstone Pendant
+			},
+		},
+		{ -- SWRTrash
+			name = "Trash Mobs",
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 1,  2262 }, -- Mark of Kern
+				{ 2,  5756 }, -- Sliverblade
+				{ 3,  5819 }, -- Sunblaze Coif
+				{ 4,  7727 }, -- Watchman Pauldrons
+				{ 5,  7728 }, -- Beguiler Robes
+				{ 6,  7729 }, -- Chesterfall Musket
+				{ 7,  7730 }, -- Cobalt Crusher
+				{ 8,  7736 }, -- Fight Club
+				{ 9,  7752 }, -- Dreamslayer
+				{ 10,  7753 }, -- Bloodspiller
+				{ 11,  7754 }, -- Harbinger Boots
+				{ 12,  7755 }, -- Flintrock Shoulders
+				{ 13,  7757 }, -- Windweaver Staff
+				{ 14,  7759 }, -- Archon Chestpiece
+				{ 15,  7760 }, -- Warchief Kilt
+				{ 16,  7761 }, -- Steelclaw Reaver
+				{ 17,  7786 }, -- Headsplitter
+				{ 18,  7787 }, -- Resplendent Guardian
+				{ 19,  8225 }, -- Tainted Pierce
+				{ 20,  8226 }, -- The Butcher
+				{ 21,  58294 }, -- Sporeblight Talons
+				{ 22,  58295 }, -- Fel-Touched Crown
+				{ 23,  58296 }, -- Boots of the Slime Path
+				{ 24,  58297 }, -- Mindburrow Girdle
+				{ 25,  58298 }, -- Eye of the Forgotten Depths
+				{ 26,  58299 }, -- Invoker's Hollow Mantle
+				{ 27,  58300 }, -- Whispershard Ring
+				{ 28,  58301 }, -- Shadowbind Sigil
+				{ 29,  58131 }, -- Stormreaver Belt
+				{ 30,  58178 }, -- Stormreaver Boots
+			},
+		},
+		
+{
 			name = "Ighal'for",
 			npcID = 62671,
 			Level = 38,
@@ -2507,39 +2978,8 @@ data["RC_StormwroughtRuins"] = {
 				{ 1, 41939 }, -- Broken Bloodstone Pendant
 			},
 		},
-		{
-			name = "Lady Drazare",
-			npcID = 62665,
-			Level = 38,
-			[NORMAL_DIFF] = {
-				{ 1, 58191 }, -- Whip of Shared Secrets
-				{ 2, 58192 }, -- Vest of Dark Desires
-				{ 3, 58193 }, -- Demon Hair Bow
-				{ 4, 58194 }, -- Nethershard Sickle
-				{ 5, 41942 }, -- Arthur's Soul Fragment (quest drop)
-			},
-		},
-		{
-			name = "Remains of the Innocent",
-			npcID = 62670,
-			Level = 38,
-			[NORMAL_DIFF] = {
-				{ 1, 41938 }, -- Etched Toy Sword
-				{ 2, 58195 }, -- Tiny Bracelet
-				{ 3, 58196 }, -- Bloodied Almanac
-				{ 4, 58197 }, -- Northwind Guard Breaches
-				{ 5, 58198 }, -- Dissolved Hookblade
-			},
-		},
-		{
-			name = "Trash Mobs",
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1, 58131 }, -- Stormreaver Belt (0.11%)
-				{ 2, 58178 }, -- Stormreaver Boots (0.11%)
-			},
-		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2566,6 +3006,7 @@ data["RC_StormwroughtRuins"] = {
 				{ 21, 41980, [QUEST_EXTRA_ITTYPE] = 41879 }, -- Slatebeard Amulet (Crystal Clear Impression)
 			},
 		},
+	
 	},
 }
 
@@ -2578,89 +3019,95 @@ data["RC_WindhornCanyon"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {24, 24, 29},
 	items = {
-		{
-			name = "Ahgk'tos the Pure",
-			npcID = 62778,
-			Level = 24,
-			[NORMAL_DIFF] = {
-				{ 1, 33021 }, -- Sacred Windhorn Gloves
-				{ 2, 33022 }, -- Windserpent Hauberk
-				{ 3, 33023 }, -- Coilscale Ring
-				{ 4, 33024 }, -- Tooth of Ahgk'tos
-			},
-		},
-		{
+		{ -- WHCPathun
 			name = "Pathun Duskhide",
 			npcID = 62779,
 			Level = 25,
 			[NORMAL_DIFF] = {
-				{ 1, 33025 }, -- Blackwind Striker
-				{ 2, 33026 }, -- Sacred Windhorn Shoulders
-				{ 3, 33027 }, -- Huntsman's Halfhorn
-				{ 4, 33028 }, -- Hatchet of the Long Hunt
-				{ 5, 70242 }, -- Plans: Kodoheart Necklace
+				{ 1,  33027 }, -- Huntsman's Halfhorn
+				{ 2,  33025 }, -- Blackwind Striker
+				{ 3,  33026 }, -- Sacred Windhorn Shoulders
+				{ 4,  33028 }, -- Hatchet of the Long Hunt
+				{ 6,  70242 }, -- Plans: Kodoheart Necklace
 			},
 		},
-		{
+		
+		{ -- WHCAhgktos
+			name = "Ahgk'tos the Pure",
+			npcID = 62778,
+			Level = 24,
+			[NORMAL_DIFF] = {
+				{ 1,  33024 }, -- Tooth of Ahgk'tos
+				{ 2,  33021 }, -- Sacred Windhorn Gloves
+				{ 3,  33022 }, -- Windserpent Hauberk
+				{ 4,  33023 }, -- Coilscale Ring
+			},
+		},
+		
+		{ -- WHCAmbassador
 			name = "Ambassador Vortalus",
 			npcID = 62783,
 			Level = 26,
 			[NORMAL_DIFF] = {
-				{ 1, 33029 }, -- Sacred Windhorn Footwraps
-				{ 2, 33030 }, -- Knuckles of Vortalus
-				{ 3, 33031 }, -- Thunderstrike Pike
-				{ 4, 33032 }, -- Galvanized Wrists
+				{ 1,  33029 }, -- Sacred Windhorn Footwraps
+				{ 2,  33030 }, -- Knuckles of Vortalus
+				{ 3,  33031 }, -- Thunderstrike Pike
+				{ 4,  33032 }, -- Galvanized Wrists
 			},
 		},
-		{
-			name = "Bonespeaker Narlgom",
-			npcID = 62780,
-			Level = 27,
-			[NORMAL_DIFF] = {
-				{ 1, 33037 }, -- Sacred Windhorn Robe
-				{ 2, 33038 }, -- Bonespeaker Cane
-				{ 3, 33040 }, -- Reedwoven Epaulets
-				{ 4, 42276 }, -- Cloudrender Pants
-			},
-		},
-		{
+		
+		{ -- WHCWalgan
 			name = "Walgan Bloodcaller",
 			npcID = 62784,
 			Level = 27,
 			[NORMAL_DIFF] = {
-				{ 1, 33033 }, -- Footwraps of Perfect Form
-				{ 2, 33035 }, -- Sacred Windhorn Pants
-				{ 3, 33082 }, -- Bloodcaller's Decapitator
-				{ 4, 42275 }, -- Canyonhide Gloves
+				{ 1,  33082 }, -- Bloodcaller's Decapitator
+				{ 2,  33033 }, -- Footwraps of Perfect Form
+				{ 3,  33035 }, -- Sacred Windhorn Pants
+				{ 4,  42275 }, -- Canyonhide Gloves
 			},
 		},
-		{
+		
+		{ -- WHCBonespeaker
+			name = "Bonespeaker Narlgom",
+			npcID = 62780,
+			Level = 27,
+			[NORMAL_DIFF] = {
+				{ 1,  33038 }, -- Bonespeaker Cane
+				{ 2,  33037 }, -- Sacred Windhorn Robe
+				{ 3,  33040 }, -- Reedwoven Epaulets
+				{ 4,  42276 }, -- Cloudrender Pants
+			},
+		},
+		
+		{ -- WHCProphet
 			name = "Prophet Stormhoof",
 			npcID = 62781,
 			Level = 28,
 			[NORMAL_DIFF] = {
-				{ 1, 33041 }, -- Deathtotem Relic
-				{ 2, 33042 }, -- Sacred Windhorn Headdress
-				{ 3, 33043 }, -- Blackwind Facemask
-				{ 4, 33044 }, -- Elder Crone's Sigil Ring
-				{ 5, 70244 }, -- Plans: Ceremonial Belt Buckle
+				{ 1,  33041 }, -- Deathtotem Relic
+				{ 2,  33042 }, -- Sacred Windhorn Headdress
+				{ 3,  33043 }, -- Blackwind Facemask
+				{ 4,  33044 }, -- Elder Crone's Sigil Ring
+				{ 6,  70244 }, -- Plans: Ceremonial Belt Buckle
 			},
 		},
-		{
+		
+		{ -- WHCChieftan
 			name = "Chieftain Shalk Blackwind",
 			npcID = 62782,
 			Level = 29,
 			[NORMAL_DIFF] = {
-				{ 1, 33045 }, -- The Blackwind Pillar
-				{ 2, 33046 }, -- Canyon's Barricade
-				{ 3, 33047 }, -- Ar'pora, the Chieftain's Judgement
-				{ 4, 33048 }, -- Heart of Windhorn
-				{ 5, 42277 }, -- Hawkfeather Crown
-				{ 6, 70243 }, -- Pattern: Grimtotem Bracers
-				{ 7, 6706 }, -- Proof of Vindication (quest drop)
+				{ 1,  42277 }, -- Hawkfeather Crown
+				{ 2,  33047 }, -- Ar'pora, the Chieftain's Judgement
+				{ 3,  33045 }, -- The Blackwind Pillar
+				{ 4,  33046 }, -- Canyon's Barricade
+				{ 5,  33048 }, -- Heart of Windhorn
+				{ 7,  70243 }, -- Pattern: Grimtotem Bracers
 			},
 		},
-		{
+		
+{
 			name = "Trash Mobs",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2681,7 +3128,8 @@ data["RC_WindhornCanyon"] = {
 				{ 15, 42085 }, -- Broken Shackles (1%)
 			},
 		},
-		{
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2696,6 +3144,7 @@ data["RC_WindhornCanyon"] = {
 				{ 9, 42270, [QUEST_EXTRA_ITTYPE] = 41982 }, -- Stonemane Boots (Destroy the Deathtotem)
 			},
 		},
+	
 	},
 }
 
@@ -2708,54 +3157,52 @@ data["RC_FrostmaneHollow"] = {
 	TableType = NORMAL_ITTYPE,
 	LevelRange = {16, 16, 16},
 	items = {
-		{
-			name = "Battlemaster Ubukaz",
-			npcID = 63131,
-			Level = 16,
-			[NORMAL_DIFF] = {
-				{ 1, 157 }, -- Snowchilled Crest
-				{ 2, 134 }, -- Frostmane Battle Boots
-				{ 3, 150 }, -- Tribal War Gauntlets
-				{ 4, 33971 }, -- Berserker's Tomahawk
-			},
-		},
-		{
-			name = "Hailar the Frigid",
-			npcID = 63130,
-			Level = 16,
-			[NORMAL_DIFF] = {
-				{ 1, 126 }, -- Band of Hailar
-				{ 2, 110 }, -- Rak'uhz the Coldbinder
-				{ 3, 116 }, -- Belt of Binding
-				{ 4, 33973 }, -- Frostbound Breastplate
-				{ 5, 33974 }, -- Frost-Tipped Pike
-				{ 6, 6706 }, -- Proof of Vindication (quest drop)
-			},
-		},
-		{
-			name = "Kan'za the Seer",
-			npcID = 63129,
-			Level = 16,
-			[NORMAL_DIFF] = {
-				{ 1, 241 }, -- Windcrest Pants
-				{ 2, 205 }, -- Frost Seer Dirk
-				{ 3, 213 }, -- Ice-Stitched Cuffs
-				{ 4, 33972 }, -- Kan'za's Skinner
-			},
-		},
-		{
+		{ -- FMHTansha
 			name = "Tan'sha the Sleek",
 			npcID = 63133,
 			Level = 16,
 			[NORMAL_DIFF] = {
-				{ 1, 197 }, -- Vest of the Beastkeeper
-				{ 2, 162 }, -- Frigid Cloak
-				{ 3, 184 }, -- Oboka's Axe
-				{ 4, 33970 }, -- Frostmane's Fury
-				{ 5, 42300 }, -- Flawless Leopard Pelt (quest drop)
+				{ 1,  162 }, -- Frigid Cloak
+				{ 2,  184 }, -- Oboka's Axe
+				{ 3,  197 }, -- Vest of the Beastkeeper
+				{ 5,  42300 }, -- Flawless Leopard Pelt
 			},
 		},
-		{
+		
+		{ -- FMHKanza
+			name = "Kan'za the Seer",
+			npcID = 63129,
+			Level = 16,
+			[NORMAL_DIFF] = {
+				{ 1,  205 }, -- Frost Seer Dirk
+				{ 2,  213 }, -- Ice-Stitched Cuffs
+				{ 3,  241 }, -- Windcrest Pants
+			},
+		},
+		
+		{ -- FMHBattlemaster
+			name = "Battlemaster Ubukaz",
+			npcID = 63131,
+			Level = 16,
+			[NORMAL_DIFF] = {
+				{ 1,  134 }, -- Frostmane Battle Boots
+				{ 2,  150 }, -- Tribal War Gauntlets
+				{ 3,  157 }, -- Snowchilled Crest
+			},
+		},
+		
+		{ -- FMHHailar
+			name = "Hailar the Frigid",
+			npcID = 63130,
+			Level = 16,
+			[NORMAL_DIFF] = {
+				{ 1,  110 }, -- Rak'uhz the Coldbinder
+				{ 2,  116 }, -- Belt of Binding
+				{ 3,  126 }, -- Band of Hailar
+			},
+		},
+		
+{
 			name = "Quests",
 			ExtraList = true,
 			[NORMAL_DIFF] = {
@@ -2766,6 +3213,7 @@ data["RC_FrostmaneHollow"] = {
 				{ 5, 42325, [QUEST_EXTRA_ITTYPE] = 42039 }, -- Deep-Thread Shawl (Chieftain Ubukaz)
 			},
 		},
+	
 	},
 }
 

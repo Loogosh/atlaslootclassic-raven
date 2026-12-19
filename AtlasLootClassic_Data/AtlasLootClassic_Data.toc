@@ -35,3 +35,4 @@ core.lua
 locales.lua
 items.lua
 source.lua
+source-raven.lua

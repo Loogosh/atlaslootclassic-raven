@@ -251,6 +251,25 @@ data["AlteracValley"] = {
 				{ 17, 19031 }, -- Frostwolf Battle Tabard
 			},
 		},
+		{ -- AVInsignia
+			name = AL["Insignia"],
+			[ALLIANCE_DIFF] = {
+				{ 1, 17904 }, -- Stormpike Insignia Rank 6
+				{ 2, 17903 }, -- Stormpike Insignia Rank 5
+				{ 3, 17902 }, -- Stormpike Insignia Rank 4
+				{ 4, 17901 }, -- Stormpike Insignia Rank 3
+				{ 5, 17900 }, -- Stormpike Insignia Rank 2
+				{ 6, 17691 }, -- Stormpike Insignia Rank 1
+			},
+			[HORDE_DIFF] = {
+				{ 1, 17909 }, -- Frostwolf Insignia Rank 6
+				{ 2, 17908 }, -- Frostwolf Insignia Rank 5
+				{ 3, 17907 }, -- Frostwolf Insignia Rank 4
+				{ 4, 17906 }, -- Frostwolf Insignia Rank 3
+				{ 5, 17905 }, -- Frostwolf Insignia Rank 2
+				{ 6, 17690 }, -- Frostwolf Insignia Rank 1
+			},
+		},
 		PVP_RANKS,
 	},
 }

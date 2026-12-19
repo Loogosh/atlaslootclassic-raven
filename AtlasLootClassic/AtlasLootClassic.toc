@@ -64,9 +64,11 @@ MiniMapButton.lua
 Core\RavenCompat.lua
 
 Data\Token.lua
+Data\TokenRaven.lua
 Data\Profession.lua
 Data\ReagentIndex.lua
 Data\Recipe.lua
+Data\RecipeRaven.lua
 Data\Mount.lua
 Data\ContentPhase.lua
 Data\Droprate.lua
@@ -105,3 +107,4 @@ Addons\Sources.lua
 Addons\Reagents.lua
 Addons\Favourites.lua
 Addons\Favourites_GUI.lua
+Addons\Search.lua

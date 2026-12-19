@@ -119,25 +119,95 @@ function ItemFrame.OnClassFilterUpdate()
 	ItemFrame.UpdateFilter()
 end
 
+-- Enter / full query: search entire ItemDB (all loaded modules), not just this page.
 function ItemFrame.OnSearch(msg)
+	local Search = AtlasLoot.Addons and AtlasLoot.Addons.Search
+	if Search and Search.Query then
+		Search:Query(msg)
+		return
+	end
 	ItemFrame.SearchString = ( not msg or msg == "" ) and nil or slower(msg)
 	ItemFrame.UpdateFilter()
 end
 
 function ItemFrame.OnSearchClear()
+	local Search = AtlasLoot.Addons and AtlasLoot.Addons.Search
+	if Search and Search.Clear then
+		Search:Clear()
+		return
+	end
 	ItemFrame.SearchString = nil
+	ItemFrame.SearchMode = nil
+	ItemFrame.SearchItems = nil
 	ItemFrame.UpdateFilter()
 end
 
+-- While typing: keep light page filter only when NOT in full-search result mode.
 function ItemFrame.OnSearchTextChanged(msg)
+	if ItemFrame.SearchMode then
+		return
+	end
 	ItemFrame.SearchString = ( not msg or msg == "" ) and nil or slower(msg)
 	ItemFrame.UpdateFilter()
+end
+
+local function RefreshSearchResults()
+	local items = ItemFrame.SearchItems
+	if not items then return end
+	ItemFrame:ClearItems()
+	AtlasLoot.db.GUI.selected[5] = AtlasLoot.db.GUI.selected[5] or 0
+	ItemFrame.nextPage = nil
+	local page = AtlasLoot.db.GUI.selected[5] * 100
+	local tableType = { "Item", "Item" }
+	local title = ItemFrame.SearchTitle or (AL["Search Result"] or "Search Result")
+	GUI.frame.contentFrame.title.txt = title
+	if #items > 0 and items[#items][1] > 100 then
+		GUI.frame.contentFrame.title:SetText(format(PAGE_NAME_PAGE, title, AtlasLoot.db.GUI.selected[5] + 1, floor(items[#items][1] / 100) + 1))
+	else
+		GUI.frame.contentFrame.title:SetText(title)
+	end
+	GUI.frame.contentFrame.nextPageButton.info = nil
+	GUI.frame.contentFrame.prevPageButton.info = nil
+	local setn
+	for i = 1, #items do
+		local item = items[i]
+		local fixItemNum = item[1] - page
+		if ItemFrame.frame.ItemButtons[fixItemNum] then
+			ItemFrame.frame.ItemButtons[fixItemNum]:SetDifficultyID(1)
+			ItemFrame.frame.ItemButtons[fixItemNum]:SetNpcID(nil)
+			ItemFrame.frame.ItemButtons[fixItemNum]:SetPreSet(nil)
+			ItemFrame.frame.ItemButtons[fixItemNum]:SetContentTable(item, tableType)
+			setn = true
+		elseif fixItemNum > 100 then
+			GUI.frame.contentFrame.nextPageButton.info = tostring(AtlasLoot.db.GUI.selected[5] + 1)
+		end
+	end
+	if not setn and AtlasLoot.db.GUI.selected[5] ~= 0 then
+		AtlasLoot.db.GUI.selected[5] = 0
+		RefreshSearchResults()
+		return
+	end
+	if AtlasLoot.db.GUI.selected[5] - 1 >= 0 then
+		GUI.frame.contentFrame.prevPageButton.info = tostring(AtlasLoot.db.GUI.selected[5] - 1)
+	end
+	if GUI.RefreshNextPrevButtons then
+		GUI:RefreshNextPrevButtons()
+	end
+	-- Results are already filtered — show full alpha
+	for i = 1, 30 do
+		ItemFrame.frame.ItemButtons[i]:SetAlpha(1)
+	end
 end
 
 function ItemFrame:Refresh(skipProtect)
 	-- small spam protection
 	if not skipProtect and GetTime() - LastRefresh < 0.1 then return end
 	LastRefresh = GetTime()
+
+	if ItemFrame.SearchMode and ItemFrame.SearchItems then
+		RefreshSearchResults()
+		return
+	end
 
 	ItemFrame:ClearItems()
 	AtlasLoot.db.GUI.selected[5] = AtlasLoot.db.GUI.selected[5] or 0

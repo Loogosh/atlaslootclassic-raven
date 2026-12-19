@@ -657,8 +657,23 @@ function GUI:ShowLoadingInfo(addonName, noWipe, displayType)
 	GUI.frame.contentFrame.loadingDataText:Show()
 end
 
+local function ExitSearchMode()
+	local ItemFrame = AtlasLoot.GUI.ItemFrame
+	if ItemFrame and ItemFrame.SearchMode then
+		ItemFrame.SearchMode = nil
+		ItemFrame.SearchItems = nil
+		ItemFrame.SearchTitle = nil
+		ItemFrame.SearchString = nil
+		local box = GUI.frame and GUI.frame.contentFrame and GUI.frame.contentFrame.searchBox
+		if box and box.SetText then
+			box:SetText('')
+		end
+	end
+end
+
 local ModuleSelectFunction_FirstCall = true
 local function ModuleSelectFunction(self, id, arg)
+	ExitSearchMode()
 	db.selected[1] = id
 	if ModuleSelectFunction_FirstCall then
 		ModuleSelectFunction_FirstCall = false
@@ -673,6 +688,7 @@ end
 
 local SubCatSelectFunction_FirstCall = true
 local function SubCatSelectFunction(self, id, arg)
+	ExitSearchMode()
 	db.selected[2] = id
 	db.selected[3] = 0
 	local moduleData = AtlasLoot.ItemDB:Get(db.selected[1])
@@ -716,6 +732,7 @@ local function SubCatSelectFunction(self, id, arg)
 end
 
 local function BossSelectFunction(self, id, arg)
+	ExitSearchMode()
 	GUI.frame.extra:SetSelected(nil)
 	db.selected[3] = id
 	db.selected[5] = 0
@@ -737,6 +754,7 @@ local function BossSelectFunction(self, id, arg)
 end
 
 local function ExtraSelectFunction(self, id, arg)
+	ExitSearchMode()
 	GUI.frame.boss:SetSelected(nil)
 	db.selected[3] = id
 	db.selected[5] = 0

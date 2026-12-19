@@ -277,6 +277,17 @@ data["Ragefire"] = {
 				{ 1,  14149 }, -- Subterranean Cape
 				{ 2,  14148 }, -- Crystalline Cuffs
 				{ 3,  14145 }, -- Cursed Felblade
+				{ 4,  64 }, -- Fiery Cloak
+			},
+		},
+		
+		{ -- RFCOggleflint
+			name = AL["Oggleflint"],
+			[NORMAL_DIFF] = {
+				{ 1,  80700 }, -- Tribal Trogg Club
+				{ 2,  80701 }, -- Dusty Leather Pants
+				{ 3,  80702 }, -- Stitched Cloth Vest
+				{ 4,  17041 }, -- The Blazing Pan Cloth Vest
 			},
 		},
 		{ -- RFCJergosh
@@ -289,9 +300,22 @@ data["Ragefire"] = {
 				{ 1,  14150 }, -- Robe of Evocation
 				{ 2,  14147 }, -- Cavedweller Bracers
 				{ 3,  14151 }, -- Chanting Blade
+				{ 4,  80111 }, -- Ash-Covered Tunic
 			},
 		},
-	},
+	
+		{ -- RFCBazzalan
+			name = AL["Bazzalan"],
+			[NORMAL_DIFF] = {
+				{ 1,  80705 }, -- Satyr Poker
+				{ 2,  80704 }, -- Lavadrenched Chainmail
+				{ 3,  80703 }, -- Heated Leather Belt
+				{ 4,  5235 }, -- Cultist's Firestick
+				{ 6,  51217 }, -- Fashion Coin
+				{ 9,  12862 }, -- Burning Blade Grimoire
+			},
+		},
+},
 }
 
 data["WailingCaverns"] = {
@@ -317,6 +341,7 @@ data["WailingCaverns"] = {
 				{ 4,  6465 }, -- Robe of the Moccasin
 			},
 		},
+		
 		{ -- WCLadyAnacondra
 			name = AL["Lady Anacondra"],
 			npcID = 3671,
@@ -324,11 +349,15 @@ data["WailingCaverns"] = {
 			DisplayIDs = {{4313}},
 			AtlasMapBossID = 3,
 			[NORMAL_DIFF] = {
-				{ 1,  10412 }, -- Belt of the Fang
-				{ 3,  5404 }, -- Serpent's Shoulders
+				{ 1,  5404 }, -- Serpent's Shoulders
+				{ 2,  80709 }, -- Guardian Staff
+				{ 3,  10412 }, -- Belt of the Fang
 				{ 4,  6446 }, -- Snakeskin Bag
+				{ 6,  2190 }, -- Snakeswarm Robe
+				{ 7,  2189 }, -- Serpent Scale Mantle
 			},
 		},
+		
 		{ -- WCKresh
 			name = AL["Kresh"],
 			npcID = 3653,
@@ -337,7 +366,30 @@ data["WailingCaverns"] = {
 			AtlasMapBossID = 4,
 			[NORMAL_DIFF] = {
 				{ 1,  13245 }, -- Kresh's Back
-				{ 3,  6447 }, -- Worn Turtle Shell Shield
+				{ 2,  6447 }, -- Worn Turtle Shell Shield
+				{ 4,  80710 }, -- Turtle Scale Shoulderguards
+			},
+		},
+		
+		{ -- WCDeviateFaerieDragon
+			name = AL["Deviate Faerie Dragon"],
+			npcID = 5912,
+			Level = 20,
+			DisplayIDs = {{1267}},
+			AtlasMapBossID = 10,
+			specialType = "rare",
+			[NORMAL_DIFF] = {
+				{ 1,  5243 }, -- Firebelcher
+				{ 3,  6632 }, -- Feyscale Cloak
+			},
+		},
+		
+		{ -- WCZandara
+			name = AL["Zandara Windhoof"],
+			[NORMAL_DIFF] = {
+				{ 1,  55371 }, -- Windborne Sash
+				{ 2,  55369 }, -- Kolkar Marauder Gauntlets
+				{ 3,  55370 }, -- Totem of Static Charge
 			},
 		},
 		{ -- WCLordPythas
@@ -349,9 +401,11 @@ data["WailingCaverns"] = {
 			AtlasMapBossID = 5,
 			[NORMAL_DIFF] = {
 				{ 1,  6472 }, -- Stinging Viper
-				{ 3,  6473 }, -- Armor of the Fang
+				{ 2,  6473 }, -- Armor of the Fang
+				{ 4,  80711 }, -- Bracers of Wild Growth
 			},
 		},
+		
 		{ -- WCSkum
 			name = AL["Skum"],
 			npcID = 3674,
@@ -360,7 +414,17 @@ data["WailingCaverns"] = {
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
 				{ 1,  6449 }, -- Glowing Lizardscale Cloak
-				{ 3,  6448 }, -- Tail Spike
+				{ 2,  6448 }, -- Tail Spike
+				{ 4,  80712 }, -- Charged Leggings
+			},
+		},
+		
+		{ -- WCVangros
+			name = AL["Vangros"],
+			[NORMAL_DIFF] = {
+				{ 1,  55374 }, -- Enraging Waistwraps
+				{ 2,  55372 }, -- Band of the Claw
+				{ 3,  55373 }, -- Idol of the Apex Predator
 			},
 		},
 		{ -- WCLordSerpentis
@@ -376,6 +440,7 @@ data["WailingCaverns"] = {
 				{ 5,  6459 }, -- Savage Trodders
 			},
 		},
+		
 		{ -- WCVerdan
 			name = AL["Verdan the Everliving"],
 			npcID = 5775,
@@ -388,6 +453,7 @@ data["WailingCaverns"] = {
 				{ 4,  6629 }, -- Sporid Cape
 			},
 		},
+		
 		{ -- WCMutanus
 			name = AL["Mutanus the Devourer"],
 			npcID = 3654,
@@ -399,29 +465,52 @@ data["WailingCaverns"] = {
 				{ 1,  6461 }, -- Slime-encrusted Pads
 				{ 2,  6627 }, -- Mutant Scale Breastplate
 				{ 3,  6463 }, -- Deep Fathom Ring
-				{ 16,  10441 }, -- Glowing Shard
+				{ 4,  81006 }, -- Cowl of the Fang
+				{ 6,  10441 }, -- Glowing Shard
+				{ 7,  10657 }, -- Talbar Mantle
+				{ 8,  10658 }, -- Quagmire Galoshes
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- WCDeviateFaerieDragon
-			name = AL["Deviate Faerie Dragon"],
-			npcID = 5912,
-			Level = 20,
-			DisplayIDs = {{1267}},
-			AtlasMapBossID = 10,
-			specialType = "rare",
-			[NORMAL_DIFF] = {
-				{ 1,  5243 }, -- Firebelcher
-				{ 3,  6632 }, -- Feyscale Cloak
-			},
-		},
+		
 		{ -- WCTrash
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1,  10413 }, -- Gloves of the Fang
+				{ 3,  80807 }, -- Serpent's Bite
 			},
 		},
-	},
+	
+		{ -- WCBoahn
+			name = AL["Boahn"],
+			[NORMAL_DIFF] = {
+				{ 1,  5423 }, -- Boahn's Fang
+				{ 3,  5422 }, -- Brambleweed Leggings
+			},
+		},
+		{ -- WCKalldanFelmoon
+			name = AL["Kalldan Felmoon"],
+			[NORMAL_DIFF] = {
+				{ 1,  6476 }, -- Pattern: Deviate Scale Belt
+				{ 2,  6475 }, -- Pattern: Deviate Scale Gloves
+				{ 3,  6474 }, -- Pattern: Deviate Scale Cloak
+			},
+		},
+		{ -- WCMadMagglish
+			name = AL["Mad Magglish"],
+			[NORMAL_DIFF] = {
+				{ 1,  5334 }, -- 99-Year-Old Port
+			},
+		},
+		{ -- WCTrigoretheLasher
+			name = AL["Trigore the Lasher"],
+			[NORMAL_DIFF] = {
+				{ 1,  5426 }, -- Serpent's Kiss
+				{ 3,  5425 }, -- Runescale Girdle
+			},
+		},
+},
 }
 
 data["TheDeadmines"] = {
@@ -434,18 +523,29 @@ data["TheDeadmines"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {10, 17, 26},
 	items = {
-		{	--DMRhahkZor
+		{ -- DMJaredVoss
+			name = AL["Jared Voss"],
+			[NORMAL_DIFF] = {
+				{ 1,  55377 }, -- Chemist's Shawl
+				{ 2,  55375 }, -- Corrosive Vial
+				{ 3,  55376 }, -- Mixologist
+			},
+		},
+{	--DMRhahkZor
 			name = AL["Rhahk'Zor"],
 			npcID = 644,
 			Level = 19,
 			DisplayIDs = {{14403}},
 			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
-				{ 1, 872 },	-- Rockslicer
-				{ 3, 5187 },	-- Rhahk'Zor's Hammer
+				{ 1,  872 }, -- Rockslicer
+				{ 2,  5187 }, -- Rhahk'Zor's Hammer
+				{ 3,  80706 }, -- Ogremight Gauntlets
+				{ 4,  9496 }, -- Defias Mage Drape
 			},
 		},
-		{	--DMMinerJohnson
+		
+{	--DMMinerJohnson
 			name = AL["Miner Johnson"],
 			npcID = 3586,
 			Level = 19,
@@ -457,7 +557,8 @@ data["TheDeadmines"] = {
 				{ 3, 5444 },	-- Miner's Cape
 			},
 		},
-		{	--DMSneed
+		
+{	--DMSneed
 			name = AL["Sneed"],
 			npcID = 643,
 			Level = 20,
@@ -465,11 +566,14 @@ data["TheDeadmines"] = {
 			DisplayIDs = {{7125}},
 			AtlasMapBossID = 3,
 			[NORMAL_DIFF] = {
-				{ 1, 5194 },	-- Taskmaster Axe
-				{ 3, 5195 },	-- Gold-flecked Gloves
+				{ 1,  5194 }, -- Taskmaster Axe
+				{ 2,  5195 }, -- Gold-flecked Gloves
+				{ 3,  80707 }, -- Operator Boots
+				{ 4,  50256 }, -- Fractured Sword
 			},
 		},
-		{	--DMSneedsShredder
+		
+{	--DMSneedsShredder
 			name = AL["Sneed's Shredder"],
 			npcID = 642,
 			Level = 20,
@@ -480,7 +584,8 @@ data["TheDeadmines"] = {
 				{ 3, 2169 },	-- Buzzer Blade
 			},
 		},
-		{	--DMGilnid
+		
+{	--DMGilnid
 			name = AL["Gilnid"],
 			npcID = 1763,
 			Level = 20,
@@ -492,7 +597,16 @@ data["TheDeadmines"] = {
 				{ 3, 5199 },	-- Smelting Pants
 			},
 		},
-		{	--DMMrSmite
+		
+		{ -- DMHarvester
+			name = AL["Masterpiece Harvester"],
+			[NORMAL_DIFF] = {
+				{ 1,  55380 }, -- Craftsman's Pants
+				{ 2,  55378 }, -- Inventor's Mitts
+				{ 3,  55379 }, -- Slag Slugger
+			},
+		},
+{	--DMMrSmite
 			name = AL["Mr. Smite"],
 			npcID = 646,
 			Level = 20,
@@ -500,12 +614,30 @@ data["TheDeadmines"] = {
 			DisplayIDs = {{2026}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1, 7230 },	-- Smite's Mighty Hammer
-				{ 3, 5192 },	-- Thief's Blade
-				{ 4, 5196 },	-- Smite's Reaver
+				{ 1,  7230 }, -- Smite's Mighty Hammer
+				{ 2,  5192 }, -- Thief's Blade
+				{ 3,  5196 }, -- Smite's Reaver
+				{ 4,  81007 }, -- Blackened Defias Mask
 			},
 		},
-		{	--DMCaptainGreenskin
+		
+{	--DMCookie
+			name = AL["Cookie"],
+			npcID = 645,
+			Level = 20,
+			DisplayIDs = {{1305}},
+			specialType = "elite",
+			AtlasMapBossID = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  5198 }, -- Cookie's Stirring Rod
+				{ 2,  5197 }, -- Cookie's Tenderizer
+				{ 3,  80708 }, -- Cookie's Apron
+				{ 4,  9338 }, -- Murloc Eye on a String
+				{ 6,  8490 }, -- Cat Carrier (Siamese)
+			},
+		},
+		
+{	--DMCaptainGreenskin
 			name = AL["Captain Greenskin"],
 			npcID = 647,
 			Level = 20,
@@ -517,34 +649,60 @@ data["TheDeadmines"] = {
 				{ 4, 5200 },	-- Impaling Harpoon
 			},
 		},
-		{	--DMVanCleef
+		
+{	--DMVanCleef
 			name = AL["Edwin VanCleef"],
 			npcID = 639,
 			Level = 21,
 			DisplayIDs = {{2029}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1, 5193 },	-- Cape of the Brotherhood
-				{ 2, 5202 },	-- Corsair's Overshirt
-				{ 3, 10399 },	-- Blackened Defias Armor
-				{ 4, 5191 },	-- Cruel Barb
-				{ 6, 2874 },	-- An Unsent Letter
+				{ 1,  5193 }, -- Cape of the Brotherhood
+				{ 2,  5202 }, -- Corsair's Overshirt
+				{ 3,  10399 }, -- Blackened Defias Armor
+				{ 4,  5191 }, -- Cruel Barb
+				{ 5,  81005 }, -- Spiked Defias Spaulders
+				{ 6,  29980 }, -- Broken Stonemason's Guild Signet
+				{ 8,  2874 }, -- An Unsent Letter
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
-		{	--DMCookie
-			name = AL["Cookie"],
-			npcID = 645,
-			Level = 20,
-			DisplayIDs = {{1305}},
-			specialType = "elite",
-			AtlasMapBossID = 6,
+		
+{	--DMTrash
+			name = AL["Trash Mobs"],
+			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1, 5198 },	-- Cookie's Stirring Rod
-				{ 3, 5197 },	-- Cookie's Tenderizer
-				{ 5, 8490 },	-- Cat Carrier (Siamese)
+				{ 1,  8492 }, -- Parrot Cage (Green Wing Macaw)
+				{ 3,  80802 }, -- Goblin Mail Boots
+				{ 4,  80803 }, -- Goblin Mail Hauberk
+				{ 5,  1943 }, -- Goblin Mail Leggings
+				{ 7,  10401 }, -- Blackened Defias Gloves
+				{ 8,  10400 }, -- Blackened Defias Leggings
+				{ 9,  10402 }, -- Blackened Defias Boots
 			},
 		},
-		{	--DMDefiasGunpowder
+		
+		{ -- DMBrainwashedNoble
+			name = AL["Brainwashed Noble"],
+			[NORMAL_DIFF] = {
+				{ 1,  5967 }, -- Girdle of Nobility
+				{ 2,  3902 }, -- Staff of Nobles
+			},
+		},
+		{ -- DMForemanThistlenettle
+			name = AL["Foreman Thistlenettle"],
+			[NORMAL_DIFF] = {
+				{ 1,  1875 }, -- Thistlenettle's Badge
+			},
+		},
+		{ -- DMMarisaduPaige
+			name = AL["Marisa du'Paige"],
+			[NORMAL_DIFF] = {
+				{ 1,  3019 }, -- Noble's Robe
+				{ 2,  4660 }, -- Walking Boots
+			},
+		},
+{	--DMDefiasGunpowder
 			name = AL["Defias Gunpowder"],
 			ExtraList = true,
 			AtlasMapBossID = 5,
@@ -552,14 +710,8 @@ data["TheDeadmines"] = {
 				{ 1, 5397 },	-- Defias Gunpowder
 			},
 		},
-		{	--DMTrash
-			name = AL["Trash Mobs"],
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1, 8492 },	-- Parrot Cage (Green Wing Macaw)
-			},
-		},
-		KEYS,
+		
+KEYS,
 	}
 }
 
@@ -580,8 +732,11 @@ data["ShadowfangKeep"] = {
 			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
 				{ 1,  5254 }, -- Rugged Spaulders
+				{ 3,  80713 }, -- Padded Keeper Tunic
+				{ 4,  80714 }, -- Binding Chain
 			},
 		},
+		
 		{ -- SFKFelSteed
 			name = AL["Fel Steed / Shadow Charger"],
 			npcID = {3865, 3864},
@@ -593,6 +748,7 @@ data["ShadowfangKeep"] = {
 				{ 3,  932 }, -- Fel Steed Saddlebags
 			},
 		},
+		
 		{ -- SFKRazorclawtheButcher
 			name = AL["Razorclaw the Butcher"],
 			npcID = 3886,
@@ -605,6 +761,7 @@ data["ShadowfangKeep"] = {
 				{ 4,  6633 }, -- Butcher's Slicer
 			},
 		},
+		
 		{ -- SFKSilverlaine
 			name = AL["Baron Silverlaine"],
 			npcID = 3887,
@@ -613,9 +770,11 @@ data["ShadowfangKeep"] = {
 			AtlasMapBossID = 5,
 			[NORMAL_DIFF] = {
 				{ 1,  6321 }, -- Silverlaine's Family Seal
-				{ 3,  6323 }, -- Baron's Scepter
+				{ 2,  6323 }, -- Baron's Scepter
+				{ 4,  80715 }, -- Gloves of the Lifted Cup
 			},
 		},
+		
 		{ -- SFKSpringvale
 			name = AL["Commander Springvale"],
 			npcID = 4278,
@@ -624,9 +783,11 @@ data["ShadowfangKeep"] = {
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
 				{ 1,  6320 }, -- Commander's Crest
-				{ 3,  3191 }, -- Arced War Axe
+				{ 2,  3191 }, -- Arced War Axe
+				{ 4,  80717 }, -- Commander's Greaves
 			},
 		},
+		
 		{ -- SFKSever
 			name = AL["Sever"],
 			npcID = 14682,
@@ -638,6 +799,7 @@ data["ShadowfangKeep"] = {
 				{ 2,  23171 }, -- The Axe of Severing
 			},
 		},
+		
 		{ -- SFKOdotheBlindwatcher
 			name = AL["Odo the Blindwatcher"],
 			npcID = 4279,
@@ -649,6 +811,7 @@ data["ShadowfangKeep"] = {
 				{ 3,  6319 }, -- Girdle of the Blindwatcher
 			},
 		},
+		
 		{ -- SFKDeathswornCaptain
 			name = AL["Deathsworn Captain"],
 			npcID = 3872,
@@ -661,16 +824,7 @@ data["ShadowfangKeep"] = {
 				{ 3,  6641 }, -- Haunting Blade
 			},
 		},
-		{ -- SFKArugalsVoidwalker
-			name = AL["Arugal's Voidwalker"],
-			npcID = 4627,
-			Level = {24, 25},
-			DisplayIDs = {{1131}},
-			AtlasMapBossID = 10,
-			[NORMAL_DIFF] = {
-				{ 1,  5943 }, -- Rift Bracers
-			},
-		},
+		
 		{ -- SFKFenrustheDevourer
 			name = AL["Fenrus the Devourer"],
 			npcID = 4274,
@@ -682,6 +836,18 @@ data["ShadowfangKeep"] = {
 				{ 2,  3230 }, -- Black Wolf Bracers
 			},
 		},
+		
+		{ -- SFKArugalsVoidwalker
+			name = AL["Arugal's Voidwalker"],
+			npcID = 4627,
+			Level = {24, 25},
+			DisplayIDs = {{1131}},
+			AtlasMapBossID = 10,
+			[NORMAL_DIFF] = {
+				{ 1,  5943 }, -- Rift Bracers
+			},
+		},
+		
 		{ -- SFKWolfMasterNandos
 			name = AL["Wolf Master Nandos"],
 			npcID = 3927,
@@ -690,9 +856,11 @@ data["ShadowfangKeep"] = {
 			AtlasMapBossID = 11,
 			[NORMAL_DIFF] = {
 				{ 1,  3748 }, -- Feline Mantle
-				{ 3,  6314 }, -- Wolfmaster Cape
+				{ 2,  6314 }, -- Wolfmaster Cape
+				{ 4,  80716 }, -- Claw of the Worgen
 			},
 		},
+		
 		{ -- SFKArchmageArugal
 			name = AL["Archmage Arugal"],
 			npcID = 4275,
@@ -703,6 +871,17 @@ data["ShadowfangKeep"] = {
 				{ 1,  6324 }, -- Robes of Arugal
 				{ 2,  6392 }, -- Belt of Arugal
 				{ 3,  6220 }, -- Meteor Shard
+				{ 5,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- SFKPrelate
+			name = AL["Prelate Ironmane"],
+			[NORMAL_DIFF] = {
+				{ 1,  55382 }, -- Mitre of the First Light
+				{ 2,  55383 }, -- Prelate's Sigil
+				{ 3,  55384 }, -- Hilt of Radiance
+				{ 4,  55385 }, -- Signet of Faded Sermons
 			},
 		},
 		{ -- SFKTrash
@@ -722,6 +901,7 @@ data["ShadowfangKeep"] = {
 				{ 11, 1484 }, -- Witching Stave
 			},
 		},
+		
 		{ -- SFKJordansHammer
 			name = AL["Jordan's Smithing Hammer"],
 			ExtraList = true,
@@ -730,6 +910,7 @@ data["ShadowfangKeep"] = {
 				{ 1,  6895 }, -- Jordan's Smithing Hammer
 			},
 		},
+		
 		{ -- SFKBookofUr
 			name = AL["The Book of Ur"],
 			ExtraList = true,
@@ -738,7 +919,8 @@ data["ShadowfangKeep"] = {
 				{ 1,  6283 }, -- The Book of Ur
 			},
 		},
-	},
+	
+},
 }
 
 data["BlackfathomDeeps"] = {
@@ -758,9 +940,11 @@ data["BlackfathomDeeps"] = {
 			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
 				{ 1,  6907 }, -- Tortoise Armor
-				{ 3,  6908 }, -- Ghamoo-ra's Bind
+				{ 2,  6908 }, -- Ghamoo-ra's Bind
+				{ 4,  80718 }, -- Ghamoo-ra's Guard
 			},
 		},
+		
 		{ -- BFDLadySarevess
 			name = AL["Lady Sarevess"],
 			npcID = 4831,
@@ -773,6 +957,7 @@ data["BlackfathomDeeps"] = {
 				{ 4,  11121 }, -- Darkwater Talwar
 			},
 		},
+		
 		{ -- BFDGelihast
 			name = AL["Gelihast"],
 			npcID = 6243,
@@ -781,10 +966,12 @@ data["BlackfathomDeeps"] = {
 			AtlasMapBossID = 5,
 			[NORMAL_DIFF] = {
 				{ 1,  6906 }, -- Algae Fists
-				{ 3,  6905 }, -- Reef Axe
-				{ 5,  1470 }, -- Murloc Skin Bag
+				{ 2,  6905 }, -- Reef Axe
+				{ 4,  80720 }, -- Deep Striders
+				{ 6,  1470 }, -- Murloc Skin Bag
 			},
 		},
+		
 		{ -- BFDBaronAquanis
 			name = AL["Baron Aquanis"],
 			npcID = 12876,
@@ -793,6 +980,18 @@ data["BlackfathomDeeps"] = {
 			AtlasMapBossID = 7,
 			[NORMAL_DIFF] = {
 				{ 1,  16782 }, -- Strange Water Globe
+				{ 2,  16886 }, -- Outlaw Sabre
+				{ 3,  16887 }, -- Witch's Finger
+			},
+		},
+		
+		{ -- BFDVelthelaxx
+			name = AL["Velthelaxx the Defiler"],
+			[NORMAL_DIFF] = {
+				{ 1,  58123 }, -- Felhoof Sabatons
+				{ 2,  58121 }, -- Totem of the Corrupted Current
+				{ 3,  58122 }, -- Bracers of Sinister Rites
+				{ 4,  58120 }, -- Cowl of Whispering Shadows
 			},
 		},
 		{ -- BFDTwilightLordKelris
@@ -803,9 +1002,11 @@ data["BlackfathomDeeps"] = {
 			AtlasMapBossID = 8,
 			[NORMAL_DIFF] = {
 				{ 1,  1155 }, -- Rod of the Sleepwalker
-				{ 3,  6903 }, -- Gaze Dreamer Pants
+				{ 2,  6903 }, -- Gaze Dreamer Pants
+				{ 4,  80719 }, -- Pendant of the Deeps
 			},
 		},
+		
 		{ -- BFDOldSerrakis
 			name = AL["Old Serra'kis"],
 			npcID = 4830,
@@ -818,6 +1019,7 @@ data["BlackfathomDeeps"] = {
 				{ 4,  6902 }, -- Bands of Serra'kis
 			},
 		},
+		
 		{ -- BFDAkumai
 			name = AL["Aku'mai"],
 			npcID = 4829,
@@ -828,8 +1030,10 @@ data["BlackfathomDeeps"] = {
 				{ 1,  6911 }, -- Moss Cinch
 				{ 2,  6910 }, -- Leech Pants
 				{ 3,  6909 }, -- Strike of the Hydra
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BFDTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -847,7 +1051,8 @@ data["BlackfathomDeeps"] = {
 				{ 11, 2271 }, -- Staff of the Blessed Seer
 			},
 		},
-	},
+	
+},
 }
 
 data["TheStockade"] = {
@@ -859,6 +1064,13 @@ data["TheStockade"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {15, 24, 32},
 	items = {
+		{ -- SWStTargorr
+			name = AL["Targorr the Dread"],
+			[NORMAL_DIFF] = {
+				{ 1,  80721 }, -- Heavy Prison Cuffs
+				{ 2,  80722 }, -- Dreadskull Pauldrons
+			},
+		},
 		{ -- SWStKamDeepfury
 			name = AL["Kam Deepfury"],
 			npcID = 1666,
@@ -867,6 +1079,32 @@ data["TheStockade"] = {
 			AtlasMapBossID = 2,
 			[NORMAL_DIFF] = {
 				{ 1,  2280 }, -- Kam's Walking Stick
+				{ 3,  80723 }, -- Nail on a Plank
+			},
+		},
+		
+		{ -- SWStHamhock
+			name = AL["Hamhock"],
+			[NORMAL_DIFF] = {
+				{ 1,  80724 }, -- Cell Heater
+				{ 2,  80725 }, -- Hamhock's Nose Ring
+			},
+		},
+		{ -- SWStDextren
+			name = AL["Dextren Ward"],
+			[NORMAL_DIFF] = {
+				{ 1,  80726 }, -- Gravedigger Boots
+				{ 2,  80727 }, -- Broken Bottle
+				{ 3,  80728 }, -- Stormwind Guard Spear
+			},
+		},
+		{ -- SWStBazil
+			name = AL["Bazil Thredd"],
+			[NORMAL_DIFF] = {
+				{ 1,  80729 }, -- Standard Issue Tunic
+				{ 2,  80730 }, -- Convict Moccasins
+				{ 3,  80731 }, -- Runed Hookblade
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
 		{ -- SWStBruegalIronknuckle
@@ -882,14 +1120,17 @@ data["TheStockade"] = {
 				{ 3,  2942 }, -- Iron Knuckles
 			},
 		},
+		
 		{ -- SWStTrash
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1,  1076 }, -- Defias Renegade Ring
+				{ 1,  80796 }, -- Tattered Cloak of the Insurgency
+				{ 2,  1076 }, -- Defias Renegade Ring
 			},
 		},
-	},
+	
+},
 }
 
 data["Gnomeregan"] = {
@@ -901,15 +1142,6 @@ data["Gnomeregan"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {19, 29, 38},
 	items = {
-		{ -- GnTechbot
-			name = AL["Techbot"],
-			npcID = 6231,
-			Level = 26,
-			DisplayIDs = {{7288}},
-			[NORMAL_DIFF] = {
-				{ 1,  9444 }, -- Techbot CPU Shell
-			},
-		},
 		{ -- GnGrubbis
 			name = AL["Grubbis"],
 			npcID = 7361,
@@ -918,8 +1150,12 @@ data["Gnomeregan"] = {
 			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
 				{ 1,  9445 }, -- Grubbis Paws
+				{ 3,  80737 }, -- Irradiated Ring
+				{ 4,  80738 }, -- Basilisk Scale Boots
+				{ 5,  80739 }, -- Rockbiter
 			},
 		},
+		
 		{ -- GnViscousFallout
 			name = AL["Viscous Fallout"],
 			npcID = 7079,
@@ -932,6 +1168,7 @@ data["Gnomeregan"] = {
 				{ 3,  9452 }, -- Hydrocane
 			},
 		},
+		
 		{ -- GnElectrocutioner6000
 			name = AL["Electrocutioner 6000"],
 			npcID = 6235,
@@ -945,6 +1182,7 @@ data["Gnomeregan"] = {
 				{ 6,  6893 }, -- Workshop Key
 			},
 		},
+		
 		{ -- GnCrowdPummeler960
 			name = AL["Crowd Pummeler 9-60"],
 			npcID = 6229,
@@ -953,9 +1191,12 @@ data["Gnomeregan"] = {
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
 				{ 1,  9449 }, -- Manual Crowd Pummeler
-				{ 3,  9450 }, -- Gnomebot Operating Boots
+				{ 2,  9450 }, -- Gnomebot Operating Boots
+				{ 4,  80740 }, -- Pummeler Gauntlet
+				{ 6,  81275 }, -- Intact Pounder Mainframe
 			},
 		},
+		
 		{ -- GnDIAmbassador
 			name = AL["Dark Iron Ambassador"],
 			npcID = 6228,
@@ -969,6 +1210,7 @@ data["Gnomeregan"] = {
 				{ 3,  9457 }, -- Royal Diplomatic Scepter
 			},
 		},
+		
 		{ -- GnMekgineerThermaplugg
 			name = AL["Mekgineer Thermaplugg"],
 			npcID = 7800,
@@ -980,16 +1222,20 @@ data["Gnomeregan"] = {
 				{ 2,  9461 }, -- Charged Gear
 				{ 3,  9458 }, -- Thermaplugg's Central Core
 				{ 4,  9459 }, -- Thermaplugg's Left Arm
-				{ 16, 4415 }, -- Schematic: Craftsman's Monocle
-				--{ 17, 4393 }, -- Craftsman's Monocle
-				{ 17, 4413 }, -- Schematic: Discombobulator Ray
-				--{ 20, 4388 }, -- Discombobulator Ray
-				{ 18, 4411 }, -- Schematic: Flame Deflector
-				--{ 23, 4376 }, -- Flame Deflector
-				{ 19, 7742 }, -- Schematic: Gnomish Cloaking Device
-				--{ 26, 4397 }, -- Gnomish Cloaking Device
+				{ 6,  60098 }, -- Hypertech Battery Pack
+				{ 13,  4415 }, -- Schematic: Craftsman's Monocle
+				{ 14,  4393 }, -- Craftsman's Monocle
+				{ 16,  4413 }, -- Schematic: Discombobulator Ray
+				{ 17,  4388 }, -- Discombobulator Ray
+				{ 19,  4411 }, -- Schematic: Flame Deflector
+				{ 20,  4376 }, -- Flame Deflector
+				{ 22,  7742 }, -- Schematic: Gnomish Cloaking Device
+				{ 23,  4397 }, -- Gnomish Cloaking Device
+				{ 25,  51801 }, -- Schematic: Hypertech Battery Pack
+				{ 29,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- GnTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -1003,20 +1249,69 @@ data["Gnomeregan"] = {
 				{ 7,  9488 }, -- Oscillating Power Hammer
 				{ 8,  9486 }, -- Supercharger Battle Axe
 				{ 9,  9490 }, -- Gizmotron Megachopper
-				{ 11, 9489 }, -- Gyromatic Icemaker
-				{ 16, 9327 }, -- Security DELTA Data Access Card
-				{ 18, 7191 }, -- Fused Wiring
-				{ 19, 9308 }, -- Grime-Encrusted Object
-				{ 20, 9326 }, -- Grime-Encrusted Ring
-				{ 22, 9279 }, -- White Punch Card
-				{ 23, 9280 }, -- Yellow Punch Card
-				{ 24, 9282 }, -- Blue Punch Card
-				{ 25, 9281 }, -- Red Punch Card
-				{ 26, 9316 }, -- Prismatic Punch Card
+				{ 10,  80798 }, -- Charged Servo Arm
+				{ 16,  9327 }, -- Security DELTA Data Access Card
+				{ 18,  7191 }, -- Fused Wiring
+				{ 19,  9308 }, -- Grime-Encrusted Object
+				{ 20,  9326 }, -- Grime-Encrusted Ring
+				{ 21,  9588 }, -- Nogg's Gold Ring
+				{ 23,  9279 }, -- White Punch Card
+				{ 24,  9280 }, -- Yellow Punch Card
+				{ 25,  9282 }, -- Blue Punch Card
+				{ 26,  9281 }, -- Red Punch Card
+				{ 27,  9316 }, -- Prismatic Punch Card
 			},
 		},
 
-	},
+	
+		{ -- GnNamdoBizzfizzle
+			name = AL["Namdo Bizzfizzle"],
+			[NORMAL_DIFF] = {
+				{ 1,  14639 }, -- Schematic: Minor Recombobulator
+			},
+		},
+		{ -- GnOutsideTrash
+			name = AL["Outside Trash"],
+			[NORMAL_DIFF] = {
+				{ 1,  9279 }, -- White Punch Card
+			},
+		},
+		{ -- GnPunchographA
+			name = AL["Punchograph A"],
+			[NORMAL_DIFF] = {
+				{ 1,  9280 }, -- Yellow Punch Card
+			},
+		},
+		{ -- GnPunchographB
+			name = AL["Punchograph B"],
+			[NORMAL_DIFF] = {
+				{ 1,  9282 }, -- Blue Punch Card
+			},
+		},
+		{ -- GnPunchographC
+			name = AL["Punchograph C"],
+			[NORMAL_DIFF] = {
+				{ 1,  9281 }, -- Red Punch Card
+			},
+		},
+		{ -- GnPunchographD
+			name = AL["Punchograph D"],
+			[NORMAL_DIFF] = {
+				{ 1,  9316 }, -- Prismatic Punch Card
+			},
+		},
+		{ -- GnTechbot
+			name = AL["Techbot"],
+			npcID = 6231,
+			Level = 26,
+			DisplayIDs = {{7288}},
+			[NORMAL_DIFF] = {
+				{ 1,  9444 }, -- Techbot CPU Shell
+				{ 3,  9277 }, -- Techbot's Memory Core
+			},
+		},
+		
+},
 }
 
 data["RazorfenKraul"] = {
@@ -1036,8 +1331,11 @@ data["RazorfenKraul"] = {
 			AtlasMapBossID = 2,
 			[NORMAL_DIFF] = {
 				{ 1,  6681 }, -- Thornspike
+				{ 3,  80732 }, -- Boar Tamer Gloves
+				{ 4,  80733 }, -- Cursed Thornblade
 			},
 		},
+		
 		{ -- RFKDeathSpeakerJargba
 			name = AL["Death Speaker Jargba"],
 			npcID = 4428,
@@ -1050,6 +1348,7 @@ data["RazorfenKraul"] = {
 				{ 4,  6682 }, -- Death Speaker Robes
 			},
 		},
+		
 		{ -- RFKOverlordRamtusk
 			name = AL["Overlord Ramtusk"],
 			npcID = 4420,
@@ -1058,9 +1357,11 @@ data["RazorfenKraul"] = {
 			AtlasMapBossID = 4,
 			[NORMAL_DIFF] = {
 				{ 1,  6687 }, -- Corpsemaker
-				{ 3,  6686 }, -- Tusken Helm
+				{ 2,  6686 }, -- Tusken Helm
+				{ 3,  80734 }, -- Quilguard Legguards
 			},
 		},
+		
 		{ -- RFKRazorfenSpearhide
 			name = AL["Razorfen Spearhide"],
 			npcID = 4438,
@@ -1071,6 +1372,7 @@ data["RazorfenKraul"] = {
 				{ 1,  6679 }, -- Armor Piercer
 			},
 		},
+		
 		{ -- RFKAgathelos
 			name = AL["Agathelos the Raging"],
 			npcID = 4422,
@@ -1079,9 +1381,13 @@ data["RazorfenKraul"] = {
 			AtlasMapBossID = 5,
 			[NORMAL_DIFF] = {
 				{ 1,  6691 }, -- Swinetusk Shank
-				{ 3,  6690 }, -- Ferine Leggings
+				{ 2,  80736 }, -- Rageboar Harness
+				{ 3,  80735 }, -- Warded Boarleather Belt
+				{ 4,  6690 }, -- Ferine Leggings
+				{ 6,  69170 }, -- Ivory Boar
 			},
 		},
+		
 		{ -- RFKBlindHunter
 			name = AL["Blind Hunter"],
 			npcID = 4425,
@@ -1095,6 +1401,7 @@ data["RazorfenKraul"] = {
 				{ 3,  6696 }, -- Nightstalker Bow
 			},
 		},
+		
 		{ -- RFKCharlgaRazorflank
 			name = AL["Charlga Razorflank"],
 			npcID = 4421,
@@ -1105,9 +1412,14 @@ data["RazorfenKraul"] = {
 				{ 1,  6693 }, -- Agamaggan's Clutch
 				{ 2,  6694 }, -- Heart of Agamaggan
 				{ 3,  6692 }, -- Pronged Reaver
-				{ 16,  17008 }, -- Small Scroll
+				{ 5,  17008 }, -- Small Scroll
+				{ 6,  17043 }, -- Zealot's Robe
+				{ 7,  17042 }, -- Nail Spitter
+				{ 8,  17039 }, -- Skullbreaker
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- RFKEarthcallerHalmgar
 			name = AL["Earthcaller Halmgar"],
 			npcID = 4842,
@@ -1120,23 +1432,36 @@ data["RazorfenKraul"] = {
 				{ 3,  6688 }, -- Whisperwind Headdress
 			},
 		},
+		
+		{ -- RFKRotthorn
+			name = AL["Rotthorn"],
+			[NORMAL_DIFF] = {
+				{ 1,  58089 }, -- Thornlash Branch
+				{ 2,  58090 }, -- Seed of Writhing Growth
+				{ 3,  58091 }, -- Idol of the Thorned Grove
+				{ 4,  50800 }, -- Bramblethorn Girdle
+				{ 6,  41853 }, -- Tainted Brambleheart
+			},
+		},
 		{ -- RFKTrash
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
-				{ 1,  2264 }, -- Mantle of Thieves
-				{ 2,  1488 }, -- Avenger's Armor
-				{ 3,  4438 }, -- Pugilist Bracers
-				{ 4,  1978 }, -- Wolfclaw Gloves
-				{ 5,  2039 }, -- Plains Ring
-				{ 6,  1727 }, -- Sword of Decay
-				{ 7,  776 }, -- Vendetta
-				{ 8,  1976 }, -- Slaghammer
-				{ 9,  1975 }, -- Pysan's Old Greatsword
-				{ 10, 2549 }, -- Staff of the Shade
+				{ 1,  80789 }, -- Sharpsight Eyepatch
+				{ 2,  2264 }, -- Mantle of Thieves
+				{ 3,  1488 }, -- Avenger's Armor
+				{ 4,  4438 }, -- Pugilist Bracers
+				{ 5,  1978 }, -- Wolfclaw Gloves
+				{ 6,  2039 }, -- Plains Ring
+				{ 7,  1727 }, -- Sword of Decay
+				{ 8,  776 }, -- Vendetta
+				{ 9,  1976 }, -- Slaghammer
+				{ 10,  1975 }, -- Pysan's Old Greatsword
+				{ 11,  2549 }, -- Staff of the Shade
 			},
 		},
-	},
+	
+},
 }
 
 data["ScarletMonasteryGraveyard"] = {
@@ -1150,7 +1475,6 @@ data["ScarletMonasteryGraveyard"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {20, 26, 36},
 	items = {
-		-- Graveyard
 		{ -- SMVishas
 			name = AL["Interrogator Vishas"],
 			npcID = 3983,
@@ -1163,31 +1487,22 @@ data["ScarletMonasteryGraveyard"] = {
 				{ 3,  7683 }, -- Bloody Brass Knuckles
 			},
 		},
-		{ -- SMAzshir
-			name = AL["Azshir the Sleepless"],
-			npcID = 6490,
-			Level = 33,
-			DisplayIDs = {{5534}},
-			SubAreaID = 24000,
-			AtlasMapBossID = "1'",
-			specialType = "rare",
+		
+		{ -- SMDukeDreadmoore
+			name = AL["Duke Dreadmoore"],
 			[NORMAL_DIFF] = {
-				{ 1,  7709 }, -- Blighted Leggings
-				{ 2,  7708 }, -- Necrotic Wand
-				{ 3,  7731 }, -- Ghostshard Talisman
+				{ 1,  55386 }, -- Harbinger Girdle
+				{ 2,  55387 }, -- Introduction to the Dark Arts
+				{ 3,  55388 }, -- Slain Sentry's Ring
+				{ 4,  55389 }, -- Ghoulskin Treads
 			},
 		},
-		{ -- SMFallenChampion
-			name = AL["Fallen Champion"],
-			npcID = 6488,
-			Level = 33,
-			DisplayIDs = {{5230}},
-			specialType = "rare",
-			AtlasMapBossID = "1'",
+		{ -- SMScorn
+			name = AL["Scorn"],
 			[NORMAL_DIFF] = {
-				{ 1,  7691 }, -- Embalmed Shroud
-				{ 2,  7690 }, -- Ebon Vise
-				{ 3,  7689 }, -- Morbid Dawn
+				{ 1,  23169 }, -- Scorn's Icy Choker
+				{ 2,  23170 }, -- The Frozen Clutch
+				{ 3,  23168 }, -- Scorn's Focal Dagger
 			},
 		},
 		{ -- SMIronspine
@@ -1203,6 +1518,36 @@ data["ScarletMonasteryGraveyard"] = {
 				{ 3,  7686 }, -- Ironspine's Eye
 			},
 		},
+		
+		{ -- SMAzshir
+			name = AL["Azshir the Sleepless"],
+			npcID = 6490,
+			Level = 33,
+			DisplayIDs = {{5534}},
+			SubAreaID = 24000,
+			AtlasMapBossID = "1'",
+			specialType = "rare",
+			[NORMAL_DIFF] = {
+				{ 1,  7709 }, -- Blighted Leggings
+				{ 2,  7708 }, -- Necrotic Wand
+				{ 3,  7731 }, -- Ghostshard Talisman
+			},
+		},
+		
+		{ -- SMFallenChampion
+			name = AL["Fallen Champion"],
+			npcID = 6488,
+			Level = 33,
+			DisplayIDs = {{5230}},
+			specialType = "rare",
+			AtlasMapBossID = "1'",
+			[NORMAL_DIFF] = {
+				{ 1,  7691 }, -- Embalmed Shroud
+				{ 2,  7690 }, -- Ebon Vise
+				{ 3,  7689 }, -- Morbid Dawn
+			},
+		},
+		
 		{ -- SMBloodmageThalnos
 			name = AL["Bloodmage Thalnos"],
 			npcID = 4543,
@@ -1215,6 +1560,7 @@ data["ScarletMonasteryGraveyard"] = {
 				{ 3,  7684 }, -- Bloodmage Mantle
 			},
 		},
+		
 		{ -- SMGTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -1235,7 +1581,8 @@ data["ScarletMonasteryGraveyard"] = {
 				{ 14, 7730 }, -- Cobalt Crusher
 			},
 		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -1250,7 +1597,6 @@ data["ScarletMonasteryLibrary"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {20, 29, 39},
 	items = {
-		-- Library
 		{ -- SMHoundmasterLoksey
 			name = AL["Houndmaster Loksey"],
 			npcID = 3974,
@@ -1262,6 +1608,16 @@ data["ScarletMonasteryLibrary"] = {
 				{ 1,  7710 }, -- Loksey's Training Stick
 				{ 3,  7756 }, -- Dog Training Gloves
 				{ 4,  3456 }, -- Dog Whistle
+			},
+		},
+		
+		{ -- SMBrotherWystan
+			name = AL["Brother Wystan"],
+			[NORMAL_DIFF] = {
+				{ 1,  55470 }, -- Libram of Radiance
+				{ 2,  55471 }, -- Wystan's Steel Fist
+				{ 3,  55473 }, -- Pendant of Scarlet Rage
+				{ 4,  55472 }, -- Swiftstrike Kilt
 			},
 		},
 		{ -- SMDoan
@@ -1278,6 +1634,7 @@ data["ScarletMonasteryLibrary"] = {
 				{ 5,  7711 }, -- Robe of Doan
 			},
 		},
+		
 		{ -- SMLTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -1307,7 +1664,14 @@ data["ScarletMonasteryLibrary"] = {
 				{ 23, 7757 }, -- Windweaver Staff
 			},
 		},
-		{
+		
+		{ -- SMDoansBox
+			name = AL["Doan's Strongbox"],
+			[NORMAL_DIFF] = {
+				{ 2,  7146 }, -- The Scarlet Key
+			},
+		},
+{
 			name = AL["Doan's Strongbox"],
 			ExtraList = true,
 			AtlasMapBossID = "1'",
@@ -1315,7 +1679,8 @@ data["ScarletMonasteryLibrary"] = {
 				{ 1,  7146 }, -- The Scarlet Key
 			},
 		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -1330,7 +1695,6 @@ data["ScarletMonasteryArmory"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {20, 32, 42},
 	items = {
-		-- Armory
 		{ -- SMHerod
 			name = AL["Herod"],
 			npcID = 3975,
@@ -1343,6 +1707,16 @@ data["ScarletMonasteryArmory"] = {
 				{ 2,  7718 }, -- Herod's Shoulder
 				{ 3,  10330 }, -- Scarlet Leggings
 				{ 4,  7717 }, -- Ravager
+			},
+		},
+		
+		{ -- SMQuartermaster
+			name = AL["Armory Quartermaster Daghelm"],
+			[NORMAL_DIFF] = {
+				{ 1,  55475 }, -- Cuffs of Evocation
+				{ 2,  55477 }, -- Loop of Focused Magic
+				{ 3,  55476 }, -- Treads of Renewal
+				{ 4,  55474 }, -- Balanced Razor Shivs
 			},
 		},
 		{ -- SMATrash
@@ -1375,7 +1749,8 @@ data["ScarletMonasteryArmory"] = {
 				{ 26, 23192 }, -- Tabard of the Scarlet Crusade
 			},
 		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -1390,7 +1765,6 @@ data["ScarletMonasteryCathedral"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {20, 35, 45},
 	items = {
-		-- Cathedral
 		{ -- SMFairbanks
 			name = AL["High Inquisitor Fairbanks"],
 			npcID = 4542,
@@ -1403,6 +1777,7 @@ data["ScarletMonasteryCathedral"] = {
 				{ 3,  19509 }, -- Dusty Mail Boots
 			},
 		},
+		
 		{ -- SMMograine
 			name = AL["Scarlet Commander Mograine"],
 			npcID = 3976,
@@ -1416,6 +1791,7 @@ data["ScarletMonasteryCathedral"] = {
 				{ 4,  7723 }, -- Mograine's Might
 			},
 		},
+		
 		{ -- SMWhitemane
 			name = AL["High Inquisitor Whitemane"],
 			npcID = 3977,
@@ -1428,6 +1804,7 @@ data["ScarletMonasteryCathedral"] = {
 				{ 3,  7721 }, -- Hand of Righteousness
 			},
 		},
+		
 		{ -- SMCTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -1460,7 +1837,8 @@ data["ScarletMonasteryCathedral"] = {
 				{ 27, 10329 }, -- Scarlet Belt
 			},
 		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -1479,7 +1857,10 @@ data["ScarletMonastery"] = {
 			DisplayIDs = {{2044}},
 			[NORMAL_DIFF] = {
 				{ 1,  7682 }, -- Torturing Poker
-				{ 3,  7683 }, -- Bloody Brass Knuckles
+				{ 2,  7683 }, -- Bloody Brass Knuckles
+				{ 4,  80741 }, -- Torturer's Girdle
+				{ 5,  80742 }, -- Searing Cowl
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
 		{ -- SMAzshir
@@ -1521,7 +1902,9 @@ data["ScarletMonastery"] = {
 			DisplayIDs = {{11396}},
 			[NORMAL_DIFF] = {
 				{ 1,  7685 }, -- Orb of the Forgotten Seer
-				{ 3,  7684 }, -- Bloodmage Mantle
+				{ 2,  7684 }, -- Bloodmage Mantle
+				{ 4,  80743 }, -- Darkcaster Gloves
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
 		-- Library
@@ -1531,8 +1914,9 @@ data["ScarletMonastery"] = {
 			DisplayIDs = {{2040}},
 			[NORMAL_DIFF] = {
 				{ 1,  7710 }, -- Loksey's Training Stick
-				{ 3,  7756 }, -- Dog Training Gloves
-				{ 4,  3456 }, -- Dog Whistle
+				{ 2,  7756 }, -- Dog Training Gloves
+				{ 3,  3456 }, -- Dog Whistle
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
 		{ -- SMDoan
@@ -1542,8 +1926,9 @@ data["ScarletMonastery"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  7714 }, -- Hypnotic Blade
 				{ 2,  7713 }, -- Illusionary Rod
-				{ 4,  7712 }, -- Mantle of Doan
-				{ 5,  7711 }, -- Robe of Doan
+				{ 3,  7712 }, -- Mantle of Doan
+				{ 4,  7711 }, -- Robe of Doan
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
 		-- Armory
@@ -1556,6 +1941,7 @@ data["ScarletMonastery"] = {
 				{ 2,  7718 }, -- Herod's Shoulder
 				{ 3,  10330 }, -- Scarlet Leggings
 				{ 4,  7717 }, -- Ravager
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
 		-- Cathedral
@@ -1578,6 +1964,8 @@ data["ScarletMonastery"] = {
 				{ 2,  10330 }, -- Scarlet Leggings
 				{ 3,  7726 }, -- Aegis of the Scarlet Commander
 				{ 4,  7723 }, -- Mograine's Might
+				{ 6,  51804 }, -- Libram of the Resolute
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
 		{ -- SMWhitemane
@@ -1588,6 +1976,7 @@ data["ScarletMonastery"] = {
 				{ 1,  7720 }, -- Whitemane's Chapeau
 				{ 2,  7722 }, -- Triune Amulet
 				{ 3,  7721 }, -- Hand of Righteousness
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
 
@@ -1599,17 +1988,19 @@ data["ScarletMonastery"] = {
 				{ 1,  5819 }, -- Sunblaze Coif
 				{ 2,  7727 }, -- Watchman Pauldrons
 				{ 3,  7728 }, -- Beguiler Robes
-				{ 4,  7754 }, -- Harbinger Boots
-				{ 5,  10332 }, -- Scarlet Boots
-				{ 6,  2262 }, -- Mark of Kern
-				{ 7,  7787 }, -- Resplendent Guardian
-				{ 8,  7729 }, -- Chesterfall Musket
-				{ 9,  7761 }, -- Steelclaw Reaver
-				{ 10, 7752 }, -- Dreamslayer
-				{ 11, 8226 }, -- The Butcher
-				{ 12, 7786 }, -- Headsplitter
-				{ 13, 7753 }, -- Bloodspiller
-				{ 14, 7730 }, -- Cobalt Crusher
+				{ 4,  80791 }, -- Robe of Divinity
+				{ 5,  7754 }, -- Harbinger Boots
+				{ 6,  10332 }, -- Scarlet Boots
+				{ 7,  2262 }, -- Mark of Kern
+				{ 8,  7787 }, -- Resplendent Guardian
+				{ 9,  7729 }, -- Chesterfall Musket
+				{ 10,  7761 }, -- Steelclaw Reaver
+				{ 11,  7752 }, -- Dreamslayer
+				{ 12,  8226 }, -- The Butcher
+				{ 13,  7786 }, -- Headsplitter
+				{ 14,  7753 }, -- Bloodspiller
+				{ 15,  7730 }, -- Cobalt Crusher
+				{ 16,  80794 }, -- Ironfist
 			},
 		},
 		{ -- SMLTrash
@@ -1617,28 +2008,32 @@ data["ScarletMonastery"] = {
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1,  5819 }, -- Sunblaze Coif
-				{ 2,  7755 }, -- Flintrock Shoulders
-				{ 3,  7727 }, -- Watchman Pauldrons
-				{ 4,  7728 }, -- Beguiler Robes
-				{ 5,  7759 }, -- Archon Chestpiece
-				{ 6,  7760 }, -- Warchief Kilt
-				{ 7,  7754 }, -- Harbinger Boots
-				{ 8,  10332 }, -- Scarlet Boots
-				{ 9,  1992 }, -- Swampchill Fetish
-				{ 10, 2262 }, -- Mark of Kern
-				{ 11, 7787 }, -- Resplendent Guardian
-				{ 12, 7729 }, -- Chesterfall Musket
-				{ 13, 7761 }, -- Steelclaw Reaver
-				{ 14, 7752 }, -- Dreamslayer
-				{ 15, 8226 }, -- The Butcher
-				{ 16, 7786 }, -- Headsplitter
-				{ 17, 5756 }, -- Sliverblade
-				{ 18, 7736 }, -- Fight Club
-				{ 19, 8225 }, -- Tainted Pierce
-				{ 20, 7753 }, -- Bloodspiller
-				{ 21, 7730 }, -- Cobalt Crusher
-				{ 22, 7758 }, -- Ruthless Shiv
-				{ 23, 7757 }, -- Windweaver Staff
+				{ 2,  80790 }, -- Attuned Shoulders
+				{ 3,  7755 }, -- Flintrock Shoulders
+				{ 4,  7727 }, -- Watchman Pauldrons
+				{ 5,  7728 }, -- Beguiler Robes
+				{ 6,  80791 }, -- Robe of Divinity
+				{ 7,  7759 }, -- Archon Chestpiece
+				{ 8,  7760 }, -- Warchief Kilt
+				{ 9,  7754 }, -- Harbinger Boots
+				{ 10,  10332 }, -- Scarlet Boots
+				{ 11,  1992 }, -- Swampchill Fetish
+				{ 12,  2262 }, -- Mark of Kern
+				{ 13,  7787 }, -- Resplendent Guardian
+				{ 14,  7729 }, -- Chesterfall Musket
+				{ 15,  7761 }, -- Steelclaw Reaver
+				{ 16,  7752 }, -- Dreamslayer
+				{ 17,  8226 }, -- The Butcher
+				{ 18,  7786 }, -- Headsplitter
+				{ 19,  5756 }, -- Sliverblade
+				{ 20,  7736 }, -- Fight Club
+				{ 21,  8225 }, -- Tainted Pierce
+				{ 22,  7753 }, -- Bloodspiller
+				{ 23,  7730 }, -- Cobalt Crusher
+				{ 24,  7758 }, -- Ruthless Shiv
+				{ 25,  7757 }, -- Windweaver Staff
+				{ 26,  80794 }, -- Ironfist
+				{ 27,  80799 }, -- Wand of Divine Justice
 			},
 		},
 		{ -- SMATrash
@@ -1654,21 +2049,22 @@ data["ScarletMonastery"] = {
 				{ 7,  10332 }, -- Scarlet Boots
 				{ 8,  1992 }, -- Swampchill Fetish
 				{ 9,  2262 }, -- Mark of Kern
-				{ 10, 7787 }, -- Resplendent Guardian
-				{ 11, 7729 }, -- Chesterfall Musket
-				{ 12, 7761 }, -- Steelclaw Reaver
-				{ 13, 7752 }, -- Dreamslayer
-				{ 14, 8226 }, -- The Butcher
-				{ 15, 7786 }, -- Headsplitter
-				{ 16, 5756 }, -- Sliverblade
-				{ 17, 7736 }, -- Fight Club
-				{ 18, 8225 }, -- Tainted Pierce
-				{ 19, 7753 }, -- Bloodspiller
-				{ 20, 7730 }, -- Cobalt Crusher
-				{ 21, 7757 }, -- Windweaver Staff
-				{ 23, 10333 }, -- Scarlet Wristguards
-				{ 24, 10329 }, -- Scarlet Belt
-				{ 26, 23192 }, -- Tabard of the Scarlet Crusade
+				{ 10,  7787 }, -- Resplendent Guardian
+				{ 11,  7729 }, -- Chesterfall Musket
+				{ 12,  7761 }, -- Steelclaw Reaver
+				{ 13,  7752 }, -- Dreamslayer
+				{ 14,  8226 }, -- The Butcher
+				{ 15,  7786 }, -- Headsplitter
+				{ 16,  5756 }, -- Sliverblade
+				{ 17,  7736 }, -- Fight Club
+				{ 18,  8225 }, -- Tainted Pierce
+				{ 19,  80792 }, -- Hushblade
+				{ 20,  7753 }, -- Bloodspiller
+				{ 21,  7730 }, -- Cobalt Crusher
+				{ 22,  7757 }, -- Windweaver Staff
+				{ 24,  10333 }, -- Scarlet Wristguards
+				{ 25,  10329 }, -- Scarlet Belt
+				{ 27,  23192 }, -- Tabard of the Scarlet Crusade
 			},
 		},
 		{ -- SMCTrash
@@ -1684,23 +2080,24 @@ data["ScarletMonastery"] = {
 				{ 7,  7754 }, -- Harbinger Boots
 				{ 8,  10332 }, -- Scarlet Boots
 				{ 9,  1992 }, -- Swampchill Fetish
-				{ 10, 2262 }, -- Mark of Kern
-				{ 11, 7787 }, -- Resplendent Guardian
-				{ 12, 7729 }, -- Chesterfall Musket
-				{ 13, 7761 }, -- Steelclaw Reaver
-				{ 14, 7752 }, -- Dreamslayer
-				{ 15, 8226 }, -- The Butcher
-				{ 16, 7786 }, -- Headsplitter
-				{ 17, 5756 }, -- Sliverblade
-				{ 18, 7736 }, -- Fight Club
-				{ 19, 8225 }, -- Tainted Pierce
-				{ 20, 7753 }, -- Bloodspiller
-				{ 21, 7730 }, -- Cobalt Crusher
-				{ 22, 7758 }, -- Ruthless Shiv
-				{ 23, 7757 }, -- Windweaver Staff
-				{ 25, 10328 }, -- Scarlet Chestpiece
-				{ 26, 10331 }, -- Scarlet Gauntlets
-				{ 27, 10329 }, -- Scarlet Belt
+				{ 10,  2262 }, -- Mark of Kern
+				{ 11,  7787 }, -- Resplendent Guardian
+				{ 12,  7729 }, -- Chesterfall Musket
+				{ 13,  7761 }, -- Steelclaw Reaver
+				{ 14,  7752 }, -- Dreamslayer
+				{ 15,  8226 }, -- The Butcher
+				{ 16,  7786 }, -- Headsplitter
+				{ 17,  5756 }, -- Sliverblade
+				{ 18,  7736 }, -- Fight Club
+				{ 19,  8225 }, -- Tainted Pierce
+				{ 20,  80792 }, -- Hushblade
+				{ 21,  7753 }, -- Bloodspiller
+				{ 22,  7730 }, -- Cobalt Crusher
+				{ 23,  7758 }, -- Ruthless Shiv
+				{ 24,  7757 }, -- Windweaver Staff
+				{ 26,  10328 }, -- Scarlet Chestpiece
+				{ 27,  10331 }, -- Scarlet Gauntlets
+				{ 28,  10329 }, -- Scarlet Belt
 			},
 		},
 		KEYS,
@@ -1727,8 +2124,39 @@ data["RazorfenDowns"] = {
 				{ 1,  10776 }, -- Silky Spider Cape
 				{ 2,  10775 }, -- Carapace of Tuten'kash
 				{ 3,  10777 }, -- Arachnid Gloves
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- RFDLadyF
+			name = AL["Lady Falther'ess"],
+			npcID = 14686,
+			DisplayIDs = {{10698}},
+			AtlasMapBossID = 2,
+			ContentPhase = 6,
+			specialType = "scourgeInvasion",
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 1,  23178 }, -- Mantle of Lady Falther'ess
+				{ 2,  23177 }, -- Lady Falther'ess' Finger
+			},
+		},
+		
+		{ -- RFDPlaguemaw
+			name = AL["Plaguemaw the Rotting"],
+			npcID = 7356,
+			Level = 40,
+			DisplayIDs = {{6124}},
+			AtlasMapBossID = 7,
+			[NORMAL_DIFF] = {
+				{ 1,  10766 }, -- Plaguerot Sprig
+				{ 2,  10760 }, -- Swine Fists
+				{ 4,  80744 }, -- Plaguerot Staff
+				{ 6,  51217 }, -- Fashion Coin
+			},
+		},
+
+		
 		{ -- RFDMordreshFireEye
 			name = AL["Mordresh Fire Eye"],
 			npcID = 7357,
@@ -1739,8 +2167,10 @@ data["RazorfenDowns"] = {
 				{ 1,  10769 }, -- Glowing Eye of Mordresh
 				{ 2,  10771 }, -- Deathmage Sash
 				{ 3,  10770 }, -- Mordresh's Lifeless Skull
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- RFDGlutton
 			name = AL["Glutton"],
 			npcID = 8567,
@@ -1749,7 +2179,19 @@ data["RazorfenDowns"] = {
 			AtlasMapBossID = 4,
 			[NORMAL_DIFF] = {
 				{ 1,  10774 }, -- Fleshhide Shoulders
-				{ 3,  10772 }, -- Glutton's Cleaver
+				{ 2,  10772 }, -- Glutton's Cleaver
+				{ 4,  80745 }, -- Abomination Crossbow
+				{ 6,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- RFDDeathProphet
+			name = AL["Death Prophet Rakameg"],
+			[NORMAL_DIFF] = {
+				{ 1,  58173 }, -- Thorngorged Fleshgloves
+				{ 2,  58174 }, -- Totem of the Rotten Roots
+				{ 3,  58172 }, -- Thornspine
+				{ 4,  58175 }, -- Blood-etched Fetish
 			},
 		},
 		{ -- RFDRagglesnout
@@ -1765,6 +2207,7 @@ data["RazorfenDowns"] = {
 				{ 3,  10758 }, -- X'caliboar
 			},
 		},
+		
 		{ -- RFDAmnennar
 			name = AL["Amnennar the Coldbringer"],
 			npcID = 7358,
@@ -1776,21 +2219,11 @@ data["RazorfenDowns"] = {
 				{ 2,  10762 }, -- Robes of the Lich
 				{ 3,  10764 }, -- Deathchill Armor
 				{ 4,  10761 }, -- Coldrage Dagger
-				{ 6,  10765 }, -- Bonefingers
+				{ 5,  10765 }, -- Bonefingers
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- RFDPlaguemaw
-			name = AL["Plaguemaw the Rotting"],
-			npcID = 7356,
-			Level = 40,
-			DisplayIDs = {{6124}},
-			AtlasMapBossID = 7,
-			[NORMAL_DIFF] = {
-				{ 1,  10766 }, -- Plaguerot Sprig
-				{ 3,  10760 }, -- Swine Fists
-			},
-		},
-
+		
 		{ -- RFDTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -1808,19 +2241,7 @@ data["RazorfenDowns"] = {
 				{ 11, 10573 }, -- Boneslasher
 			},
 		},
-		{ -- RFDLadyF
-			name = AL["Lady Falther'ess"],
-			npcID = 14686,
-			DisplayIDs = {{10698}},
-			AtlasMapBossID = 2,
-			ContentPhase = 6,
-			specialType = "scourgeInvasion",
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1,  23178 }, -- Mantle of Lady Falther'ess
-				{ 2,  23177 }, -- Lady Falther'ess' Finger
-			},
-		},
+		
 		{ -- RFDHenryStern
 			name = AL["Henry Stern"],
 			npcID = 8696,
@@ -1832,7 +2253,8 @@ data["RazorfenDowns"] = {
 				{ 2,  10841 }, -- Goldthorn Tea
 			},
 		},
-	},
+	
+},
 }
 
 data["Uldaman"] = {
@@ -1844,18 +2266,6 @@ data["Uldaman"] = {
 	AtlasMapFile = {"Uldaman", "UldamanEnt"},
 	LevelRange = {30, 41, 51},
 	items = {
-		{ -- UldEric
-			name = AL["Eric \"The Swift\""],
-			npcID = 6907,
-			Level = 40,
-			DisplayIDs = {{5708}},
-			AtlasMapBossID = 1,
-			[NORMAL_DIFF] = {
-				{ 1,  9394 }, -- Horned Viking Helmet
-				{ 3,  9398 }, -- Worn Running Boots
-				{ 5,  2459 }, -- Swiftness Potion
-			},
-		},
 		{ -- UldBaelog
 			name = AL["Baelog"],
 			npcID = 6906,
@@ -1868,6 +2278,7 @@ data["Uldaman"] = {
 				{ 5,  9400 }, -- Baelog's Shortbow
 			},
 		},
+		
 		{ -- UldOlaf
 			name = AL["Olaf"],
 			npcID = 6908,
@@ -1880,6 +2291,20 @@ data["Uldaman"] = {
 				{ 4,  1177 }, -- Oil of Olaf
 			},
 		},
+		
+		{ -- UldEric
+			name = AL["Eric \"The Swift\""],
+			npcID = 6907,
+			Level = 40,
+			DisplayIDs = {{5708}},
+			AtlasMapBossID = 1,
+			[NORMAL_DIFF] = {
+				{ 1,  9394 }, -- Horned Viking Helmet
+				{ 3,  9398 }, -- Worn Running Boots
+				{ 5,  2459 }, -- Swiftness Potion
+			},
+		},
+		
 		{ -- UldRevelosh
 			name = AL["Revelosh"],
 			npcID = 6910,
@@ -1894,6 +2319,7 @@ data["Uldaman"] = {
 				{ 6,  7741 }, -- The Shaft of Tsol
 			},
 		},
+		
 		{ -- UldIronaya
 			name = AL["Ironaya"],
 			npcID = 7228,
@@ -1904,8 +2330,10 @@ data["Uldaman"] = {
 				{ 1,  9409 }, -- Ironaya's Bracers
 				{ 2,  9407 }, -- Stoneweaver Leggings
 				{ 3,  9408 }, -- Ironshod Bludgeon
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- UldAncientStoneKeeper
 			name = AL["Ancient Stone Keeper"],
 			npcID = 7206,
@@ -1914,9 +2342,11 @@ data["Uldaman"] = {
 			AtlasMapBossID = 7,
 			[NORMAL_DIFF] = {
 				{ 1,  9410 }, -- Cragfists
-				{ 3,  9411 }, -- Rockshard Pauldrons
+				{ 2,  9411 }, -- Rockshard Pauldrons
+				{ 4,  80746 }, -- Rockshard Guard
 			},
 		},
+		
 		{ -- UldGalgannFirehammer
 			name = AL["Galgann Firehammer"],
 			npcID = 7291,
@@ -1930,6 +2360,7 @@ data["Uldaman"] = {
 				{ 5,  9419 }, -- Galgann's Firehammer
 			},
 		},
+		
 		{ -- UldGrimlok
 			name = AL["Grimlok"],
 			npcID = 4854,
@@ -1939,9 +2370,11 @@ data["Uldaman"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  9415 }, -- Grimlok's Tribal Vestments
 				{ 2,  9416 }, -- Grimlok's Charge
-				{ 4,  9414 }, -- Oilskin Leggings
+				{ 3,  9414 }, -- Oilskin Leggings
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- UldArchaedas
 			name = AL["Archaedas"],
 			npcID = 2748,
@@ -1952,37 +2385,73 @@ data["Uldaman"] = {
 				{ 1,  11118 }, -- Archaedic Stone
 				{ 2,  9413 }, -- The Rockpounder
 				{ 3,  9418 }, -- Stoneslayer
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- UldTrash
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1,  9431 }, -- Papal Fez
 				{ 2,  9429 }, -- Miner's Hat of the Deep
-				{ 3,  9420 }, -- Adventurer's Pith Helmet
-				{ 4,  9430 }, -- Spaulders of a Lost Age
-				{ 5,  9397 }, -- Energy Cloak
-				{ 6,  9406 }, -- Spirewind Fetter
-				{ 7,  9428 }, -- Unearthed Bands
-				{ 8,  9432 }, -- Skullplate Bracers
-				{ 9,  9396 }, -- Legguards of the Vault
-				{ 10, 9393 }, -- Beacon of Hope
-				{ 12, 7666 }, -- Shattered Necklace
-				--{ 13, 7673 }, -- Talvash's Enhancing Necklace
-				{ 16, 9381 }, -- Earthen Rod
-				{ 17, 9426 }, -- Monolithic Bow
-				{ 18, 9422 }, -- Shadowforge Bushmaster
-				{ 19, 9465 }, -- Digmaster 5000
-				{ 20, 9384 }, -- Stonevault Shiv
-				{ 21, 9386 }, -- Excavator's Brand
-				{ 22, 9427 }, -- Stonevault Bonebreaker
-				{ 23, 9392 }, -- Annealed Blade
-				{ 24, 9424 }, -- Ginn-su Sword
-				{ 25, 9383 }, -- Obsidian Cleaver
-				{ 26, 9425 }, -- Pendulum of Doom
-				{ 27, 9423 }, -- The Jackhammer
-				{ 28, 9391 }, -- The Shoveler
+				{ 3,  80810 }, -- Lost Defender's Helmet
+				{ 4,  9420 }, -- Adventurer's Pith Helmet
+				{ 5,  9430 }, -- Spaulders of a Lost Age
+				{ 6,  9397 }, -- Energy Cloak
+				{ 7,  9406 }, -- Spirewind Fetter
+				{ 8,  9428 }, -- Unearthed Bands
+				{ 9,  9432 }, -- Skullplate Bracers
+				{ 10,  9396 }, -- Legguards of the Vault
+				{ 11,  9393 }, -- Beacon of Hope
+				{ 13,  7666 }, -- Shattered Necklace
+				{ 14,  7673 }, -- Talvash's Enhancing Necklace
+				{ 16,  9381 }, -- Earthen Rod
+				{ 17,  9426 }, -- Monolithic Bow
+				{ 18,  9422 }, -- Shadowforge Bushmaster
+				{ 19,  9465 }, -- Digmaster 5000
+				{ 20,  9384 }, -- Stonevault Shiv
+				{ 21,  9386 }, -- Excavator's Brand
+				{ 22,  9427 }, -- Stonevault Bonebreaker
+				{ 23,  9392 }, -- Annealed Blade
+				{ 24,  9424 }, -- Ginn-su Sword
+				{ 25,  9383 }, -- Obsidian Cleaver
+				{ 26,  9425 }, -- Pendulum of Doom
+				{ 27,  9423 }, -- The Jackhammer
+				{ 28,  9391 }, -- The Shoveler
+			},
+		},
+		
+		{ -- UldGarrettFamilyChest
+			name = AL["Garrett Family Chest"],
+			[NORMAL_DIFF] = {
+				{ 1,  8026 }, -- Garrett Family Treasure
+			},
+		},
+		{ -- UldKromStoutarmChest
+			name = AL["Krom Stoutarm's Chest"],
+			[NORMAL_DIFF] = {
+				{ 1,  8027 }, -- Krom Stoutarm's Treasure
+			},
+		},
+		{ -- UldMagreganDeepshadow
+			name = AL["Magregan Deepshadow"],
+			[NORMAL_DIFF] = {
+				{ 1,  4635 }, -- Hammertoe's Amulet
+			},
+		},
+		{ -- UldShovelphlange
+			name = AL["Digmaster Shovelphlange"],
+			[NORMAL_DIFF] = {
+				{ 1,  9375 }, -- Expert Goldminer's Helmet
+				{ 2,  9378 }, -- Shovelphlange's Mining Axe
+				{ 4,  9382 }, -- Tromping Miner's Boots
+			},
+		},
+		{ -- UldTabletofRyuneh
+			name = AL["Tablet of Ryun'eh"],
+			[NORMAL_DIFF] = {
+				{ 1,  4631 }, -- Tablet of Ryun'eh
 			},
 		},
 		{ -- UldBaelogsChest
@@ -1993,6 +2462,7 @@ data["Uldaman"] = {
 				{ 1,  7740 }, -- Gni'kiv Medallion
 			},
 		},
+		
 		{ -- UldShadowforgeCache
 			name = AL["Shadowforge Cache"],
 			ExtraList = true,
@@ -2001,6 +2471,7 @@ data["Uldaman"] = {
 				{ 1,  7669 }, -- Shattered Necklace Ruby
 			},
 		},
+		
 		{ -- UldTabletofWill
 			name = AL["Tablet of Will"],
 			ExtraList = true,
@@ -2009,7 +2480,8 @@ data["Uldaman"] = {
 				{ 1,  5824 }, -- Tablet of Will
 			},
 		},
-	},
+	
+},
 }
 
 data["Zul'Farrak"] = {
@@ -2031,32 +2503,12 @@ data["Zul'Farrak"] = {
 				{ 1,  9640 }, -- Vice Grips
 				{ 2,  9641 }, -- Lifeblood Amulet
 				{ 3,  9639 }, -- The Hand of Antu'sul
-				{ 5,  9379 }, -- Sang'thraze the Deflector
+				{ 4,  9379 }, -- Sang'thraze the Deflector
+				{ 5,  9372 }, -- Sul'thraze the Lasher
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- ZFThekatheMartyr
-			name = AL["Theka the Martyr"],
-			npcID = 7272,
-			Level = {45, 46},
-			DisplayIDs = {{6696}},
-			AtlasMapBossID = 2,
-			specialType = "quest",
-			[NORMAL_DIFF] = {
-				{ 1,  10660 }, -- First Mosh'aru Tablet
-			},
-		},
-		{ -- ZFSandarrDunereaver
-			name = AL["Sandarr Dunereaver"],
-			npcID = 10080,
-			Level = 45,
-			DisplayIDs = {{9291}},
-			IgnoreAsSource = true,
-			--AtlasMapBossID = 2,
-			specialType = "rare",
-			[NORMAL_DIFF] = {
-				{ 1,  9523, [ATLASLOOT_IT_AMOUNT1] = "2-4" }, -- First Mosh'aru Tablet
-			},
-		},
+		
 		{ -- ZFWitchDoctorZumrah
 			name = AL["Witch Doctor Zum'rah"],
 			npcID = 7271,
@@ -2066,19 +2518,11 @@ data["Zul'Farrak"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  18083 }, -- Jumanza Grips
 				{ 2,  18082 }, -- Zum'rah's Vexing Cane
+				{ 4,  51803 }, -- Totem of the Endless Flicker
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- ZFNekrumGutchewer
-			name = AL["Nekrum Gutchewer"],
-			npcID = 7796,
-			Level = {45, 46},
-			DisplayIDs = {{6690}},
-			AtlasMapBossID = 4,
-			specialType = "quest",
-			[NORMAL_DIFF] = {
-				{ 1,  9471 }, -- Nekrum's Medallion
-			},
-		},
+		
 		{ -- ZFSezzziz
 			name = AL["Shadowpriest Sezz'ziz"],
 			npcID = 7275,
@@ -2090,8 +2534,10 @@ data["Zul'Farrak"] = {
 				{ 2,  9473 }, -- Jinxed Hoodoo Skin
 				{ 3,  9474 }, -- Jinxed Hoodoo Kilt
 				{ 4,  9475 }, -- Diabolic Skiver
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- ZFDustwraith
 			name = AL["Dustwraith"],
 			npcID = 10081,
@@ -2103,39 +2549,19 @@ data["Zul'Farrak"] = {
 				{ 1,  12471 }, -- Desertwalker Cane
 			},
 		},
-		{ -- ZFSandfury
-			name = AL["Sandfury Executioner"],
-			npcID = 7274,
-			Level = 46,
-			DisplayIDs = {{6440}},
-			AtlasMapBossID = 5,
-			[NORMAL_DIFF] = {
-				{ 1,  8444 }, -- Executioner's Key
-			},
-		},
-		{ -- ZFSergeantBly
-			name = AL["Sergeant Bly"],
-			npcID = 7604,
+		
+		{ -- ZFZerillis
+			name = AL["Zerillis"],
+			npcID = 10082,
 			Level = 45,
-			DisplayIDs = {{6433}},
-			AtlasMapBossID = 5,
-			specialType = "quest",
+			DisplayIDs = {{9293}},
+			AtlasMapBossID = 8,
+			specialType = "rare",
 			[NORMAL_DIFF] = {
-				{ 1,  8548 }, -- Divino-matic Rod
+				{ 1,  12470 }, -- Sandstalker Ankleguards
 			},
 		},
-		{ -- ZFHydromancerVelratha
-			name = AL["Hydromancer Velratha"],
-			npcID = 7795,
-			Level = 46,
-			DisplayIDs = {{6685}},
-			AtlasMapBossID = 6,
-			specialType = "quest",
-			[NORMAL_DIFF] = {
-				{ 1,  9234 }, -- Tiara of the Deep
-				{ 2,  10661 }, -- Second Mosh'aru Tablet
-			},
-		},
+		
 		{ -- ZFGahzrilla
 			name = AL["Gahz'rilla"],
 			npcID = 7273,
@@ -2144,9 +2570,12 @@ data["Zul'Farrak"] = {
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
 				{ 1,  9469 }, -- Gahz'rilla Scale Armor
-				{ 3,  9467 }, -- Gahz'rilla Fang
+				{ 2,  9467 }, -- Gahz'rilla Fang
+				{ 4,  80747 }, -- Electrified Gloves
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- ZFChiefUkorzSandscalp
 			name = AL["Chief Ukorz Sandscalp"],
 			npcID = 7267,
@@ -2158,18 +2587,28 @@ data["Zul'Farrak"] = {
 				{ 2,  9476 }, -- Big Bad Pauldrons
 				{ 3,  9478 }, -- Ripsaw
 				{ 4,  9477 }, -- The Chief's Enforcer
-				{ 6,  11086 }, -- Jang'thraze the Protector
+				{ 5,  11086 }, -- Jang'thraze the Protector
+				{ 6,  9372 }, -- Sul'thraze the Lasher
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- ZFZerillis
-			name = AL["Zerillis"],
-			npcID = 10082,
-			Level = 45,
-			DisplayIDs = {{9293}},
-			AtlasMapBossID = 8,
-			specialType = "rare",
+		
+		{ -- ZFZeljeb
+			name = AL["Zel'jeb the Ancient"],
 			[NORMAL_DIFF] = {
-				{ 1,  12470 }, -- Sandstalker Ankleguards
+				{ 1,  58116 }, -- Bloodstained Fangblade
+				{ 2,  58117 }, -- Staff of the Bloodbound
+				{ 3,  58119 }, -- Bracers of the Bloodbound
+				{ 4,  58118 }, -- Sash of Ritual Scars
+			},
+		},
+		{ -- ZFChampion
+			name = AL["Champion Razjal the Quick"],
+			[NORMAL_DIFF] = {
+				{ 1,  58092 }, -- Champion's Sandhelm
+				{ 2,  58093 }, -- Libram of the Farraki Zealot
+				{ 3,  58094 }, -- Gilded Blade of Razjal
+				{ 4,  58095 }, -- Talisman of the Sandborn
 			},
 		},
 		{ -- ZFTrash
@@ -2190,7 +2629,81 @@ data["Zul'Farrak"] = {
 				{ 13, 9243 }, -- Shriveled Heart
 			},
 		},
-	},
+	
+		{ -- ZFThekatheMartyr
+			name = AL["Theka the Martyr"],
+			npcID = 7272,
+			Level = {45, 46},
+			DisplayIDs = {{6696}},
+			AtlasMapBossID = 2,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  10660 }, -- First Mosh'aru Tablet
+			},
+		},
+		
+		{ -- ZFSandarrDunereaver
+			name = AL["Sandarr Dunereaver"],
+			npcID = 10080,
+			Level = 45,
+			DisplayIDs = {{9291}},
+			IgnoreAsSource = true,
+			--AtlasMapBossID = 2,
+			specialType = "rare",
+			[NORMAL_DIFF] = {
+				{ 1,  9523, [ATLASLOOT_IT_AMOUNT1] = "2-4" }, -- First Mosh'aru Tablet
+			},
+		},
+		
+		{ -- ZFNekrumGutchewer
+			name = AL["Nekrum Gutchewer"],
+			npcID = 7796,
+			Level = {45, 46},
+			DisplayIDs = {{6690}},
+			AtlasMapBossID = 4,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  9471 }, -- Nekrum's Medallion
+			},
+		},
+		
+		{ -- ZFSandfury
+			name = AL["Sandfury Executioner"],
+			npcID = 7274,
+			Level = 46,
+			DisplayIDs = {{6440}},
+			AtlasMapBossID = 5,
+			[NORMAL_DIFF] = {
+				{ 1,  8444 }, -- Executioner's Key
+			},
+		},
+		
+		{ -- ZFSergeantBly
+			name = AL["Sergeant Bly"],
+			npcID = 7604,
+			Level = 45,
+			DisplayIDs = {{6433}},
+			AtlasMapBossID = 5,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  8548 }, -- Divino-matic Rod
+			},
+		},
+		
+		{ -- ZFHydromancerVelratha
+			name = AL["Hydromancer Velratha"],
+			npcID = 7795,
+			Level = 46,
+			DisplayIDs = {{6685}},
+			AtlasMapBossID = 6,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  9234 }, -- Tiara of the Deep
+				{ 2,  10661 }, -- Second Mosh'aru Tablet
+			},
+		},
+		
+},
 }
 
 data["Maraudon"] = {
@@ -2202,16 +2715,6 @@ data["Maraudon"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {25, 46, 55},
 	items = {
-		{ -- MaraKhanVeng
-			name = AL["Veng"],
-			npcID = 13738,
-			DisplayIDs = {{9418}},
-			AtlasMapBossID = 1,
-			specialType = "quest",
-			[NORMAL_DIFF] = {
-				{ 1,  17765 }, -- Gem of the Fifth Khan
-			},
-		},
 		{ -- MaraNoxxion
 			name = AL["Noxxion"],
 			npcID = 13282,
@@ -2224,6 +2727,7 @@ data["Maraudon"] = {
 				{ 3,  17745 }, -- Noxious Shooter
 			},
 		},
+		
 		{ -- MaraRazorlash
 			name = AL["Razorlash"],
 			npcID = 12258,
@@ -2233,20 +2737,12 @@ data["Maraudon"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  17749 }, -- Phytoskin Spaulders
 				{ 2,  17748 }, -- Vinerot Sandals
-				{ 4,  17750 }, -- Chloromesh Girdle
-				{ 5,  17751 }, -- Brusslehide Leggings
+				{ 3,  17750 }, -- Chloromesh Girdle
+				{ 4,  17751 }, -- Brusslehide Leggings
+				{ 6,  51802 }, -- Idol of Evergrowth
 			},
 		},
-		{ -- MaraKhanMaraudos
-			name = AL["Maraudos"],
-			npcID = 13739,
-			DisplayIDs = {{9441}},
-			AtlasMapBossID = 4,
-			specialType = "quest",
-			[NORMAL_DIFF] = {
-				{ 1,  17764 }, -- Gem of the Fourth Khan
-			},
-		},
+		
 		{ -- MaraLordVyletongue
 			name = AL["Lord Vyletongue"],
 			npcID = 12236,
@@ -2257,8 +2753,10 @@ data["Maraudon"] = {
 				{ 1,  17755 }, -- Satyrmane Sash
 				{ 2,  17754 }, -- Infernal Trickster Leggings
 				{ 3,  17752 }, -- Satyr's Lash
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- MaraMeshlok
 			name = AL["Meshlok the Harvester"],
 			npcID = 12237,
@@ -2272,6 +2770,7 @@ data["Maraudon"] = {
 				{ 3,  17742 }, -- Fungus Shroud Armor
 			},
 		},
+		
 		{ -- MaraCelebras
 			name = AL["Celebras the Cursed"],
 			npcID = 12225,
@@ -2282,8 +2781,10 @@ data["Maraudon"] = {
 				{ 1,  17740 }, -- Soothsayer's Headdress
 				{ 2,  17739 }, -- Grovekeeper's Drape
 				{ 3,  17738 }, -- Claw of Celebras
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- MaraLandslide
 			name = AL["Landslide"],
 			npcID = 12203,
@@ -2297,6 +2798,7 @@ data["Maraudon"] = {
 				{ 4,  17943 }, -- Fist of Stone
 			},
 		},
+		
 		{ -- MaraTinkererGizlock
 			name = AL["Tinkerer Gizlock"],
 			npcID = 13601,
@@ -2307,8 +2809,10 @@ data["Maraudon"] = {
 				{ 1,  17718 }, -- Gizlock's Hypertech Buckler
 				{ 2,  17717 }, -- Megashot Rifle
 				{ 3,  17719 }, -- Inventor's Focal Sword
+				{ 5,  51809 }, -- Schematic: Battery-Powered Crowd Pummeler
 			},
 		},
+		
 		{ -- MaraRotgrip
 			name = AL["Rotgrip"],
 			npcID = 13596,
@@ -2321,6 +2825,7 @@ data["Maraudon"] = {
 				{ 3,  17730 }, -- Gatorbite Axe
 			},
 		},
+		
 		{ -- MaraPrincessTheradras
 			name = AL["Princess Theradras"],
 			npcID = 12201,
@@ -2336,8 +2841,47 @@ data["Maraudon"] = {
 				{ 7,  17713 }, -- Blackstone Ring
 				{ 8,  17710 }, -- Charstone Dirk
 				{ 9,  17766 }, -- Princess Theradras' Scepter
+				{ 11,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- MaraTrash
+			name = AL["Trash Mobs"],
+			[NORMAL_DIFF] = {
+				{ 1,  80756 }, -- Vinebound Headband
+				{ 2,  80753 }, -- Vileplate Pauldrons
+				{ 3,  80752 }, -- Cape of Unbridled Growth
+				{ 4,  80755 }, -- Befouled Handwraps
+				{ 5,  80749 }, -- Pysan's Lost Girdle
+				{ 6,  80754 }, -- Earthsong Treaders
+				{ 7,  62008 }, -- Thornpod
+				{ 8,  80750 }, -- Thornfist
+				{ 9,  80751 }, -- Thornclad Warhammer
+				{ 10,  80748 }, -- Corrupter's Focus
+			},
+		},
+		{ -- MaraKhanVeng
+			name = AL["Veng"],
+			npcID = 13738,
+			DisplayIDs = {{9418}},
+			AtlasMapBossID = 1,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  17765 }, -- Gem of the Fifth Khan
+			},
+		},
+		
+		{ -- MaraKhanMaraudos
+			name = AL["Maraudos"],
+			npcID = 13739,
+			DisplayIDs = {{9441}},
+			AtlasMapBossID = 4,
+			specialType = "quest",
+			[NORMAL_DIFF] = {
+				{ 1,  17764 }, -- Gem of the Fourth Khan
+			},
+		},
+		
 		{ -- MaraNamelesProphet
 			name = AL["The Nameless Prophet"],
 			npcID = 13718,
@@ -2350,6 +2894,7 @@ data["Maraudon"] = {
 				{ 1,  17757 }, -- Amulet of Spirits
 			},
 		},
+		
 		{ -- MaraKhanKolk
 			name = AL["Kolk"],
 			npcID = 13742,
@@ -2362,6 +2907,7 @@ data["Maraudon"] = {
 				{ 1,  17761 }, -- Gem of the First Khan
 			},
 		},
+		
 		{ -- MaraKhanGelk
 			name = AL["Gelk"],
 			npcID = 13741,
@@ -2374,6 +2920,7 @@ data["Maraudon"] = {
 				{ 1,  17762 }, -- Gem of the Second Khan
 			},
 		},
+		
 		{ -- MaraKhanMagra
 			name = AL["Magra"],
 			npcID = 13740,
@@ -2386,7 +2933,8 @@ data["Maraudon"] = {
 				{ 1,  17763 }, -- Gem of the Third Khan
 			},
 		},
-	},
+	
+},
 }
 
 data["TheTempleOfAtal'Hakkar"] = {
@@ -2416,6 +2964,7 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 11, 20608 }, -- Green Voodoo Feather
 			},
 		},
+		
 		{ -- STAtalalarion
 			name = AL["Atal'alarion"],
 			npcID = 8580,
@@ -2426,8 +2975,10 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 1,  10800 }, -- Darkwater Bracers
 				{ 2,  10798 }, -- Atal'alarion's Tusk Ring
 				{ 3,  10799 }, -- Headspike
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STSpawnOfHakkar
 			name = AL["Spawn of Hakkar"],
 			npcID = 5708,
@@ -2439,6 +2990,7 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 3,  10802 }, -- Wingveil Cloak
 			},
 		},
+		
 		{ -- STAvatarofHakkar
 			name = AL["Avatar of Hakkar"],
 			npcID = 8443,
@@ -2453,8 +3005,10 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 6,  10846 }, -- Bloodshot Greaves
 				{ 7,  10838 }, -- Might of Hakkar
 				{ 8,  10844 }, -- Spire of Hakkar
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STJammalan
 			name = AL["Jammal'an the Prophet"],
 			npcID = 5710,
@@ -2465,8 +3019,10 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 1,  10806 }, -- Vestments of the Atal'ai Prophet
 				{ 2,  10808 }, -- Gloves of the Atal'ai Prophet
 				{ 3,  10807 }, -- Kilt of the Atal'ai Prophet
+				{ 5,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STOgom
 			name = AL["Ogom the Wretched"],
 			npcID = 5711,
@@ -2479,6 +3035,7 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 3,  10804 }, -- Fist of the Damned
 			},
 		},
+		
 		{ -- STDreamscythe
 			name = AL["Dreamscythe"],
 			npcID = 5721,
@@ -2494,8 +3051,10 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 6,  12243 }, -- Smoldering Claw
 				{ 7,  10795 }, -- Drakeclaw Band
 				{ 8,  10796 }, -- Drakestone
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STWeaver
 			name = AL["Weaver"],
 			npcID = 5720,
@@ -2511,25 +3070,10 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 6,  12243 }, -- Smoldering Claw
 				{ 7,  10795 }, -- Drakeclaw Band
 				{ 8,  10796 }, -- Drakestone
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- STHazzas
-			name = AL["Hazzas"],
-			npcID = 5722,
-			Level = 53,
-			DisplayIDs = {{9584}},
-			AtlasMapBossID = 7,
-			[NORMAL_DIFF] = {
-				{ 1,  12465 }, -- Nightfall Drape
-				{ 2,  12466 }, -- Dawnspire Cord
-				{ 3,  12464 }, -- Bloodfire Talons
-				{ 4,  10797 }, -- Firebreather
-				{ 5,  12463 }, -- Drakefang Butcher
-				{ 6,  12243 }, -- Smoldering Claw
-				{ 7,  10795 }, -- Drakeclaw Band
-				{ 8,  10796 }, -- Drakestone
-			},
-		},
+		
 		{ -- STMorphaz
 			name = AL["Morphaz"],
 			npcID = 5719,
@@ -2547,6 +3091,26 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 8,  10796 }, -- Drakestone
 			},
 		},
+		
+		{ -- STHazzas
+			name = AL["Hazzas"],
+			npcID = 5722,
+			Level = 53,
+			DisplayIDs = {{9584}},
+			AtlasMapBossID = 7,
+			[NORMAL_DIFF] = {
+				{ 1,  12465 }, -- Nightfall Drape
+				{ 2,  12466 }, -- Dawnspire Cord
+				{ 3,  12464 }, -- Bloodfire Talons
+				{ 4,  10797 }, -- Firebreather
+				{ 5,  12463 }, -- Drakefang Butcher
+				{ 6,  12243 }, -- Smoldering Claw
+				{ 7,  10795 }, -- Drakeclaw Band
+				{ 8,  10796 }, -- Drakestone
+				{ 10,  51217 }, -- Fashion Coin
+			},
+		},
+		
 		{ -- STEranikus
 			name = AL["Shade of Eranikus"],
 			npcID = 5709,
@@ -2561,9 +3125,11 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 6,  10835 }, -- Crest of Supremacy
 				{ 7,  10837 }, -- Tooth of Eranikus
 				{ 8,  10828 }, -- Dire Nail
-				{ 10, 10454 }, -- Essence of Eranikus
+				{ 10,  10454 }, -- Essence of Eranikus
+				{ 11,  10455 }, -- Chained Essence of Eranikus
 			},
 		},
+		
 		{ -- STTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -2577,17 +3143,17 @@ data["TheTempleOfAtal'Hakkar"] = {
 				{ 7,  10624 }, -- Stinging Bow
 				{ 8,  10623 }, -- Winter's Bite
 				{ 9,  10625 }, -- Stealthblade
-				{ 10, 10626 }, -- Ragehammer
-				{ 11, 10628 }, -- Deathblow
-				{ 12, 10627 }, -- Bludgeon of the Grinning Dog
-				{ 16, 10782 }, -- Hakkari Shroud
-				{ 17, 10781 }, -- Hakkari Breastplate
-				{ 18, 10780 }, -- Mark of Hakkar
-				{ 20, 16216 }, -- Formula: Enchant Cloak - Greater Resistance
-				{ 21, 15733 }, -- Pattern: Green Dragonscale Leggings
+				{ 10,  10626 }, -- Ragehammer
+				{ 11,  10628 }, -- Deathblow
+				{ 12,  10627 }, -- Bludgeon of the Grinning Dog
+				{ 16,  10780 }, -- Mark of Hakkar
+				{ 18,  16216 }, -- Formula: Enchant Cloak - Greater Resistance
+				{ 19,  15733 }, -- Pattern: Green Dragonscale Leggings
+				{ 20,  15046 }, -- Green Dragonscale Leggings
 			},
 		},
-	},
+	
+},
 }
 
 data["BlackrockDepths"] = {
@@ -2612,11 +3178,13 @@ data["BlackrockDepths"] = {
 				{ 2,  11632 }, -- Earthslag Shoulders
 				{ 3,  11631 }, -- Stoneshell Guard
 				{ 4,  22397 }, -- Idol of Ferocity
-				{ 5,  11630 }, -- Rockshard Pellets
-				{ 7,  11813 }, -- Formula: Smoking Heart of the Mountain
-				--{ 8,  11811 }, -- Smoking Heart of the Mountain
+				{ 6,  11630 }, -- Rockshard Pellets
+				{ 8,  11813 }, -- Formula: Smoking Heart of the Mountain
+				{ 9,  11811 }, -- Smoking Heart of the Mountain
+				{ 11,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDHighInterrogatorGerstahn
 			name = AL["High Interrogator Gerstahn "],
 			npcID = 9018,
@@ -2629,23 +3197,41 @@ data["BlackrockDepths"] = {
 				{ 2,  11624 }, -- Kentic Amice
 				{ 3,  22240 }, -- Greaves of Withering Despair
 				{ 4,  11625 }, -- Enthralled Sphere
-				{ 16,  11140 }, -- Prison Cell Key
+				{ 6,  11140 }, -- Prison Cell Key
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- BRDHoundmaster
-			name = AL["Houndmaster Grebmar"],
-			npcID = 9319,
-			Level = 52,
-			SubAreaID = 26735,
-			DisplayIDs = {{9212}},
+		
+		{ -- BRDAnubshiah
+			name = AL["Anub'shiah"],
+			npcID = 9031,
+			Level = 54,
+			DisplayIDs = {{3004}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1,  11623 }, -- Spritecaster Cape
-				{ 2,  11627 }, -- Fleetfoot Greaves
-				{ 3,  11628 }, -- Houndmaster's Bow
-				{ 4,  11629 }, -- Houndmaster's Rifle
+				{ 1,  11678 }, -- Carapace of Anub'shiah
+				{ 3,  11677 }, -- Graverot Cape
+				{ 4,  11675 }, -- Shadefiend Boots
+				{ 5,  11731 }, -- Savage Gladiator Greaves
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- BRDEviscerator
+			name = AL["Eviscerator"],
+			npcID = 9029,
+			Level = 54,
+			DisplayIDs = {{523}},
+			AtlasMapBossID = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  11685 }, -- Splinthide Shoulders
+				{ 2,  11679 }, -- Rubicund Armguards
+				{ 3,  11730 }, -- Savage Gladiator Grips
+				{ 4,  11686 }, -- Girdle of Beastial Fury
+				{ 6,  51217 }, -- Fashion Coin
+			},
+		},
+		
 		{ -- BRDGorosh
 			name = AL["Gorosh the Dervish"],
 			npcID = 9027,
@@ -2658,8 +3244,10 @@ data["BlackrockDepths"] = {
 				{ 2,  22271 }, -- Leggings of Frenzied Magic
 				{ 3,  22257 }, -- Bloodclot Band
 				{ 4,  22266 }, -- Flarethorn
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDGrizzle
 			name = AL["Grizzle"],
 			npcID = 9028,
@@ -2672,22 +3260,26 @@ data["BlackrockDepths"] = {
 				{ 3,  22270 }, -- Entrenching Boots
 				{ 4,  11702 }, -- Grizzle's Skinner
 				{ 6,  11610 }, -- Plans: Dark Iron Pulverizer
-				--{ 2,  11608 }, -- Dark Iron Pulverizer
+				{ 7,  11608 }, -- Dark Iron Pulverizer
+				{ 9,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- BRDEviscerator
-			name = AL["Eviscerator"],
-			npcID = 9029,
-			Level = 54,
-			DisplayIDs = {{523}},
+		
+		{ -- BRDHedrum
+			name = AL["Hedrum the Creeper"],
+			npcID = 9032,
+			Level = 53,
+			DisplayIDs = {{8271}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1,  11685 }, -- Splinthide Shoulders
-				{ 2,  11679 }, -- Rubicund Armguards
-				{ 4,  11686 }, -- Girdle of Beastial Fury
-				{ 5,  11730 }, -- Savage Gladiator Grips
+				{ 1,  11729 }, -- Savage Gladiator Helm
+				{ 2,  11633 }, -- Spiderfang Carapace
+				{ 3,  11634 }, -- Silkweb Gloves
+				{ 4,  11635 }, -- Hookfang Shanker
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDOkthor
 			name = AL["Ok'thor the Breaker"],
 			npcID = 9030,
@@ -2699,35 +3291,41 @@ data["BlackrockDepths"] = {
 				{ 2,  11662 }, -- Ban'thok Sash
 				{ 3,  11728 }, -- Savage Gladiator Leggings
 				{ 4,  11824 }, -- Cyclopean Band
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- BRDAnubshiah
-			name = AL["Anub'shiah"],
-			npcID = 9031,
-			Level = 54,
-			DisplayIDs = {{3004}},
+		
+		{ -- BRDTheldren
+			name = AL["Theldren"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			npcID = 16059,
+			DisplayIDs = {{15981}},
+			AtlasMapBossID = 6,
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 2,  22305 }, -- Ironweave Mantle
+				{ 3,  22330 }, -- Shroud of Arcane Mastery
+				{ 4,  22318 }, -- Malgen's Long Bow
+				{ 5,  22317 }, -- Lefty's Brass Knuckle
+				{ 7,  51217 }, -- Fashion Coin
+			},
+		},
+	
+		{ -- BRDHoundmaster
+			name = AL["Houndmaster Grebmar"],
+			npcID = 9319,
+			Level = 52,
+			SubAreaID = 26735,
+			DisplayIDs = {{9212}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1,  11678 }, -- Carapace of Anub'shiah
-				{ 2,  11677 }, -- Graverot Cape
-				{ 3,  11675 }, -- Shadefiend Boots
-				{ 4,  11731 }, -- Savage Gladiator Greaves
+				{ 1,  11623 }, -- Spritecaster Cape
+				{ 2,  11627 }, -- Fleetfoot Greaves
+				{ 3,  11628 }, -- Houndmaster's Bow
+				{ 4,  11629 }, -- Houndmaster's Rifle
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- BRDHedrum
-			name = AL["Hedrum the Creeper"],
-			npcID = 9032,
-			Level = 53,
-			DisplayIDs = {{8271}},
-			AtlasMapBossID = 6,
-			[NORMAL_DIFF] = {
-				{ 1,  11633 }, -- Spiderfang Carapace
-				{ 2,  11634 }, -- Silkweb Gloves
-				{ 3,  11635 }, -- Hookfang Shanker
-				{ 4,  11729 }, -- Savage Gladiator Helm
-			},
-		},
-		-- RING END
+		
 		{ -- BRDPyromancerLoregrain
 			name = AL["Pyromancer Loregrain"],
 			npcID = 9024,
@@ -2744,6 +3342,7 @@ data["BlackrockDepths"] = {
 				{ 6,  11207 }, -- Formula: Enchant Weapon - Fiery Weapon
 			},
 		},
+		
 		{ -- BRDTheVault
 			name = AL["Dark Coffer"],
 			SubAreaID = 26758,
@@ -2751,23 +3350,19 @@ data["BlackrockDepths"] = {
 			DisplayIDs = {{8592},{8595},{8596},{8593},{8591},{8594}},
 			AtlasMapBossID = 8,
 			[NORMAL_DIFF] = {
-				{ 1, "INV_Box_01", nil, AL["Dark Keeper"], nil },
 				{ 2,  11197 }, -- Dark Keeper Key
-				{ 5, "INV_Box_01", nil, AL["Secret Safe"], nil },
-				{ 6,  22256 }, -- Mana Shaping Handwraps
-				{ 7,  22205 }, -- Black Steel Bindings
-				{ 8,  22255 }, -- Magma Forged Band
-				{ 9,  22254 }, -- Wand of Eternal Light
-				{ 10,  11923 }, -- The Hammer of Grace
-				{ 16, "INV_Box_01", nil, AL["Relic Coffer"], nil },
-				{ 17, 11945 }, -- Dark Iron Ring
-				{ 18, 11946 }, -- Fire Opal Necklace
-				{ 20, "INV_Box_01", nil, AL["Dark Coffer"], nil },
-				{ 21, 11752 }, -- Black Blood of the Tormented
-				{ 22, 11751 }, -- Burning Essence
-				{ 23, 11753 }, -- Eye of Kajal
+				{ 5,  22256 }, -- Mana Shaping Handwraps
+				{ 6,  22205 }, -- Black Steel Bindings
+				{ 7,  22255 }, -- Magma Forged Band
+				{ 8,  22254 }, -- Wand of Eternal Light
+				{ 17,  11945 }, -- Dark Iron Ring
+				{ 18,  11946 }, -- Fire Opal Necklace
+				{ 21,  11752 }, -- Black Blood of the Tormented
+				{ 22,  11751 }, -- Burning Essence
+				{ 23,  11753 }, -- Eye of Kajal
 			},
 		},
+		
 		{ -- BRDWarderStilgiss
 			name = AL["Warder Stilgiss"],
 			npcID = 9041,
@@ -2782,6 +3377,7 @@ data["BlackrockDepths"] = {
 				{ 4,  11784 }, -- Arbiter's Blade
 			},
 		},
+		
 		{ -- BRDVerek
 			name = AL["Verek"],
 			npcID = 9042,
@@ -2794,20 +3390,7 @@ data["BlackrockDepths"] = {
 				{ 2,  22242 }, -- Verek's Leash
 			},
 		},
-		{ -- BRDWatchmanDoomgrip
-			name = AL["Watchman Doomgrip"],
-			npcID = 9476,
-			Level = 55,
-			SubAreaID = 26758,
-			DisplayIDs = {{8655}},
-			AtlasMapBossID = 8,
-			[NORMAL_DIFF] = {
-				{ 1,  22205 }, -- Black Steel Bindings
-				{ 2,  22255 }, -- Magma Forged Band
-				{ 3,  22256 }, -- Mana Shaping Handwraps
-				{ 4,  22254 }, -- Wand of Eternal Light
-			},
-		},
+		
 		{ -- BRDFineousDarkvire
 			name = AL["Fineous Darkvire"],
 			npcID = 9056,
@@ -2821,8 +3404,10 @@ data["BlackrockDepths"] = {
 				{ 3,  11842 }, -- Lead Surveyor's Mantle
 				{ 4,  11841 }, -- Senior Designer's Pantaloons
 				{ 6,  11840 }, -- Master Builder's Shirt
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDLordIncendius
 			name = AL["Lord Incendius"],
 			npcID = 9017,
@@ -2836,9 +3421,11 @@ data["BlackrockDepths"] = {
 				{ 3,  11765 }, -- Pyremail Wristguards
 				{ 4,  11767 }, -- Emberplate Armguards
 				{ 6,  19268 }, -- Ace of Elementals
-				{ 8,  11768 }, -- Incendic Bracers
+				{ 8,  51217 }, -- Fashion Coin
+				{ 9,  19289 },
 			},
 		},
+		
 		{ -- BRDBaelGar
 			name = AL["Bael'Gar"],
 			npcID = 9016,
@@ -2851,8 +3438,10 @@ data["BlackrockDepths"] = {
 				{ 2,  11802 }, -- Lavacrest Leggings
 				{ 3,  11805 }, -- Rubidium Hammer
 				{ 4,  11803 }, -- Force of Magma
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDGeneralAngerforge
 			name = AL["General Angerforge"],
 			npcID = 9033,
@@ -2863,12 +3452,13 @@ data["BlackrockDepths"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  11820 }, -- Royal Decorated Armor
 				{ 2,  11821 }, -- Warstrife Leggings
-				{ 3, 11810 }, -- Force of Will
+				{ 3,  11810 }, -- Force of Will
 				{ 4,  11817 }, -- Lord General's Sword
 				{ 5,  11816 }, -- Angerforge's Battle Axe
-				{ 6,  11841 }, -- Senior Designer's Pantaloons
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDGolemLordArgelmach
 			name = AL["Golem Lord Argelmach"],
 			npcID = 8983,
@@ -2881,8 +3471,10 @@ data["BlackrockDepths"] = {
 				{ 2,  11822 }, -- Omnicast Boots
 				{ 3,  11669 }, -- Naglering
 				{ 4,  11819 }, -- Second Wind
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDGuzzler
 			name = AL["Guzzler"],
 			SubAreaID = 26751,
@@ -2891,42 +3483,29 @@ data["BlackrockDepths"] = {
 			DisplayIDs = {{8658},{14666},{8667},{8652}},
 			AtlasMapBossID = 15,
 			[NORMAL_DIFF] = {
-				{ 1, "INV_Box_01", nil, AL["Hurley Blackbreath"], nil },
 				{ 2,  11735 }, -- Ragefury Eyepatch
 				{ 3,  18043 }, -- Coal Miner Boots
 				{ 4,  22275 }, -- Firemoss Boots
 				{ 5,  18044 }, -- Hurley's Tankard
-				{ 7, "INV_Box_01", nil, AL["Lokhtos Darkbargainer"], nil },
-				{ 8, 18592 }, -- Plans: Sulfuron Hammer
-				{ 16, "INV_Box_01", nil, AL["Ribbly Screwspigot"], nil },
-				{ 17, 11612 }, -- Plans: Dark Iron Plate
-				{ 18, 2662 }, -- Ribbly's Quiver
-				{ 19, 2663 }, -- Ribbly's Bandolier
-				{ 20, 11742 }, -- Wayfarer's Knapsack
-				{ 22, "INV_Box_01", nil, AL["Plugger Spazzring"], nil },
-				{ 23, 12793 }, -- Mixologist's Tunic
-				{ 24, 12791 }, -- Barman Shanker
-				{ 25, 18653 }, -- Schematic: Goblin Jumper Cables XL
-				{ 26, 13483 }, -- Recipe: Transmute Fire to Earth
-				{ 27, 15759 }, -- Pattern: Black Dragonscale Breastplate
-				{ 28, 11325 }, -- Dark Iron Ale Mug
-				{ 29, 11602 }, -- Grim Guzzler Key
+				{ 8,  22212 }, -- Golem Fitted Pauldrons
+				{ 9,  11745 }, -- Fists of Phalanx
+				{ 10,  11744 }, -- Bloodfist
+				{ 13,  18592 }, -- Plans: Sulfuron Hammer
+				{ 14,  17193 }, -- Sulfuron Hammer
+				{ 17,  11612 }, -- Plans: Dark Iron Plate
+				{ 18,  2662 }, -- Ribbly's Quiver
+				{ 19,  2663 }, -- Ribbly's Bandolier
+				{ 20,  11742 }, -- Wayfarer's Knapsack
+				{ 23,  12793 }, -- Mixologist's Tunic
+				{ 24,  12791 }, -- Barman Shanker
+				{ 25,  18653 }, -- Schematic: Goblin Jumper Cables XL
+				{ 26,  13483 }, -- Recipe: Transmute Fire to Earth
+				{ 27,  15759 }, -- Pattern: Black Dragonscale Breastplate
+				{ 28,  11325 }, -- Dark Iron Ale Mug
+				{ 29,  11602 }, -- Grim Guzzler Key
 			},
 		},
-		{ -- Phalanx
-			name = AL["Phalanx"],
-			npcID = 9502,
-			Level = 55,
-			SubAreaID = 26751,
-			DisplayIDs = {{8177}},
-			AtlasMapBossID = 15,
-			[NORMAL_DIFF] = {
-				{ 1,  22212 }, -- Golem Fitted Pauldrons
-				{ 2,  11745 }, -- Fists of Phalanx
-				{ 3, 11744 }, -- Bloodfist
-				{ 4, 11743 }, -- Rockfist
-			},
-		},
+		
 		{ -- BRDFlamelash
 			name = AL["Ambassador Flamelash"],
 			npcID = 9156,
@@ -2940,9 +3519,10 @@ data["BlackrockDepths"] = {
 				{ 4,  11814 }, -- Molten Fists
 				{ 5,  11832 }, -- Burst of Knowledge
 				{ 6,  11809 }, -- Flame Wrath
-				{ 8,  23320 }, -- Tablet of Flame Shock VI
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDPanzor
 			name = AL["Panzor the Invincible"],
 			npcID = 8923,
@@ -2958,6 +3538,7 @@ data["BlackrockDepths"] = {
 				{ 4,  11786 }, -- Stone of the Earth
 			},
 		},
+		
 		{ -- BRDTomb
 			name = AL["Chest of The Seven"],
 			SubAreaID = 26784,
@@ -2977,6 +3558,7 @@ data["BlackrockDepths"] = {
 				{ 8,  11921 }, -- Impervious Giant
 			},
 		},
+		
 		{ -- BRDMagmus
 			name = AL["Magmus"],
 			npcID = 9938,
@@ -2990,8 +3572,10 @@ data["BlackrockDepths"] = {
 				{ 3,  22395 }, -- Totem of Rage
 				{ 4,  22400 }, -- Libram of Truth
 				{ 5,  22208 }, -- Lavastone Hammer
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDPrincess
 			name = AL["Princess Moira Bronzebeard "],
 			npcID = 8929,
@@ -3004,8 +3588,10 @@ data["BlackrockDepths"] = {
 				{ 2,  12554 }, -- Hands of the Exalted Herald
 				{ 3,  12556 }, -- High Priestess Boots
 				{ 4,  12553 }, -- Swiftwalker Boots
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- BRDEmperorDagranThaurissan
 			name = AL["Emperor Dagran Thaurissan"],
 			npcID = 9019,
@@ -3017,17 +3603,19 @@ data["BlackrockDepths"] = {
 				{ 1,  11684 }, -- Ironfoe
 				{ 3,  11933 }, -- Imperial Jewel
 				{ 4,  11930 }, -- The Emperor's New Cape
-				{ 5,  11924 }, -- Robes of the Royal Crown
-				{ 6,  22204 }, -- Wristguards of Renown
-				{ 7,  22207 }, -- Sash of the Grand Hunt
-				{ 8,  11934 }, -- Emperor's Seal
-				{ 9,  11815 }, -- Hand of Justice
-				{ 10, 11928 }, -- Thaurissan's Royal Scepter
-				{ 11, 11931 }, -- Dreadforge Retaliator
-				{ 12, 11932 }, -- Guiding Stave of Wisdom
-				{ 16, 12033 }, -- Thaurissan Family Jewels
+				{ 5,  22204 }, -- Wristguards of Renown
+				{ 6,  11815 }, -- Hand of Justice
+				{ 7,  11931 }, -- Dreadforge Retaliator
+				{ 14,  12033 }, -- Thaurissan Family Jewels
+				{ 16,  51217 }, -- Fashion Coin
+				{ 18,  11924 }, -- Robes of the Royal Crown
+				{ 19,  22207 }, -- Sash of the Grand Hunt
+				{ 20,  11934 }, -- Emperor's Seal
+				{ 21,  11928 }, -- Thaurissan's Royal Scepter
+				{ 22,  11932 }, -- Guiding Stave of Wisdom
 			},
 		},
+		
 		{ -- BRDTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -3041,22 +3629,81 @@ data["BlackrockDepths"] = {
 				{ 7,  12547 }, -- Mar Alom's Grip
 				{ 8,  12555 }, -- Battlechaser's Greaves
 				{ 9,  12527 }, -- Ribsplitter
-				{ 10, 12531 }, -- Searing Needle
-				{ 11, 12535 }, -- Doomforged Straightedge
-				{ 12, 12528 }, -- The Judge's Gavel
-				{ 13, 12532 }, -- Spire of the Stoneshaper
-				{ 16, 15781 }, -- Pattern: Black Dragonscale Leggings
-				{ 17, 15770 }, -- Pattern: Black Dragonscale Shoulders
-				{ 19, 11611 }, -- Plans: Dark Iron Sunderer
-				{ 20, 11614 }, -- Plans: Dark Iron Mail
-				{ 21, 11615 }, -- Plans: Dark Iron Shoulders
-				{ 23, 16048 }, -- Schematic: Dark Iron Rifle
-				{ 24, 16053 }, -- Schematic: Master Engineer's Goggles
-				{ 25, 16049 }, -- Schematic: Dark Iron Bomb
-				{ 26, 18654 }, -- Schematic: Gnomish Alarm-O-Bot
-				{ 27, 18661 }, -- Schematic: World Enlarger
+				{ 10,  12531 }, -- Searing Needle
+				{ 11,  12535 }, -- Doomforged Straightedge
+				{ 12,  12528 }, -- The Judge's Gavel
+				{ 13,  12532 }, -- Spire of the Stoneshaper
+				{ 16,  15781 }, -- Pattern: Black Dragonscale Leggings
+				{ 17,  15770 }, -- Pattern: Black Dragonscale Shoulders
+				{ 18,  11611 }, -- Plans: Dark Iron Sunderer
+				{ 19,  11614 }, -- Plans: Dark Iron Mail
+				{ 20,  11615 }, -- Plans: Dark Iron Shoulders
+				{ 21,  16048 }, -- Schematic: Dark Iron Rifle
+				{ 22,  16053 }, -- Schematic: Master Engineer's Goggles
+				{ 23,  16049 }, -- Schematic: Dark Iron Bomb
+				{ 24,  18654 }, -- Schematic: Gnomish Alarm-O-Bot
+				{ 25,  18661 }, -- Schematic: World Enlarger
+				{ 27,  18232 }, -- Field Repair Bot 74A
+				{ 29,  11446 }, -- A Crumpled Up Note
 			},
 		},
+		
+		{ -- BRDForgewright
+			name = AL["Forgemaster Fineous"],
+			[NORMAL_DIFF] = {
+				{ 1,  11000 }, -- Shadowforge Key
+			},
+		},
+		{ -- BRDLyceum
+			name = AL["Lyceum"],
+			[NORMAL_DIFF] = {
+				{ 2,  11885 }, -- Shadowforge Torch
+			},
+		},
+		{ -- BRDPyron
+			name = AL["Overmaster Pyron"],
+			[NORMAL_DIFF] = {
+				{ 1,  14486 }, -- Pattern: Cloak of Fire
+			},
+		},
+		{ -- BRMScarshieldQuartermaster
+			name = AL["Scarshield Quartermaster"],
+			[NORMAL_DIFF] = {
+				{ 1,  13254 }, -- Astral Guard
+				{ 2,  13248 }, -- Burstshot Harquebus
+				{ 4,  18987 }, -- Blackhand's Command
+			},
+		},
+		{ -- BRDWatchmanDoomgrip
+			name = AL["Watchman Doomgrip"],
+			npcID = 9476,
+			Level = 55,
+			SubAreaID = 26758,
+			DisplayIDs = {{8655}},
+			AtlasMapBossID = 8,
+			[NORMAL_DIFF] = {
+				{ 1,  22205 }, -- Black Steel Bindings
+				{ 2,  22255 }, -- Magma Forged Band
+				{ 3,  22256 }, -- Mana Shaping Handwraps
+				{ 4,  22254 }, -- Wand of Eternal Light
+			},
+		},
+		
+		{ -- Phalanx
+			name = AL["Phalanx"],
+			npcID = 9502,
+			Level = 55,
+			SubAreaID = 26751,
+			DisplayIDs = {{8177}},
+			AtlasMapBossID = 15,
+			[NORMAL_DIFF] = {
+				{ 1,  22212 }, -- Golem Fitted Pauldrons
+				{ 2,  11745 }, -- Fists of Phalanx
+				{ 3, 11744 }, -- Bloodfist
+				{ 4, 11743 }, -- Rockfist
+			},
+		},
+		
 		{ -- BRDBSPlans
 			name = AL["Plans"],
 			ExtraList = true,
@@ -3066,20 +3713,8 @@ data["BlackrockDepths"] = {
 				{ 2,  11615 }, -- Plans: Dark Iron Shoulders
 			},
 		},
-		{ -- BRDTheldren
-			name = AL["Theldren"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			npcID = 16059,
-			DisplayIDs = {{15981}},
-			AtlasMapBossID = 6,
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1,  22305 }, -- Ironweave Mantle
-				{ 2,  22330 }, -- Shroud of Arcane Mastery
-				{ 3,  22318 }, -- Malgen's Long Bow
-				{ 4,  22317 }, -- Lefty's Brass Knuckle
-			},
-		},
-	},
+		
+},
 }
 
 data["LowerBlackrockSpire"] = {
@@ -3093,18 +3728,6 @@ data["LowerBlackrockSpire"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {48, 55, 60},
 	items = {
-		{ -- LBRSFelguard
-			name = AL["Burning Felguard"],
-			npcID = 10263,
-			Level = {56, 57},
-			DisplayIDs = {{5047}},
-			AtlasMapBossID = 1,
-			specialType = "rare",
-			[NORMAL_DIFF] = {
-				{ 1,  13181 }, -- Demonskin Gloves
-				{ 2,  13182 }, -- Phase Blade
-			},
-		},
 		{ -- LBRSSpirestoneButcher
 			name = AL["Spirestone Butcher"],
 			npcID = 9219,
@@ -3117,24 +3740,7 @@ data["LowerBlackrockSpire"] = {
 				{ 2,  13286 }, -- Rivenspike
 			},
 		},
-		{ -- LBRSOmokk
-			name = AL["Highlord Omokk"],
-			npcID = 9196,
-			Level = 59,
-			SubAreaID = 26713,
-			DisplayIDs = {{11565}},
-			AtlasMapBossID = 5,
-			[NORMAL_DIFF] = {
-				{ 1,  16670 }, -- Boots of Elements
-				{ 3,  13166 }, -- Slamshot Shoulders
-				{ 4,  13168 }, -- Plate of the Shaman King
-				{ 5,  13170 }, -- Skyshroud Leggings
-				{ 6,  13169 }, -- Tressermane Leggings
-				{ 7,  13167 }, -- Fist of Omokk
-				{ 8,  12336 }, -- Gemstone of Spirestone
-				{ 16, 12534 }, -- Omokk's Head
-			},
-		},
+		
 		{ -- LBRSSpirestoneBattleLord
 			name = AL["Spirestone Battle Lord"],
 			npcID = 9218,
@@ -3147,6 +3753,7 @@ data["LowerBlackrockSpire"] = {
 				{ 2,  13285 }, -- The Nicker
 			},
 		},
+		
 		{ -- LBRSSpirestoneLordMagus
 			name = AL["Spirestone Lord Magus"],
 			npcID = 9217,
@@ -3160,6 +3767,27 @@ data["LowerBlackrockSpire"] = {
 				{ 3,  13261 }, -- Globe of D'sak
 			},
 		},
+		
+		{ -- LBRSOmokk
+			name = AL["Highlord Omokk"],
+			npcID = 9196,
+			Level = 59,
+			SubAreaID = 26713,
+			DisplayIDs = {{11565}},
+			AtlasMapBossID = 5,
+			[NORMAL_DIFF] = {
+				{ 1,  16670 }, -- Boots of the Elements
+				{ 3,  13166 }, -- Slamshot Shoulders
+				{ 4,  13168 }, -- Plate of the Shaman King
+				{ 5,  13170 }, -- Skyshroud Leggings
+				{ 6,  13169 }, -- Tressermane Leggings
+				{ 7,  13167 }, -- Fist of Omokk
+				{ 9,  12336 }, -- Gemstone of Spirestone
+				{ 11,  12534 }, -- Omokk's Head
+				{ 13,  51217 }, -- Fashion Coin
+			},
+		},
+		
 		{ -- LBRSVosh
 			name = AL["Shadow Hunter Vosh'gajin"],
 			npcID = 9236,
@@ -3175,8 +3803,10 @@ data["LowerBlackrockSpire"] = {
 				{ 6,  12653 }, -- Riphook
 				{ 7,  12651 }, -- Blackcrow
 				{ 8,  12654 }, -- Doomshot
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSVoone
 			name = AL["War Master Voone"],
 			npcID = 9237,
@@ -3192,8 +3822,39 @@ data["LowerBlackrockSpire"] = {
 				{ 6,  13173 }, -- Flightblade Throwing Axe
 				{ 7,  12582 }, -- Keris of Zul'Serak
 				{ 9,  12335 }, -- Gemstone of Smolderthorn
+				{ 11,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- LBRSFelguard
+			name = AL["Burning Felguard"],
+			npcID = 10263,
+			Level = {56, 57},
+			DisplayIDs = {{5047}},
+			AtlasMapBossID = 1,
+			specialType = "rare",
+			[NORMAL_DIFF] = {
+				{ 1,  13181 }, -- Demonskin Gloves
+				{ 2,  13182 }, -- Phase Blade
+			},
+		},
+		
+		{ -- LBRSGrayhoof
+			name = AL["Mor Grayhoof"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			npcID = 16080,
+			DisplayIDs = {{15997}},
+			ExtraList = true,
+			ContentPhase = 5,
+			AtlasMapBossID = 9,
+			[NORMAL_DIFF] = {
+				{ 1,  22306 }, -- Ironweave Belt
+				{ 2,  22325 }, -- Belt of the Trickster
+				{ 3,  22319 }, -- Tome of Divine Right
+				{ 4,  22398 }, -- Idol of Rejuvenation
+				{ 5,  22322 }, -- The Jaw Breaker
+			},
+		},
+	
 		{ -- LBRSGrimaxe
 			name = AL["Bannok Grimaxe"],
 			npcID = 9596,
@@ -3209,6 +3870,7 @@ data["LowerBlackrockSpire"] = {
 				--{ 6,  12784 }, -- Arcanite Reaper
 			},
 		},
+		
 		{ -- LBRSSmolderweb
 			name = AL["Mother Smolderweb"],
 			npcID = 10596,
@@ -3221,8 +3883,11 @@ data["LowerBlackrockSpire"] = {
 				{ 3,  13244 }, -- Gilded Gauntlets
 				{ 4,  13213 }, -- Smolderweb's Eye
 				{ 5,  13183 }, -- Venomspitter
+				{ 7,  80758 }, -- Carapace of the Spider Queen
+				{ 9,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSCrystalFang
 			name = AL["Crystal Fang"],
 			npcID = 10376,
@@ -3237,6 +3902,7 @@ data["LowerBlackrockSpire"] = {
 				{ 3,  13218 }, -- Fang of the Crystal Spider
 			},
 		},
+		
 		{ -- LBRSDoomhowl
 			name = AL["Urok Doomhowl"],
 			npcID = 10584,
@@ -3248,9 +3914,13 @@ data["LowerBlackrockSpire"] = {
 				{ 2,  22232 }, -- Marksman's Girdle
 				{ 3,  13259 }, -- Ribsteel Footguards
 				{ 4,  13178 }, -- Rosewine Circle
-				{ 16,  18784 }, -- Top Half of Advanced Armorsmithing: Volume III
+				{ 6,  18784 }, -- Top Half of Advanced Armorsmithing: Volume III
+				{ 7,  12725 }, -- Plans: Enchanted Thorium Helm
+				{ 8,  12620 }, -- Enchanted Thorium Helm
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSZigris
 			name = AL["Quartermaster Zigris"],
 			npcID = 9736,
@@ -3259,13 +3929,15 @@ data["LowerBlackrockSpire"] = {
 			DisplayIDs = {{9738}},
 			AtlasMapBossID = 16,
 			[NORMAL_DIFF] = {
-				{ 1,  13247 }, -- Quartermaster Zigris' Footlocker
-				{ 3,  13253 }, -- Hands of Power
-				{ 4,  13252 }, -- Cloudrunner Girdle
-				{ 6,  12835 }, -- Plans: Annihilator
-				--{ 5,  12798 }, -- Annihilator
+				{ 1,  13253 }, -- Hands of Power
+				{ 2,  13252 }, -- Cloudrunner Girdle
+				{ 4,  12835 }, -- Plans: Annihilator
+				{ 5,  12798 }, -- Annihilator
+				{ 7,  80759 }, -- Cloak of the Protector
+				{ 9,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSHalycon
 			name = AL["Halycon"],
 			npcID = 10220,
@@ -3278,8 +3950,10 @@ data["LowerBlackrockSpire"] = {
 				{ 2,  22313 }, -- Ironweave Bracers
 				{ 3,  13211 }, -- Slashclaw Bracers
 				{ 4,  13210 }, -- Pads of the Dread Wolf
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSSlavener
 			name = AL["Gizrul the Slavener"],
 			npcID = 10268,
@@ -3292,8 +3966,10 @@ data["LowerBlackrockSpire"] = {
 				{ 3,  13208 }, -- Bleak Howler Armguards
 				{ 4,  13206 }, -- Wolfshear Leggings
 				{ 5,  13205 }, -- Rhombeard Protector
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- LBRSBashguud
 			name = AL["Ghok Bashguud"],
 			npcID = 9718,
@@ -3307,6 +3983,7 @@ data["LowerBlackrockSpire"] = {
 				{ 3,  13204 }, -- Bashguuder
 			},
 		},
+		
 		{ -- LBRSWyrmthalak
 			name = AL["Overlord Wyrmthalak"],
 			npcID = 9568,
@@ -3322,12 +3999,18 @@ data["LowerBlackrockSpire"] = {
 				{ 7,  22321 }, -- Heart of Wyrmthalak
 				{ 8,  13163 }, -- Relentless Scythe
 				{ 9,  13148 }, -- Chillpike
-				{ 10, 13161 }, -- Trindlehaven Staff
-				{ 12, 12337 }, -- Gemstone of Bloodaxe
-				{ 16, 12780 }, -- General Drakkisath's Command
+				{ 10,  13161 }, -- Trindlehaven Staff
+				{ 12,  12337 }, -- Gemstone of Bloodaxe
+				{ 16,  12780 }, -- General Drakkisath's Command
+				{ 17,  13966 }, -- Mark of Tyranny
+				{ 18,  13968 }, -- Eye of the Beast
+				{ 19,  13965 }, -- Blackhand's Breadth
+				{ 21,  80760 }, -- Spireblade Band
+				{ 23,  51217 }, -- Fashion Coin
 			},
 		},
 
+		
 		{ -- LBRSTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -3354,22 +4037,20 @@ data["LowerBlackrockSpire"] = {
 				{ 24, 12586 }, -- Immature Venom Sac
 			},
 		},
-		{ -- LBRSGrayhoof
-			name = AL["Mor Grayhoof"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			npcID = 16080,
-			DisplayIDs = {{15997}},
-			ExtraList = true,
-			ContentPhase = 5,
-			AtlasMapBossID = 9,
+		
+		{ -- LBRSHumanRemains
+			name = AL["Human Remains"],
 			[NORMAL_DIFF] = {
-				{ 1,  22306 }, -- Ironweave Belt
-				{ 2,  22325 }, -- Belt of the Trickster
-				{ 3,  22319 }, -- Tome of Divine Right
-				{ 4,  22398 }, -- Idol of Rejuvenation
-				{ 5,  22322 }, -- The Jaw Breaker
+				{ 1,  12812 }, -- Unfired Plate Gauntlets
 			},
 		},
-	},
+		{ -- LBRSPike
+			name = AL["Vaelan / Pike"],
+			[NORMAL_DIFF] = {
+				{ 1,  12533 }, -- Roughshod Pike
+			},
+		},
+},
 }
 
 data["UpperBlackrockSpire"] = {
@@ -3397,8 +4078,10 @@ data["UpperBlackrockSpire"] = {
 				{ 5,  12905 }, -- Wildfire Cape
 				{ 6,  12926 }, -- Flaming Band
 				{ 8,  23320 }, -- Tablet of Flame Shock VI
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- UBRSSolakar
 			name = AL["Solakar Flamewreath"],
 			npcID = 10264,
@@ -3413,6 +4096,15 @@ data["UpperBlackrockSpire"] = {
 				{ 5,  12589 }, -- Dustfeather Sash
 				{ 6,  12606 }, -- Crystallized Girdle
 				{ 8,  18657 }, -- Schematic: Hyper-Radiant Flame Reflector
+				{ 9,  18638 }, -- Hyper-Radiant Flame Reflector
+				{ 11,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- UBRSFlame
+			name = AL["Father Flame"],
+			[NORMAL_DIFF] = {
+				{ 1,  13371 }, -- Father Flame
 			},
 		},
 		{ -- UBRSRunewatcher
@@ -3429,6 +4121,7 @@ data["UpperBlackrockSpire"] = {
 				{ 3,  12605 }, -- Serpentine Skuller
 			},
 		},
+		
 		{ -- UBRSAnvilcrack
 			name = AL["Goraluk Anvilcrack "],
 			npcID = 10899,
@@ -3442,30 +4135,20 @@ data["UpperBlackrockSpire"] = {
 				{ 3,  18047 }, -- Flame Walkers
 				{ 4,  18048 }, -- Mastersmith's Hammer
 				{ 6,  12834 }, -- Plans: Arcanite Champion
-				{ 7,  12837 }, -- Plans: Masterwork Stormhammer
-				{ 9, 18779 }, -- Bottom Half of Advanced Armorsmithing: Volume I
-				{ 16, "INV_Box_01", nil, AL["Unforged Rune Covered Breastplate"], nil },
-				{ 17, 12806 }, -- Unforged Rune Covered Breastplate
-				{ 18, 12696 }, -- Plans: Demon Forged Breastplate
+				{ 7,  12790 }, -- Arcanite Champion
+				{ 8,  12837 }, -- Plans: Masterwork Stormhammer
+				{ 9,  12794 }, -- Masterwork Stormhammer
+				{ 10,  12728 }, -- Plans: Invulnerable Mail
+				{ 11,  12641 }, -- Invulnerable Mail
+				{ 13,  18779 }, -- Bottom Half of Advanced Armorsmithing: Volume I
+				{ 14,  12727 }, -- Plans: Enchanted Thorium Breastplate
+				{ 15,  12618 }, -- Enchanted Thorium Breastplate
+				{ 17,  12806 }, -- Unforged Rune Covered Breastplate
+				{ 18,  12696 }, -- Plans: Demon Forged Breastplate
+				{ 19,  12628 }, -- Demon Forged Breastplate
 			},
 		},
-		{ -- UBRSGyth
-			name = AL["Gyth"],
-			npcID = 10339,
-			Level = 62,
-			SubAreaID = 26670,
-			DisplayIDs = {{9806}},
-			AtlasMapBossID = 6,
-			[NORMAL_DIFF] = {
-				{ 1,  12871 }, -- Chromatic Carapace
-				{ 3,  16669 }, -- Pauldrons of Elements
-				{ 5,  22225 }, -- Dragonskin Cowl
-				{ 6,  12960 }, -- Tribal War Feathers
-				{ 7,  12953 }, -- Dragoneye Coif
-				{ 8,  12952 }, -- Gyth's Skull
-				{ 10, 13522 }, -- Recipe: Flask of Chromatic Resistance
-			},
-		},
+		
 		{ -- UBRSRend
 			name = AL["Warchief Rend Blackhand"],
 			npcID = 10429,
@@ -3481,14 +4164,39 @@ data["UpperBlackrockSpire"] = {
 				{ 7,  12936 }, -- Battleborn Armbraces
 				{ 8,  18104 }, -- Feralsurge Girdle
 				{ 9,  12935 }, -- Warmaster Legguards
-				{ 10, 18102 }, -- Dragonrider Boots
-				{ 11, 22247 }, -- Faith Healer's Boots
-				{ 12, 18103 }, -- Band of Rumination
-				{ 13, 12940 }, -- Dal'Rend's Sacred Charge
-				{ 14, 12939 }, -- Dal'Rend's Tribal Guardian
-				{ 15, 12583 }, -- Blackhand Doomsaw
+				{ 10,  18102 }, -- Dragonrider Boots
+				{ 11,  22247 }, -- Faith Healer's Boots
+				{ 12,  18103 }, -- Band of Rumination
+				{ 13,  12940 }, -- Dal'Rend's Sacred Charge
+				{ 14,  12939 }, -- Dal'Rend's Tribal Guardian
+				{ 15,  12583 }, -- Blackhand Doomsaw
+				{ 16,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- UBRSGyth
+			name = AL["Gyth"],
+			npcID = 10339,
+			Level = 62,
+			SubAreaID = 26670,
+			DisplayIDs = {{9806}},
+			AtlasMapBossID = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  12871 }, -- Chromatic Carapace
+				{ 3,  16669 }, -- Pauldrons of Elements
+				{ 5,  22225 }, -- Dragonskin Cowl
+				{ 6,  12960 }, -- Tribal War Feathers
+				{ 7,  12953 }, -- Dragoneye Coif
+				{ 8,  12952 }, -- Gyth's Skull
+				{ 10,  13522 }, -- Recipe: Flask of Chromatic Resistance
+				{ 12,  51217 }, -- Fashion Coin
+				{ 13,  12895 },
+				{ 14,  83416 },
+				{ 15,  12903 },
+				{ 16,  12945 },
+			},
+		},
+		
 		{ -- UBRSBeast
 			name = AL["The Beast"],
 			npcID = 10430,
@@ -3504,14 +4212,41 @@ data["UpperBlackrockSpire"] = {
 				{ 7,  12966 }, -- Blackmist Armguards
 				{ 8,  12965 }, -- Spiritshroud Leggings
 				{ 9,  12963 }, -- Blademaster Leggings
-				{ 10, 12964 }, -- Tristam Legguards
-				{ 11, 22311 }, -- Ironweave Boots
-				{ 12, 12709 }, -- Finkle's Skinner
-				{ 13, 12969 }, -- Seeping Willow
-				{ 15, 24101 }, -- Book of Ferocious Bite V
-				{ 16, 19227 }, -- Ace of Beasts
+				{ 10,  12964 }, -- Tristam Legguards
+				{ 11,  22311 }, -- Ironweave Boots
+				{ 12,  12709 }, -- Finkle's Skinner
+				{ 13,  12969 }, -- Seeping Willow
+				{ 15,  24101 }, -- Book of Ferocious Bite V
+				{ 16,  19227 }, -- Ace of Beasts
+				{ 18,  51217 }, -- Fashion Coin
+				{ 19,  12757 },
+				{ 20,  12752 },
+				{ 21,  12756 },
+				{ 22,  83417 },
+				{ 23,  19288 },
 			},
 		},
+		
+		{ -- UBRSValthalak
+			name = AL["Lord Valthalak"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			npcID = 16042,
+			DisplayIDs = {{14308}},
+			ExtraList = true,
+			ContentPhase = 5,
+			AtlasMapBossID = 8,
+			[NORMAL_DIFF] = {
+				{ 2,  22302 }, -- Ironweave Cowl
+				{ 3,  22340 }, -- Pendant of Celerity
+				{ 4,  22337 }, -- Shroud of Domination
+				{ 5,  22343 }, -- Handguards of Savagery
+				{ 6,  22342 }, -- Leggings of Torment
+				{ 7,  22339 }, -- Rune Band of Wizardry
+				{ 8,  22336 }, -- Draconian Aegis of the Legion
+				{ 9,  22335 }, -- Lord Valthalak's Staff of Command
+				{ 11,  51217 }, -- Fashion Coin
+			},
+		},
+	
 		{ -- UBRSDrakkisath
 			name = AL["General Drakkisath"],
 			npcID = 10363,
@@ -3528,20 +4263,24 @@ data["UpperBlackrockSpire"] = {
 				{ 7,  13098 }, -- Painweaver Band
 				{ 8,  22268 }, -- Draconic Infused Emblem
 				{ 9,  22253 }, -- Tome of the Lost
-				{ 10, 12602 }, -- Draconian Deflector
-				{ 12, 15730 }, -- Pattern: Red Dragonscale Breastplate
-				{ 14, 13519 }, -- Recipe: Flask of the Titans
-				{ 16, 16690 }, -- Devout Robe
-				{ 17, 16688 }, -- Magister's Robes
-				{ 18, 16700 }, -- Dreadmist Robe
-				{ 19, 16721 }, -- Shadowcraft Tunic
-				{ 20, 16706 }, -- Wildheart Vest
-				{ 21, 16674 }, -- Beaststalker's Tunic
-				{ 22, 16666 }, -- Vest of Elements
-				{ 23, 16726 }, -- Lightforge Breastplate
-				{ 24, 16730 }, -- Breastplate of Valor
+				{ 10,  12602 }, -- Draconian Deflector
+				{ 12,  15730 }, -- Pattern: Red Dragonscale Breastplate
+				{ 13,  15047 }, -- Red Dragonscale Breastplate
+				{ 15,  13519 }, -- Recipe: Flask of the Titans
+				{ 16,  16690 }, -- Devout Robe
+				{ 17,  16688 }, -- Magister's Robes
+				{ 18,  16700 }, -- Dreadmist Robe
+				{ 19,  16721 }, -- Shadowcraft Tunic
+				{ 20,  16706 }, -- Wildheart Vest
+				{ 21,  16674 }, -- Beaststalker's Tunic
+				{ 22,  16666 }, -- Vest of Elements
+				{ 23,  16726 }, -- Lightforge Breastplate
+				{ 24,  16730 }, -- Breastplate of Valor
+				{ 26,  13090 }, -- Breastplate of the Chosen
+				{ 28,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- UBRSTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -3559,7 +4298,8 @@ data["UpperBlackrockSpire"] = {
 				{ 16, 16247 }, -- Formula: Enchant 2H Weapon - Superior Impact
 			},
 		},
-		{
+		
+{
 			name = AL["Darkstone Tablet"],
 			ExtraList = true,
 			AtlasMapBossID = 3,
@@ -3568,25 +4308,8 @@ data["UpperBlackrockSpire"] = {
 				{ 1,  12358 }, -- Darkstone Tablet
 			},
 		},
-		{ -- UBRSValthalak
-			name = AL["Lord Valthalak"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			npcID = 16042,
-			DisplayIDs = {{14308}},
-			ExtraList = true,
-			ContentPhase = 5,
-			AtlasMapBossID = 8,
-			[NORMAL_DIFF] = {
-				{ 1,  22302 }, -- Ironweave Cowl
-				{ 2,  22340 }, -- Pendant of Celerity
-				{ 3,  22337 }, -- Shroud of Domination
-				{ 4,  22343 }, -- Handguards of Savagery
-				{ 5,  22342 }, -- Leggings of Torment
-				{ 6,  22339 }, -- Rune Band of Wizardry
-				{ 7,  22336 }, -- Draconian Aegis of the Legion
-				{ 8,  22335 }, -- Lord Valthalak's Staff of Command
-			},
-		},
-	},
+		
+},
 }
 
 data["DireMaulEast"] = {
@@ -3611,6 +4334,7 @@ data["DireMaulEast"] = {
 				{ 3,  18249 }, -- Crescent Key
 			},
 		},
+		
 		{ -- DMEZevrimThornhoof
 			name = AL["Zevrim Thornhoof"],
 			npcID = 11490,
@@ -3623,8 +4347,10 @@ data["DireMaulEast"] = {
 				{ 3,  18323 }, -- Satyr's Bow
 				{ 5,  18308 }, -- Clever Hat
 				{ 6,  18306 }, -- Gloves of Shadowy Mist
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMEHydro
 			name = AL["Hydrospawn"],
 			npcID = 13280,
@@ -3638,8 +4364,11 @@ data["DireMaulEast"] = {
 				{ 5,  19268 }, -- Ace of Elementals
 				{ 7,  18305 }, -- Breakwater Legguards
 				{ 8,  18307 }, -- Riptide Shoes
+				{ 10,  51217 }, -- Fashion Coin
+				{ 11,  19289 },
 			},
 		},
+		
 		{ -- DMELethtendris
 			name = AL["Lethtendris"],
 			npcID = 14327,
@@ -3651,8 +4380,34 @@ data["DireMaulEast"] = {
 				{ 2,  18311 }, -- Quel'dorai Channeling Rod
 				{ 4,  18301 }, -- Lethtendris's Wand
 				{ 5,  18302 }, -- Band of Vigor
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- DMEPimgib
+			name = AL["Pimgib"],
+			[NORMAL_DIFF] = {
+				{ 1,  18354 }, -- Pimgib's Collar
+			},
+		},
+		{ -- DMEIsalien
+			name = AL["Isalien"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			npcID = 16097,
+			DisplayIDs = {{16000}},
+			ExtraList = true,
+			ContentPhase = 5,
+			AtlasMapBossID = 5,
+			[NORMAL_DIFF] = {
+				{ 2,  22304 }, -- Ironweave Gloves
+				{ 3,  22472 }, -- Boots of Ferocity
+				{ 4,  22401 }, -- Libram of Hope
+				{ 5,  22345 }, -- Totem of Rebirth
+				{ 6,  22315 }, -- Hammer of Revitalization
+				{ 7,  22314 }, -- Huntsman's Harpoon
+				{ 9,  51217 }, -- Fashion Coin
+			},
+		},
+		
 		{ -- DMEAlzzin
 			name = AL["Alzzin the Wildshaper"],
 			npcID = 11492,
@@ -3670,9 +4425,12 @@ data["DireMaulEast"] = {
 				{ 7,  18321 }, -- Energetic Rod
 				{ 8,  18310 }, -- Fiendish Machete
 				{ 9,  18314 }, -- Ring of Demonic Guile
-				{ 10, 18315 }, -- Ring of Demonic Potency
+				{ 10,  18315 }, -- Ring of Demonic Potency
+				{ 12,  51217 }, -- Fashion Coin
+				{ 13,  83574 }, -- Book of Wrath IX
 			},
 		},
+		
 		{ -- DMETrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -3681,30 +4439,74 @@ data["DireMaulEast"] = {
 				{ 2,  18296 }, -- Marksman Bands
 				{ 3,  18298 }, -- Unbridled Leggings
 				{ 4,  18295 }, -- Phasing Boots
-				{ 6,  18333 }, -- Libram of Focus
-				{ 7,  18334 }, -- Libram of Protection
-				{ 8,  18332 }, -- Libram of Rapidity
-				{ 10, 18255 }, -- Runn Tum Tuber
-				{ 11, 18297 }, -- Thornling Seed
+				{ 6,  18255 }, -- Runn Tum Tuber
+				{ 7,  18297 }, -- Thornling Seed
 			},
 		},
-		{ -- DMEIsalien
-			name = AL["Isalien"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			npcID = 16097,
-			DisplayIDs = {{16000}},
-			ExtraList = true,
-			ContentPhase = 5,
-			AtlasMapBossID = 5,
+		
+		{ -- DMEBooks
+			name = AL["Dire Maul Books"],
 			[NORMAL_DIFF] = {
-				{ 1,  22304 }, -- Ironweave Gloves
-				{ 2,  22472 }, -- Boots of Ferocity
-				{ 3,  22401 }, -- Libram of Hope
-				{ 4,  22345 }, -- Totem of Rebirth
-				{ 5,  22315 }, -- Hammer of Revitalization
-				{ 6,  22314 }, -- Huntsman's Harpoon
+				{ 1,  18401 }, -- Foror's Compendium of Dragon Slaying
+				{ 3,  18362 }, -- Holy Bologna: What the Light Won't Tell You
+				{ 4,  18358 }, -- The Arcanist's Cookbook
+				{ 5,  18360 }, -- Harnessing Shadows
+				{ 6,  18356 }, -- Garona: A Study on Stealth and Treachery
+				{ 7,  18364 }, -- The Emerald Dream
+				{ 8,  18361 }, -- The Greatest Race of Hunters
+				{ 9,  18363 }, -- Frost Shock and You
+				{ 10,  18359 }, -- The Light and How to Swing It
+				{ 11,  18357 }, -- Codex of Defense
+				{ 13,  18332 }, -- Libram of Rapidity
+				{ 14,  18333 }, -- Libram of Focus
+				{ 15,  18334 }, -- Libram of Protection
+				{ 16,  18348 }, -- Quel'Serrar
+				{ 18,  18469 }, -- Royal Seal of Eldre'Thalas
+				{ 19,  18468 }, -- Royal Seal of Eldre'Thalas
+				{ 20,  18467 }, -- Royal Seal of Eldre'Thalas
+				{ 21,  18465 }, -- Royal Seal of Eldre'Thalas
+				{ 22,  18470 }, -- Royal Seal of Eldre'Thalas
+				{ 23,  18473 }, -- Royal Seal of Eldre'Thalas
+				{ 24,  18471 }, -- Royal Seal of Eldre'Thalas
+				{ 25,  18472 }, -- Royal Seal of Eldre'Thalas
+				{ 26,  18466 }, -- Royal Seal of Eldre'Thalas
+				{ 28,  18329 }, -- Arcanum of Rapidity
+				{ 29,  18330 }, -- Arcanum of Focus
+				{ 30,  18331 }, -- Arcanum of Protection
 			},
 		},
-		DM_BOOKS,
+		{ -- DMEShard
+			name = AL["Felvine Shard"],
+			[NORMAL_DIFF] = {
+				{ 1,  18501 }, -- Felvine Shard
+			},
+		},
+		{ -- DMTome
+			name = AL["Tome of Tranquilizing Shot"],
+			[NORMAL_DIFF] = {
+				{ 1,  18401 }, -- Foror's Compendium of Dragon Slaying
+				{ 3,  18362 }, -- Holy Bologna: What the Light Won't Tell You
+				{ 4,  18358 }, -- The Arcanist's Cookbook
+				{ 5,  18360 }, -- Harnessing Shadows
+				{ 6,  18356 }, -- Garona: A Study on Stealth and Treachery
+				{ 7,  18364 }, -- The Emerald Dream
+				{ 8,  18361 }, -- The Greatest Race of Hunters
+				{ 9,  18363 }, -- Frost Shock and You
+				{ 10,  18359 }, -- The Light and How to Swing It
+				{ 11,  18357 }, -- Codex of Defense
+				{ 16,  18348 }, -- Quel'Serrar
+				{ 18,  18469 }, -- Royal Seal of Eldre'Thalas
+				{ 19,  18468 }, -- Royal Seal of Eldre'Thalas
+				{ 20,  18467 }, -- Royal Seal of Eldre'Thalas
+				{ 21,  18465 }, -- Royal Seal of Eldre'Thalas
+				{ 22,  18470 }, -- Royal Seal of Eldre'Thalas
+				{ 23,  18473 }, -- Royal Seal of Eldre'Thalas
+				{ 24,  18471 }, -- Royal Seal of Eldre'Thalas
+				{ 25,  18472 }, -- Royal Seal of Eldre'Thalas
+				{ 26,  18466 }, -- Royal Seal of Eldre'Thalas
+			},
+		},
+DM_BOOKS,
 		KEYS,
 	},
 }
@@ -3732,8 +4534,10 @@ data["DireMaulWest"] = {
 				{ 2,  18390 }, -- Tanglemoss Leggings
 				{ 4,  18352 }, -- Petrified Bark Shield
 				{ 5,  18353 }, -- Stoneflower Staff
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMWIllyannaRavenoak
 			name = AL["Illyanna Ravenoak"],
 			npcID = 11488,
@@ -3746,8 +4550,10 @@ data["DireMaulWest"] = {
 				{ 2,  18386 }, -- Padre's Trousers
 				{ 4,  18349 }, -- Gauntlets of Accuracy
 				{ 5,  18347 }, -- Well Balanced Axe
+				{ 7,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMWMagisterKalendris
 			name = AL["Magister Kalendris"],
 			npcID = 11487,
@@ -3762,9 +4568,11 @@ data["DireMaulWest"] = {
 				{ 5,  18350 }, -- Amplifying Cloak
 				{ 6,  18351 }, -- Magically Sealed Bracers
 				{ 8,  22309 }, -- Pattern: Big Bag of Enchantment
-				--{ 9,  22249 }, -- Big Bag of Enchantment
+				{ 9,  22249 }, -- Big Bag of Enchantment
+				{ 11,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMWTsuzee
 			name = AL["Tsu'zee"],
 			npcID = 11467,
@@ -3777,6 +4585,15 @@ data["DireMaulWest"] = {
 				{ 1,  18387 }, -- Brightspark Gloves
 				{ 3,  18346 }, -- Threadbare Trousers
 				{ 4,  18345 }, -- Murmuring Ring
+			},
+		},
+		
+		{ -- DMWRevanchion
+			name = AL["Revanchion"],
+			[NORMAL_DIFF] = {
+				{ 1,  23127 }, -- Cloak of Revanchion
+				{ 2,  23129 }, -- Bracers of Mending
+				{ 3,  23128 }, -- The Shadow's Grasp
 			},
 		},
 		{ -- DMWImmolthar
@@ -3796,9 +4613,25 @@ data["DireMaulWest"] = {
 				{ 7,  18391 }, -- Eyestalk Cord
 				{ 8,  18379 }, -- Odious Greaves
 				{ 9,  18370 }, -- Vigilance Charm
-				{ 10, 18372 }, -- Blade of the New Moon
+				{ 10,  18372 }, -- Blade of the New Moon
+				{ 12,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- DMWHelnurath
+			name = AL["Lord Hel'nurath"],
+			npcID = 14506,
+			DisplayIDs = {{14556}},
+			ExtraList = true,
+			AtlasMapBossID = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  18757 }, -- Diabolic Mantle
+				{ 2,  18754 }, -- Fel Hardened Bracers
+				{ 3,  18755 }, -- Xorothian Firestick
+				{ 4,  18756 }, -- Dreadguard's Protector
+			},
+		},
+		
 		{ -- DMWPrinceTortheldrin
 			name = AL["Prince Tortheldrin"],
 			npcID = 11486,
@@ -3815,9 +4648,11 @@ data["DireMaulWest"] = {
 				{ 7,  18388 }, -- Stoneshatter
 				{ 8,  18396 }, -- Mind Carver
 				{ 9,  18376 }, -- Timeworn Mace
-				{ 10, 18392 }, -- Distracting Dagger
+				{ 10,  18392 }, -- Distracting Dagger
+				{ 12,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMWTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -3825,9 +4660,38 @@ data["DireMaulWest"] = {
 				{ 1,  18340 }, -- Eidolon Talisman
 				{ 2,  18344 }, -- Stonebark Gauntlets
 				{ 3,  18338 }, -- Wand of Arcane Potency
-				{ 5,  18333 }, -- Libram of Focus
-				{ 6,  18334 }, -- Libram of Protection
-				{ 7,  18332 }, -- Libram of Rapidity
+			},
+		},
+		
+		{ -- DMWBooks
+			name = AL["Dire Maul Books"],
+			[NORMAL_DIFF] = {
+				{ 1,  18401 }, -- Foror's Compendium of Dragon Slaying
+				{ 3,  18362 }, -- Holy Bologna: What the Light Won't Tell You
+				{ 4,  18358 }, -- The Arcanist's Cookbook
+				{ 5,  18360 }, -- Harnessing Shadows
+				{ 6,  18356 }, -- Garona: A Study on Stealth and Treachery
+				{ 7,  18364 }, -- The Emerald Dream
+				{ 8,  18361 }, -- The Greatest Race of Hunters
+				{ 9,  18363 }, -- Frost Shock and You
+				{ 10,  18359 }, -- The Light and How to Swing It
+				{ 11,  18357 }, -- Codex of Defense
+				{ 13,  18332 }, -- Libram of Rapidity
+				{ 14,  18333 }, -- Libram of Focus
+				{ 15,  18334 }, -- Libram of Protection
+				{ 16,  18348 }, -- Quel'Serrar
+				{ 18,  18469 }, -- Royal Seal of Eldre'Thalas
+				{ 19,  18468 }, -- Royal Seal of Eldre'Thalas
+				{ 20,  18467 }, -- Royal Seal of Eldre'Thalas
+				{ 21,  18465 }, -- Royal Seal of Eldre'Thalas
+				{ 22,  18470 }, -- Royal Seal of Eldre'Thalas
+				{ 23,  18473 }, -- Royal Seal of Eldre'Thalas
+				{ 24,  18471 }, -- Royal Seal of Eldre'Thalas
+				{ 25,  18472 }, -- Royal Seal of Eldre'Thalas
+				{ 26,  18466 }, -- Royal Seal of Eldre'Thalas
+				{ 28,  18329 }, -- Arcanum of Rapidity
+				{ 29,  18330 }, -- Arcanum of Focus
+				{ 30,  18331 }, -- Arcanum of Protection
 			},
 		},
 		{ -- DMWShendralarProvisioner
@@ -3842,20 +4706,8 @@ data["DireMaulWest"] = {
 				--{ 2,  18486 }, -- Mooncloth Robe
 			},
 		},
-		{ -- DMWHelnurath
-			name = AL["Lord Hel'nurath"],
-			npcID = 14506,
-			DisplayIDs = {{14556}},
-			ExtraList = true,
-			AtlasMapBossID = 6,
-			[NORMAL_DIFF] = {
-				{ 1,  18757 }, -- Diabolic Mantle
-				{ 2,  18754 }, -- Fel Hardened Bracers
-				{ 3,  18755 }, -- Xorothian Firestick
-				{ 4,  18756 }, -- Dreadguard's Protector
-			},
-		},
-		DM_BOOKS,
+		
+DM_BOOKS,
 		KEYS,
 	},
 }
@@ -3886,15 +4738,17 @@ data["DireMaulNorth"] = {
 				{ 7,  18450 }, -- Robe of Combustion
 				{ 8,  18458 }, -- Modest Armguards
 				{ 9,  18459 }, -- Gallant's Wristguards
-				{ 10, 18451 }, -- Hyena Hide Belt
-				{ 11, 18462 }, -- Jagged Bone Fist
-				{ 12, 18463 }, -- Ogre Pocket Knife
-				{ 13, 18464 }, -- Gordok Nose Ring
-				{ 14, 18460 }, -- Unsophisticated Hand Cannon
-				{ 16, 18250 }, -- Gordok Shackle Key
-				{ 17, 18268 }, -- Gordok Inner Door Key
+				{ 10,  18451 }, -- Hyena Hide Belt
+				{ 11,  18462 }, -- Jagged Bone Fist
+				{ 12,  18463 }, -- Ogre Pocket Knife
+				{ 13,  18464 }, -- Gordok Nose Ring
+				{ 14,  18460 }, -- Unsophisticated Hand Cannon
+				{ 16,  18250 }, -- Gordok Shackle Key
+				{ 17,  18268 }, -- Gordok Inner Door Key
+				{ 19,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMNStomperKreeg
 			name = AL["Stomper Kreeg"],
 			npcID = 14322,
@@ -3911,6 +4765,7 @@ data["DireMaulNorth"] = {
 				{ 21, 9260, [PRICE_EXTRA_ITTYPE] = "money:1600" }, -- Volatile Rum
 			},
 		},
+		
 		{ -- DMNGuardFengus
 			name = AL["Guard Fengus"],
 			npcID = 14321,
@@ -3931,6 +4786,40 @@ data["DireMaulNorth"] = {
 				{ 17, 18266 }, -- Gordok Courtyard Key
 			},
 		},
+		
+		{ -- DMNThimblejack
+			name = AL["Knot Thimblejack's Cache"],
+			AtlasMapBossID = 4,
+			npcID = 14338,
+			ObjectID = 179501,
+			[NORMAL_DIFF] = {
+				{ 1,  18414 }, -- Pattern: Belt of the Archmage
+				{ 2,  18517 }, -- Pattern: Chromatic Cloak
+				{ 3,  18518 }, -- Pattern: Hide of the Wild
+				{ 4,  18519 }, -- Pattern: Shifting Cloak
+				{ 6,  18415 }, -- Pattern: Felcloth Gloves
+				{ 7,  18416 }, -- Pattern: Inferno Gloves
+				{ 8,  18417 }, -- Pattern: Mooncloth Gloves
+				{ 9,  18418 }, -- Pattern: Cloak of Warding
+				{ 10,  18514 }, -- Pattern: Girdle of Insight
+				{ 11,  18515 }, -- Pattern: Mongoose Boots
+				{ 12,  18516 }, -- Pattern: Swift Flight Bracers
+				{ 14,  18258 }, -- Gordok Ogre Suit
+				{ 15,  18240 }, -- Ogre Tannin
+				{ 16,  18405 }, -- Belt of the Archmage
+				{ 17,  18509 }, -- Chromatic Cloak
+				{ 18,  18510 }, -- Hide of the Wild
+				{ 19,  18511 }, -- Shifting Cloak
+				{ 21,  18407 }, -- Felcloth Gloves
+				{ 22,  18408 }, -- Inferno Gloves
+				{ 23,  18409 }, -- Mooncloth Gloves
+				{ 24,  18413 }, -- Cloak of Warding
+				{ 25,  18504 }, -- Girdle of Insight
+				{ 26,  18506 }, -- Mongoose Boots
+				{ 27,  18508 }, -- Swift Flight Bracers
+			},
+		},
+		
 		{ -- DMNGuardSlipkik
 			name = AL["Guard Slip'kik"],
 			npcID = 14323,
@@ -3946,35 +4835,16 @@ data["DireMaulNorth"] = {
 				{ 7,  18450 }, -- Robe of Combustion
 				{ 8,  18458 }, -- Modest Armguards
 				{ 9,  18459 }, -- Gallant's Wristguards
-				{ 10, 18451 }, -- Hyena Hide Belt
-				{ 11, 18462 }, -- Jagged Bone Fist
-				{ 12, 18463 }, -- Ogre Pocket Knife
-				{ 13, 18464 }, -- Gordok Nose Ring
-				{ 14, 18460 }, -- Unsophisticated Hand Cannon
-				{ 16, 18250 }, -- Gordok Shackle Key
+				{ 10,  18451 }, -- Hyena Hide Belt
+				{ 11,  18462 }, -- Jagged Bone Fist
+				{ 12,  18463 }, -- Ogre Pocket Knife
+				{ 13,  18464 }, -- Gordok Nose Ring
+				{ 14,  18460 }, -- Unsophisticated Hand Cannon
+				{ 16,  18250 }, -- Gordok Shackle Key
+				{ 18,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- DMNThimblejack
-			name = AL["Knot Thimblejack's Cache"],
-			AtlasMapBossID = 4,
-			npcID = 14338,
-			ObjectID = 179501,
-			[NORMAL_DIFF] = {
-				{ 1,  18414 }, -- Pattern: Belt of the Archmage
-				{ 16,  18517 }, -- Pattern: Chromatic Cloak
-				{ 17,  18518 }, -- Pattern: Hide of the Wild
-				{ 18,  18519 }, -- Pattern: Shifting Cloak
-				{ 5,  18415 }, -- Pattern: Felcloth Gloves
-				{ 6,  18416 }, -- Pattern: Inferno Gloves
-				{ 7,  18417 }, -- Pattern: Mooncloth Gloves
-				{ 8,  18418 }, -- Pattern: Cloak of Warding
-				{ 20, 18514 }, -- Pattern: Girdle of Insight
-				{ 21, 18515 }, -- Pattern: Mongoose Boots
-				{ 22, 18516 }, -- Pattern: Swift Flight Bracers
-				{ 10, 18258 }, -- Gordok Ogre Suit
-				{ 11, 18240 }, -- Ogre Tannin
-			},
-		},
+		
 		{ -- DMNCaptainKromcrush
 			name = AL["Captain Kromcrush"],
 			npcID = 14325,
@@ -3986,8 +4856,10 @@ data["DireMaulNorth"] = {
 				{ 2,  18505 }, -- Mugger's Belt
 				{ 3,  18507 }, -- Boots of the Full Moon
 				{ 4,  18502 }, -- Monstrous Glaive
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMNChoRush
 			name = AL["Cho'Rush the Observer"],
 			npcID = 14324,
@@ -3999,8 +4871,10 @@ data["DireMaulNorth"] = {
 				{ 2,  18483 }, -- Mana Channeling Wand
 				{ 3,  18485 }, -- Observer's Shield
 				{ 4,  18484 }, -- Cho'Rush's Blade
+				{ 6,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- DMNKingGordok
 			name = AL["King Gordok"],
 			npcID = 11501,
@@ -4016,10 +4890,15 @@ data["DireMaulNorth"] = {
 				{ 6,  18522 }, -- Band of the Ogre King
 				{ 7,  18523 }, -- Brightly Glowing Stone
 				{ 8,  18520 }, -- Barbarous Blade
-				{ 16, 19258 }, -- Ace of Warlords
-				{ 18, 18780 }, -- Top Half of Advanced Armorsmithing: Volume I
+				{ 16,  19258 }, -- Ace of Warlords
+				{ 18,  18780 }, -- Top Half of Advanced Armorsmithing: Volume I
+				{ 19,  12727 }, -- Plans: Enchanted Thorium Breastplate
+				{ 20,  12618 }, -- Enchanted Thorium Breastplate
+				{ 22,  51217 }, -- Fashion Coin
+				{ 23,  19287 },
 			},
 		},
+		
 		{ -- DMNTRIBUTERUN
 			name = AL["Tribute"],
 			ExtraList = true,
@@ -4034,33 +4913,64 @@ data["DireMaulNorth"] = {
 				{ 7,  18533 }, -- Gordok Bracers of Power
 				{ 8,  18529 }, -- Elemental Plate Girdle
 				{ 9,  18500 }, -- Tarnished Elven Ring
-				{ 10, 18537 }, -- Counterattack Lodestone
-				{ 11, 18499 }, -- Barrier Shield
-				{ 12, 18531 }, -- Unyielding Maul
-				{ 13, 18534 }, -- Rod of the Ogre Magi
-				{ 16, 18479 }, -- Carrion Scorpid Helm
-				{ 17, 18480 }, -- Scarab Plate Helm
-				{ 18, 18478 }, -- Hyena Hide Jerkin
-				{ 19, 18475 }, -- Oddly Magical Belt
-				{ 20, 18477 }, -- Shaggy Leggings
-				{ 21, 18476 }, -- Mud Stained Boots
-				{ 22, 18482 }, -- Ogre Toothpick Shooter
-				{ 23, 18481 }, -- Skullcracking Mace
-				{ 25, 18655 }, -- Schematic: Major Recombobulator
+				{ 10,  18537 }, -- Counterattack Lodestone
+				{ 11,  18499 }, -- Barrier Shield
+				{ 12,  18531 }, -- Unyielding Maul
+				{ 13,  18534 }, -- Rod of the Ogre Magi
+				{ 16,  18479 }, -- Carrion Scorpid Helm
+				{ 17,  18480 }, -- Scarab Plate Helm
+				{ 18,  18478 }, -- Hyena Hide Jerkin
+				{ 19,  18475 }, -- Oddly Magical Belt
+				{ 20,  18477 }, -- Shaggy Leggings
+				{ 21,  18476 }, -- Mud Stained Boots
+				{ 22,  18482 }, -- Ogre Toothpick Shooter
+				{ 23,  18481 }, -- Skullcracking Mace
+				{ 24,  18655 }, -- Schematic: Major Recombobulator
+				{ 25,  18637 }, -- Major Recombobulator
 			},
 		},
+		
 		{ -- DMNTrash
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1,  18250 }, -- Gordok Shackle Key
-				{ 3,  18333 }, -- Libram of Focus
-				{ 4,  18334 }, -- Libram of Protection
-				{ 5,  18332 }, -- Libram of Rapidity
-				{ 7,  18640 }, -- Happy Fun Rock
+				{ 2,  18640 }, -- Happy Fun Rock
 			},
 		},
-		DM_BOOKS,
+		
+		{ -- DMNBooks
+			name = AL["Dire Maul Books"],
+			[NORMAL_DIFF] = {
+				{ 1,  18401 }, -- Foror's Compendium of Dragon Slaying
+				{ 3,  18362 }, -- Holy Bologna: What the Light Won't Tell You
+				{ 4,  18358 }, -- The Arcanist's Cookbook
+				{ 5,  18360 }, -- Harnessing Shadows
+				{ 6,  18356 }, -- Garona: A Study on Stealth and Treachery
+				{ 7,  18364 }, -- The Emerald Dream
+				{ 8,  18361 }, -- The Greatest Race of Hunters
+				{ 9,  18363 }, -- Frost Shock and You
+				{ 10,  18359 }, -- The Light and How to Swing It
+				{ 11,  18357 }, -- Codex of Defense
+				{ 13,  18332 }, -- Libram of Rapidity
+				{ 14,  18333 }, -- Libram of Focus
+				{ 15,  18334 }, -- Libram of Protection
+				{ 16,  18348 }, -- Quel'Serrar
+				{ 18,  18469 }, -- Royal Seal of Eldre'Thalas
+				{ 19,  18468 }, -- Royal Seal of Eldre'Thalas
+				{ 20,  18467 }, -- Royal Seal of Eldre'Thalas
+				{ 21,  18465 }, -- Royal Seal of Eldre'Thalas
+				{ 22,  18470 }, -- Royal Seal of Eldre'Thalas
+				{ 23,  18473 }, -- Royal Seal of Eldre'Thalas
+				{ 24,  18471 }, -- Royal Seal of Eldre'Thalas
+				{ 25,  18472 }, -- Royal Seal of Eldre'Thalas
+				{ 26,  18466 }, -- Royal Seal of Eldre'Thalas
+				{ 28,  18329 }, -- Arcanum of Rapidity
+				{ 29,  18330 }, -- Arcanum of Focus
+				{ 30,  18331 }, -- Arcanum of Protection
+			},
+		},
+DM_BOOKS,
 		KEYS,
 	},
 }
@@ -4075,17 +4985,6 @@ data["Scholomance"] = {
 	LoadDifficulty = NORMAL_DIFF,
 	LevelRange = {45, 58, 60},
 	items = {
-		{ -- SCHOLOBlood
-			name = AL["Blood Steward of Kirtonos"],
-			npcID = 14861,
-			Level = 61,
-			SubAreaID = 32573,
-			DisplayIDs = {{10925}},
-			AtlasMapBossID = 1,
-			[NORMAL_DIFF] = {
-				{ 1,  13523 }, -- Blood of Innocents
-			},
-		},
 		{ -- SCHOLOKirtonostheHerald
 			name = AL["Kirtonos the Herald"],
 			npcID = 10506,
@@ -4102,9 +5001,11 @@ data["Scholomance"] = {
 				{ 7,  13956 }, -- Clutch of Andros
 				{ 8,  13967 }, -- Windreaver Greaves
 				{ 9,  14024 }, -- Frightalon
-				{ 10, 13983 }, -- Gravestone War Axe
+				{ 10,  13983 }, -- Gravestone War Axe
+				{ 12,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- SCHOLOJandiceBarov
 			name = AL["Jandice Barov"],
 			npcID = 10503,
@@ -4115,12 +5016,21 @@ data["Scholomance"] = {
 				{ 1,  16701 }, -- Dreadmist Mantle
 				{ 3,  14548 }, -- Royal Cap Spaulders
 				{ 4,  18689 }, -- Phantasmal Cloak
-				{ 5,  14543 }, -- Darkshade Gloves
-				{ 6,  14545 }, -- Ghostloom Leggings
-				{ 7,  18690 }, -- Wraithplate Leggings
-				{ 8,  14541 }, -- Barovian Family Sword
-				{ 9,  22394 }, -- Staff of Metanoia
-				{ 12, 13523 }, -- Blood of Innocents
+				{ 5,  14545 }, -- Ghostloom Leggings
+				{ 6,  18690 }, -- Wraithplate Leggings
+				{ 7,  14541 }, -- Barovian Family Sword
+				{ 8,  22394 }, -- Staff of Metanoia
+				{ 11,  13523 }, -- Blood of Innocents
+				{ 13,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- SCHOLOLordBlackwood
+			name = AL["Lord Blackwood"],
+			[NORMAL_DIFF] = {
+				{ 1,  23132 }, -- Lord Blackwood's Blade
+				{ 2,  23156 }, -- Blackwood's Thigh
+				{ 3,  23139 }, -- Lord Blackwood's Buckler
 			},
 		},
 		{ -- SCHOLORattlegore
@@ -4138,10 +5048,14 @@ data["Scholomance"] = {
 				{ 6,  14537 }, -- Corpselight Greaves
 				{ 7,  14528 }, -- Rattlecage Buckler
 				{ 8,  14531 }, -- Frightskull Shaft
-				{ 10, 18782 }, -- Top Half of Advanced Armorsmithing: Volume II
-				{ 12, 13873 }, -- Viewing Room Key
+				{ 10,  18782 }, -- Top Half of Advanced Armorsmithing: Volume II
+				{ 11,  12726 }, -- Plans: Enchanted Thorium Leggings
+				{ 12,  12619 }, -- Enchanted Thorium Leggings
+				{ 14,  13873 }, -- Viewing Room Key
+				{ 16,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- SCHOLODeathKnight
 			name = AL["Death Knight Darkreaver"],
 			npcID = 14516,
@@ -4156,6 +5070,7 @@ data["Scholomance"] = {
 				{ 4,  18759 }, -- Malicious Axe
 			},
 		},
+		
 		{ -- SCHOLOMarduk
 			name = AL["Marduk Blackpool"],
 			npcID = 10433,
@@ -4166,8 +5081,10 @@ data["Scholomance"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  18692 }, -- Death Knight Sabatons
 				{ 2,  14576 }, -- Ebon Hilt of Marduk
+				{ 4,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- SCHOLOVectus
 			name = AL["Vectus"],
 			npcID = 10432,
@@ -4178,8 +5095,10 @@ data["Scholomance"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  18691 }, -- Dark Advisor's Pendant
 				{ 2,  14577 }, -- Skullsmoke Pants
+				{ 4,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- SCHOLORasFrostwhisper
 			name = AL["Ras Frostwhisper"],
 			npcID = 10508,
@@ -4195,15 +5114,33 @@ data["Scholomance"] = {
 				{ 7,  18693 }, -- Shivery Handwraps
 				{ 8,  14525 }, -- Boneclenched Gauntlets
 				{ 9,  14502 }, -- Frostbite Girdle
-				{ 10, 14522 }, -- Maelstrom Leggings
-				{ 11, 18694 }, -- Shadowy Mail Greaves
-				{ 12, 18695 }, -- Spellbound Tome
-				{ 13, 18696 }, -- Intricately Runed Shield
-				{ 14, 13952 }, -- Iceblade Hacker
-				{ 15, 14487 }, -- Bonechill Hammer
-				{ 16, 13521 }, -- Recipe: Flask of Supreme Power
+				{ 10,  14522 }, -- Maelstrom Leggings
+				{ 11,  18694 }, -- Shadowy Mail Greaves
+				{ 12,  18695 }, -- Spellbound Tome
+				{ 13,  18696 }, -- Intricately Runed Shield
+				{ 14,  13952 }, -- Iceblade Hacker
+				{ 15,  14487 }, -- Bonechill Hammer
+				{ 16,  13521 }, -- Recipe: Flask of Supreme Power
+				{ 18,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- SCHOLOKormok
+			name = AL["Kormok"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			npcID = 16118,
+			DisplayIDs = {{16020}},
+			ExtraList = true,
+			ContentPhase = 5,
+			AtlasMapBossID = 7,
+			[NORMAL_DIFF] = {
+				{ 1,  22303 }, -- Ironweave Pants
+				{ 2,  22326 }, -- Amalgam's Band
+				{ 3,  22331 }, -- Band of the Steadfast Hero
+				{ 4,  22332 }, -- Blade of Necromancy
+				{ 5,  22333 }, -- Hammer of Divine Might
+			},
+		},
+		
 		{ -- SCHOLOInstructorMalicia
 			name = AL["Instructor Malicia"],
 			npcID = 10505,
@@ -4213,35 +5150,37 @@ data["Scholomance"] = {
 			AtlasMapBossID = 8,
 			[NORMAL_DIFF] = {
 				{ 1,  16710 }, -- Shadowcraft Bracers
+				{ 2,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLODoctorTheolenKrastinov
 			name = AL["Doctor Theolen Krastinov"],
 			npcID = 11261,
@@ -4252,35 +5191,37 @@ data["Scholomance"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  16684 }, -- Magister's Gloves
 				{ 2,  14617 }, -- Sawbones Shirt
+				{ 3,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLOLorekeeperPolkelt
 			name = AL["Lorekeeper Polkelt"],
 			npcID = 10901,
@@ -4290,35 +5231,37 @@ data["Scholomance"] = {
 			AtlasMapBossID = 10,
 			[NORMAL_DIFF] = {
 				{ 1,  16705 }, -- Dreadmist Wraps
+				{ 2,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLOTheRavenian
 			name = AL["The Ravenian"],
 			npcID = 10507,
@@ -4328,35 +5271,37 @@ data["Scholomance"] = {
 			AtlasMapBossID = 11,
 			[NORMAL_DIFF] = {
 				{ 1,  16716 }, -- Wildheart Belt
+				{ 2,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLOLordAlexeiBarov
 			name = AL["Lord Alexei Barov"],
 			npcID = 10504,
@@ -4366,35 +5311,37 @@ data["Scholomance"] = {
 			AtlasMapBossID = 12,
 			[NORMAL_DIFF] = {
 				{ 1,  16722 }, -- Lightforge Bracers
+				{ 2,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLOLadyIlluciaBarov
 			name = AL["Lady Illucia Barov"],
 			npcID = 10502,
@@ -4403,35 +5350,37 @@ data["Scholomance"] = {
 			DisplayIDs = {{11835}},
 			AtlasMapBossID = 13,
 			[NORMAL_DIFF] = {
+				{ 1,  51217 }, -- Fashion Coin
 				{ 4,  18681 }, -- Burial Shawl
 				{ 5,  14633 }, -- Necropile Mantle
 				{ 6,  14626 }, -- Necropile Robe
 				{ 7,  14637 }, -- Cadaverous Armor
 				{ 8,  14611 }, -- Bloodmail Hauberk
 				{ 9,  14624 }, -- Deathbone Chestplate
-				{ 10, 14629 }, -- Necropile Cuffs
-				{ 11, 14640 }, -- Cadaverous Gloves
-				{ 12, 14615 }, -- Bloodmail Gauntlets
-				{ 13, 14622 }, -- Deathbone Gauntlets
-				{ 14, 14636 }, -- Cadaverous Belt
-				{ 15, 14614 }, -- Bloodmail Belt
-				{ 16, 14620 }, -- Deathbone Girdle
-				{ 17, 14632 }, -- Necropile Leggings
-				{ 18, 14638 }, -- Cadaverous Leggings
-				{ 19, 18682 }, -- Ghoul Skin Leggings
-				{ 20, 14612 }, -- Bloodmail Legguards
-				{ 21, 14623 }, -- Deathbone Legguards
-				{ 22, 14631 }, -- Necropile Boots
-				{ 23, 14641 }, -- Cadaverous Walkers
-				{ 24, 14616 }, -- Bloodmail Boots
-				{ 25, 14621 }, -- Deathbone Sabatons
-				{ 26, 18684 }, -- Dimly Opalescent Ring
-				{ 27, 23201 }, -- Libram of Divinity
-				{ 28, 23200 }, -- Totem of Sustaining
-				{ 29, 18680 }, -- Ancient Bone Bow
-				{ 30, 18683 }, -- Hammer of the Vesper
+				{ 10,  14629 }, -- Necropile Cuffs
+				{ 11,  14640 }, -- Cadaverous Gloves
+				{ 12,  14615 }, -- Bloodmail Gauntlets
+				{ 13,  14622 }, -- Deathbone Gauntlets
+				{ 14,  14636 }, -- Cadaverous Belt
+				{ 15,  14614 }, -- Bloodmail Belt
+				{ 16,  14620 }, -- Deathbone Girdle
+				{ 17,  14632 }, -- Necropile Leggings
+				{ 18,  14638 }, -- Cadaverous Leggings
+				{ 19,  18682 }, -- Ghoul Skin Leggings
+				{ 20,  14612 }, -- Bloodmail Legguards
+				{ 21,  14623 }, -- Deathbone Legguards
+				{ 22,  14631 }, -- Necropile Boots
+				{ 23,  14641 }, -- Cadaverous Walkers
+				{ 24,  14616 }, -- Bloodmail Boots
+				{ 25,  14621 }, -- Deathbone Sabatons
+				{ 26,  18684 }, -- Dimly Opalescent Ring
+				{ 27,  23201 }, -- Libram of Divinity
+				{ 28,  23200 }, -- Totem of Sustaining
+				{ 29,  18680 }, -- Ancient Bone Bow
+				{ 30,  18683 }, -- Hammer of the Vesper
 			},
 		},
+		
 		{ -- SCHOLODarkmasterGandling
 			name = AL["Darkmaster Gandling"],
 			npcID = 1853,
@@ -4442,27 +5391,31 @@ data["Scholomance"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  13937 }, -- Headmaster's Charge
 				{ 2,  14514 }, -- Pattern: Robe of the Void
-				{ 4,  16693 }, -- Devout Crown
-				{ 5,  16686 }, -- Magister's Crown
-				{ 6,  16698 }, -- Dreadmist Mask
-				{ 7,  16707 }, -- Shadowcraft Cap
-				{ 8,  16720 }, -- Wildheart Cowl
-				{ 9, 16677 }, -- Beaststalker's Cap
-				{ 10, 16667 }, -- Coif of Elements
-				{ 11, 16727 }, -- Lightforge Helm
-				{ 12, 16731 }, -- Helm of Valor
-				{ 16, 13944 }, -- Tombstone Breastplate
-				{ 17, 13951 }, -- Vigorsteel Vambraces
-				{ 18, 13950 }, -- Detention Strap
-				{ 19, 13398 }, -- Boots of the Shrieker
-				{ 20, 22433 }, -- Don Mauricio's Band of Domination
-				{ 21, 13938 }, -- Bonecreeper Stylus
-				{ 22, 13953 }, -- Silent Fang
-				{ 23, 13964 }, -- Witchblade
-				{ 25, 19276 }, -- Ace of Portals
-				{ 27, 13501 }, -- Recipe: Major Mana Potion
+				{ 3,  14153 }, -- Robe of the Void
+				{ 5,  16693 }, -- Devout Crown
+				{ 6,  16686 }, -- Magister's Crown
+				{ 7,  16698 }, -- Dreadmist Mask
+				{ 8,  16707 }, -- Shadowcraft Cap
+				{ 9,  16720 }, -- Wildheart Cowl
+				{ 10,  16677 }, -- Beaststalker's Cap
+				{ 11,  16667 }, -- Coif of Elements
+				{ 12,  16727 }, -- Lightforge Helm
+				{ 13,  16731 }, -- Helm of Valor
+				{ 16,  13944 }, -- Tombstone Breastplate
+				{ 17,  13951 }, -- Vigorsteel Vambraces
+				{ 18,  13950 }, -- Detention Strap
+				{ 19,  13398 }, -- Boots of the Shrieker
+				{ 20,  22433 }, -- Don Mauricio's Band of Domination
+				{ 21,  13938 }, -- Bonecreeper Stylus
+				{ 22,  13953 }, -- Silent Fang
+				{ 23,  13964 }, -- Witchblade
+				{ 25,  19276 }, -- Ace of Portals
+				{ 27,  13501 }, -- Recipe: Major Mana Potion
+				{ 29,  51217 }, -- Fashion Coin
+				{ 30,  19290 },
 			},
 		},
+		
 		{ -- SCHOLOTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -4493,22 +5446,20 @@ data["Scholomance"] = {
 				{ 29, 13920 }, -- Healthy Dragon Scale
 			},
 		},
-		{ -- SCHOLOKormok
-			name = AL["Kormok"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			npcID = 16118,
-			DisplayIDs = {{16020}},
-			ExtraList = true,
-			ContentPhase = 5,
-			AtlasMapBossID = 7,
+		
+		{ -- SCHOLOBlood
+			name = AL["Blood Steward of Kirtonos"],
+			npcID = 14861,
+			Level = 61,
+			SubAreaID = 32573,
+			DisplayIDs = {{10925}},
+			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
-				{ 1,  22303 }, -- Ironweave Pants
-				{ 2,  22326 }, -- Amalgam's Band
-				{ 3,  22331 }, -- Band of the Steadfast Hero
-				{ 4,  22332 }, -- Blade of Necromancy
-				{ 5,  22333 }, -- Hammer of Divine Might
+				{ 1,  13523 }, -- Blood of Innocents
 			},
 		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -4542,6 +5493,7 @@ data["Stratholme"] = {
 				{ 3,  13396 }, -- Skul's Ghastly Touch
 			},
 		},
+		
 		{ -- STRATStratholmeCourier
 			name = GREN..AL["Stratholme Courier"],
 			npcID = 11082,
@@ -4557,6 +5509,53 @@ data["Stratholme"] = {
 				{ 6,  13302 }, -- Market Row Postbox Key
 			},
 		},
+		
+		{ -- STRATPostmaster
+			name = GREN..AL["Postmaster Malown"],
+			npcID = 11143,
+			Level = 60,
+			DisplayIDs = {{10669}},
+			AtlasMapBossID = "6'",
+			[NORMAL_DIFF] = {
+				{ 1,  13390 }, -- The Postmaster's Band
+				{ 2,  13388 }, -- The Postmaster's Tunic
+				{ 3,  13389 }, -- The Postmaster's Trousers
+				{ 4,  13391 }, -- The Postmaster's Treads
+				{ 5,  13392 }, -- The Postmaster's Seal
+				{ 6,  13393 }, -- Malown's Slam
+			},
+		},
+		
+		{ -- STRATFrasSiabi
+			name = AL["Fras Siabi"],
+			[NORMAL_DIFF] = {
+				{ 1,  13171 }, -- Smokey's Lighter
+			},
+		},
+		{ -- STRATAtiesh
+			name = GREN..AL["Atiesh"],
+			ExtraList = true,
+			AtlasMapBossID = 2,
+			ContentPhase = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  22736 }, -- Andonisus, Reaper of Souls
+			},
+		},
+		
+		{ -- STRATBalzaphon
+			name = GREN..AL["Balzaphon"],
+			ExtraList = true,
+			npcID = 14684,
+			DisplayIDs = {{7919}},
+			AtlasMapBossID = 2,
+			ContentPhase = 6,
+			[NORMAL_DIFF] = {
+				{ 1,  23125 }, -- Chains of the Lich
+				{ 2,  23126 }, -- Waistband of Balzaphon
+				{ 3,  23124 }, -- Staff of Balzaphon
+			},
+		},
+		
 		{ -- STRATHearthsingerForresten
 			name = GREN..AL["Hearthsinger Forresten"],
 			npcID = 10558,
@@ -4573,6 +5572,7 @@ data["Stratholme"] = {
 				{ 6,  13379 }, -- Piccolo of the Flaming Fire
 			},
 		},
+		
 		{ -- STRATTheUnforgiven
 			name = GREN..AL["The Unforgiven"],
 			npcID = 10516,
@@ -4586,23 +5586,10 @@ data["Stratholme"] = {
 				{ 4,  13405 }, -- Wailing Nightbane Pauldrons
 				{ 5,  13409 }, -- Tearfall Bracers
 				{ 6,  13408 }, -- Soul Breaker
+				{ 8,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- STRATPostmaster
-			name = GREN..AL["Postmaster Malown"],
-			npcID = 11143,
-			Level = 60,
-			DisplayIDs = {{10669}},
-			AtlasMapBossID = "6'",
-			[NORMAL_DIFF] = {
-				{ 1,  13390 }, -- The Postmaster's Band
-				{ 2,  13388 }, -- The Postmaster's Tunic
-				{ 3,  13389 }, -- The Postmaster's Trousers
-				{ 4,  13391 }, -- The Postmaster's Treads
-				{ 5,  13392 }, -- The Postmaster's Seal
-				{ 6,  13393 }, -- Malown's Slam
-			},
-		},
+		
 		{ -- STRATTimmytheCruel
 			name = GREN..AL["Timmy the Cruel"],
 			npcID = 10808,
@@ -4616,6 +5603,23 @@ data["Stratholme"] = {
 				{ 4,  13403 }, -- Grimgore Noose
 				{ 5,  13402 }, -- Timmy's Galoshes
 				{ 6,  13401 }, -- The Cruel Hand of Timmy
+				{ 8,  51217 }, -- Fashion Coin
+			},
+		},
+		
+		{ -- STRATMalor
+			name = AL["Malor the Zealous"],
+			[NORMAL_DIFF] = {
+				{ 1,  81016 }, -- Bleeding Heart Talisman
+				{ 2,  81017 }, -- Girdle of Fading Hope
+				{ 3,  81018 }, -- Crimson Spellblade
+				{ 4,  81019 }, -- Gauntlets of the Myrimidon
+				{ 5,  81122 }, -- Bloodfallen Cloak
+				{ 6,  81123 }, -- Crimson Defender's Leggings
+				{ 7,  81124 }, -- Helmet of the Scarlet Avenger
+				{ 8,  81125 }, -- Inquisitor's Orb
+				{ 10,  83575 }, -- Codex of Smite IX
+				{ 12,  51217 }, -- Fashion Coin
 			},
 		},
 		{ -- STRATMalorsStrongbox
@@ -4631,6 +5635,7 @@ data["Stratholme"] = {
 				{ 2,  12845 }, -- Medallion of Faith
 			},
 		},
+		
 		{ -- STRATCrimsonHammersmith
 			name = GREN..AL["Crimson Hammersmith"],
 			npcID = 11120,
@@ -4640,9 +5645,13 @@ data["Stratholme"] = {
 			AtlasMapBossID = 8,
 			[NORMAL_DIFF] = {
 				{ 1,  18781 }, -- Bottom Half of Advanced Armorsmithing: Volume II
-				--{ 3,  12824 }, -- Plans: Enchanted Battlehammer
+				{ 2,  12726 }, -- Plans: Enchanted Thorium Leggings
+				{ 3,  12619 }, -- Enchanted Thorium Leggings
+				{ 5,  12824 }, -- Plans: Enchanted Battlehammer
+				{ 6,  12776 }, -- Enchanted Battlehammer
 			},
 		},
+		
 		{ -- STRATCannonMasterWilley
 			name = GREN..AL["Cannon Master Willey"],
 			npcID = 10997,
@@ -4659,12 +5668,15 @@ data["Stratholme"] = {
 				{ 7,  13381 }, -- Master Cannoneer Boots
 				{ 8,  13382 }, -- Cannonball Runner
 				{ 9,  13380 }, -- Willey's Portable Howitzer
-				{ 10, 13377 }, -- Miniature Cannon Balls
-				{ 11, 22404 }, -- Willey's Back Scratcher
-				{ 12, 22406 }, -- Redemption
-				{ 16, 12839 }, -- Plans: Heartseeker
+				{ 10,  13377 }, -- Miniature Cannon Balls
+				{ 11,  22404 }, -- Willey's Back Scratcher
+				{ 12,  22406 }, -- Redemption
+				{ 16,  12839 }, -- Plans: Heartseeker
+				{ 17,  12783 }, -- Heartseeker
+				{ 19,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATArchivistGalford
 			name = GREN..AL["Archivist Galford"],
 			npcID = 10811,
@@ -4679,9 +5691,11 @@ data["Stratholme"] = {
 				{ 5,  18716 }, -- Ash Covered Boots
 				{ 6,  13385 }, -- Tome of Knowledge
 				{ 8,  12811 }, -- Righteous Orb
-				{ 10, 22897 }, -- Tome of Conjure Food VII
+				{ 10,  22897 }, -- Tome of Conjure Food VII
+				{ 12,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATBalnazzar
 			name = GREN..AL["Balnazzar"],
 			npcID = {10812, 10813},
@@ -4692,38 +5706,44 @@ data["Stratholme"] = {
 			[NORMAL_DIFF] = {
 				{ 1,  13353 }, -- Book of the Dead
 				{ 2,  14512 }, -- Pattern: Truefaith Vestments
-				{ 4,  16725 }, -- Lightforge Boots
-				{ 6,  13359 }, -- Crown of Tyranny
-				{ 7,  18718 }, -- Grand Crusader's Helm
-				{ 8,  12103 }, -- Star of Mystaria
-				{ 9, 18720 }, -- Shroud of the Nathrezim
-				{ 10, 13358 }, -- Wyrmtongue Shoulders
-				{ 11, 13369 }, -- Fire Striders
-				{ 12, 13360 }, -- Gift of the Elven Magi
-				{ 13, 18717 }, -- Hammer of the Grand Crusader
-				{ 14,  22334 }, -- Band of Mending
-				{ 15, 13348 }, -- Demonshear
-				{ 16, 13520 }, -- Recipe: Flask of Distilled Wisdom
-				{ 18, 13250 }, -- Head of Balnazzar
+				{ 3,  14154 }, -- Truefaith Vestments
+				{ 5,  16725 }, -- Lightforge Boots
+				{ 7,  13359 }, -- Crown of Tyranny
+				{ 8,  18718 }, -- Grand Crusader's Helm
+				{ 9,  12103 }, -- Star of Mystaria
+				{ 10,  18720 }, -- Shroud of the Nathrezim
+				{ 11,  13358 }, -- Wyrmtongue Shoulders
+				{ 12,  13369 }, -- Fire Striders
+				{ 13,  13360 }, -- Gift of the Elven Magi
+				{ 14,  18717 }, -- Hammer of the Grand Crusader
+				{ 15,  13348 }, -- Demonshear
+				{ 16,  13520 }, -- Recipe: Flask of Distilled Wisdom
+				{ 18,  13250 }, -- Head of Balnazzar
+				{ 20,  83501 }, -- Plans: Rune-Etched Greaves
+				{ 21,  83502 }, -- Plans: Rune-Etched Legplates
+				{ 22,  83503 }, -- Plans: Rune-Etched Breastplate
+				{ 23,  83504 }, -- Plans: Rune-Etched Crown
+				{ 24,  83505 }, -- Plans: Rune-Etched Mantle
+				{ 25,  83506 }, -- Plans: Rune-Etched Grips
+				{ 27,  83500 }, -- Plans: Untempered Runeblade
+				{ 29,  51217 }, -- Fashion Coin
 			},
 		},
-		{ -- STRATMagistrateBarthilas
-			name = PURP..AL["Magistrate Barthilas"],
-			npcID = 10435,
-			Level = 58,
-			SubAreaID = 32342,
-			DisplayIDs = {{10433}},
-			AtlasMapBossID = 12,
+		
+		{ -- STRATSothosJarien
+			name = GREN..AL["Sothos and Jarien's Heirlooms"].." - "..format(AL["Tier %s Sets"], "0.5"),
+			ExtraList = true,
+			ContentPhase = 5,
+			AtlasMapBossID = 11,
 			[NORMAL_DIFF] = {
-				{ 1,  18727 }, -- Crimson Felt Hat
-				{ 2,  13376 }, -- Royal Tribunal Cloak
-				{ 3,  18726 }, -- Magistrate's Cuffs
-				{ 4,  18722 }, -- Death Grips
-				{ 5,  23198 }, -- Idol of Brutality
-				{ 6,  18725 }, -- Peacemaker
-				{ 8,  12382 }, -- Key to the City
+				{ 1,  22327 }, -- Amulet of the Redeemed
+				{ 2,  22301 }, -- Ironweave Robe
+				{ 3,  22328 }, -- Legplates of Vigilance
+				{ 4,  22334 }, -- Band of Mending
+				{ 5,  22329 }, -- Scepter of Interminable Focus
 			},
 		},
+		
 		{ -- STRATStonespine
 			name = PURP..AL["Stonespine"],
 			npcID = 10809,
@@ -4738,6 +5758,7 @@ data["Stratholme"] = {
 				{ 3,  13399 }, -- Gargoyle Shredder Talons
 			},
 		},
+		
 		{ -- STRATBaronessAnastari
 			name = PURP..AL["Baroness Anastari"],
 			npcID = 10436,
@@ -4753,11 +5774,13 @@ data["Stratholme"] = {
 				{ 6,  13534 }, -- Banshee Finger
 				{ 8,  13538 }, -- Windshrieker Pauldrons
 				{ 9,  13535 }, -- Coldtouch Phantom Wraps
-				{ 10, 13537 }, -- Chillhide Bracers
-				{ 11, 13539 }, -- Banshee's Touch
-				{ 12, 13514 }, -- Wail of the Banshee
+				{ 10,  13537 }, -- Chillhide Bracers
+				{ 11,  13539 }, -- Banshee's Touch
+				{ 12,  13514 }, -- Wail of the Banshee
+				{ 14,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATBlackGuardSwordsmith
 			name = PURP..AL["Black Guard Swordsmith"],
 			npcID = 11121,
@@ -4773,6 +5796,7 @@ data["Stratholme"] = {
 				--{ 6,  12777 }, -- Blazing Rapier
 			},
 		},
+		
 		{ -- STRATNerubenkan
 			name = PURP..AL["Nerub'enkan"],
 			npcID = 10437,
@@ -4788,11 +5812,13 @@ data["Stratholme"] = {
 				{ 6,  13529 }, -- Husk of Nerub'enkan
 				{ 8,  13533 }, -- Acid-etched Pauldrons
 				{ 9,  13532 }, -- Darkspinner Claws
-				{ 10, 13531 }, -- Crypt Stalker Leggings
-				{ 11, 13530 }, -- Fangdrip Runners
-				{ 12, 13508 }, -- Eye of Arachnida
+				{ 10,  13531 }, -- Crypt Stalker Leggings
+				{ 11,  13530 }, -- Fangdrip Runners
+				{ 12,  13508 }, -- Eye of Arachnida
+				{ 14,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATMalekithePallid
 			name = PURP..AL["Maleki the Pallid"],
 			npcID = 10438,
@@ -4808,12 +5834,34 @@ data["Stratholme"] = {
 				{ 6,  18737 }, -- Bone Slicing Hatchet
 				{ 8,  13528 }, -- Twilight Void Bracers
 				{ 9,  13525 }, -- Darkbind Fingers
-				{ 10, 13526 }, -- Flamescarred Girdle
-				{ 11, 13527 }, -- Lavawalker Greaves
-				{ 12, 13509 }, -- Clutch of Foresight
-				{ 16, 12833 }, -- Plans: Hammer of the Titans
+				{ 10,  13526 }, -- Flamescarred Girdle
+				{ 11,  13527 }, -- Lavawalker Greaves
+				{ 12,  13509 }, -- Clutch of Foresight
+				{ 16,  12833 }, -- Plans: Hammer of the Titans
+				{ 17,  12796 }, -- Hammer of the Titans
+				{ 19,  51217 }, -- Fashion Coin
 			},
 		},
+		
+		{ -- STRATMagistrateBarthilas
+			name = PURP..AL["Magistrate Barthilas"],
+			npcID = 10435,
+			Level = 58,
+			SubAreaID = 32342,
+			DisplayIDs = {{10433}},
+			AtlasMapBossID = 12,
+			[NORMAL_DIFF] = {
+				{ 1,  18727 }, -- Crimson Felt Hat
+				{ 2,  13376 }, -- Royal Tribunal Cloak
+				{ 3,  18726 }, -- Magistrate's Cuffs
+				{ 4,  18722 }, -- Death Grips
+				{ 5,  23198 }, -- Idol of Brutality
+				{ 6,  18725 }, -- Peacemaker
+				{ 8,  12382 }, -- Key to the City
+				{ 10,  51217 }, -- Fashion Coin
+			},
+		},
+		
 		{ -- STRATRamsteintheGorger
 			name = PURP..AL["Ramstein the Gorger"],
 			npcID = 10439,
@@ -4829,8 +5877,10 @@ data["Stratholme"] = {
 				{ 6,  13515 }, -- Ramstein's Lightning Bolts
 				{ 7,  13375 }, -- Crest of Retribution
 				{ 8,  13372 }, -- Slavedriver's Cane
+				{ 10,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATBaronRivendare
 			name = PURP..AL["Baron Rivendare"],
 			npcID = 10440,
@@ -4847,23 +5897,25 @@ data["Stratholme"] = {
 				{ 7,  13346 }, -- Robes of the Exalted
 				{ 8,  22409 }, -- Tunic of the Crescent Moon
 				{ 9,  13344 }, -- Dracorian Gauntlets
-				{ 10, 22410 }, -- Gauntlets of Deftness
-				{ 11, 13345 }, -- Seal of Rivendare
-				{ 12, 22408 }, -- Ritssyn's Wand of Bad Mojo
-				{ 13, 13349 }, -- Scepter of the Unholy
-				{ 14, 13368 }, -- Bonescraper
-				{ 15, 13361 }, -- Skullforge Reaver
-				{ 16, 16694 }, -- Devout Skirt
-				{ 17, 16687 }, -- Magister's Leggings
-				{ 18, 16699 }, -- Dreadmist Leggings
-				{ 19, 16709 }, -- Shadowcraft Pants
-				{ 20, 16719 }, -- Wildheart Kilt
-				{ 21, 16678 }, -- Beaststalker's Pants
-				{ 22, 16668 }, -- Kilt of Elements
-				{ 23, 16728 }, -- Lightforge Legplates
-				{ 24, 16732 }, -- Legplates of Valor
+				{ 10,  22410 }, -- Gauntlets of Deftness
+				{ 11,  13345 }, -- Seal of Rivendare
+				{ 12,  22408 }, -- Ritssyn's Wand of Bad Mojo
+				{ 13,  13349 }, -- Scepter of the Unholy
+				{ 14,  13368 }, -- Bonescraper
+				{ 15,  13361 }, -- Skullforge Reaver
+				{ 16,  16694 }, -- Devout Skirt
+				{ 17,  16687 }, -- Magister's Leggings
+				{ 18,  16699 }, -- Dreadmist Leggings
+				{ 19,  16709 }, -- Shadowcraft Pants
+				{ 20,  16719 }, -- Wildheart Kilt
+				{ 21,  16678 }, -- Beaststalker's Pants
+				{ 22,  16668 }, -- Kilt of Elements
+				{ 23,  16728 }, -- Lightforge Legplates
+				{ 24,  16732 }, -- Legplates of Valor
+				{ 26,  51217 }, -- Fashion Coin
 			},
 		},
+		
 		{ -- STRATTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -4898,51 +5950,25 @@ data["Stratholme"] = {
 				{ 30, 16052 }, -- Schematic: Voice Amplification Modulator
 			},
 		},
+		
+		{ -- STRATBSPlansCorruption
+			name = AL["Plans: Corruption"],
+			[NORMAL_DIFF] = {
+				{ 1,  12830 }, -- Plans: Corruption
+				{ 2,  12782 }, -- Corruption
+			},
+		},
 		{ -- STRATBSPlansSerenity / STRATBSPlansCorruption
 			name = AL["Plans"],
 			ExtraList = true,
 			IgnoreAsSource = true,
 			[NORMAL_DIFF] = {
 				{ 1,  12827 }, -- Plans: Serenity
-				{ 16,  12830 }, -- Plans: Corruption
+				{ 2,  12781 }, -- Serenity
 			},
 		},
-		{ -- STRATAtiesh
-			name = GREN..AL["Atiesh"],
-			ExtraList = true,
-			AtlasMapBossID = 2,
-			ContentPhase = 6,
-			[NORMAL_DIFF] = {
-				{ 1,  22736 }, -- Andonisus, Reaper of Souls
-			},
-		},
-		{ -- STRATBalzaphon
-			name = GREN..AL["Balzaphon"],
-			ExtraList = true,
-			npcID = 14684,
-			DisplayIDs = {{7919}},
-			AtlasMapBossID = 2,
-			ContentPhase = 6,
-			[NORMAL_DIFF] = {
-				{ 1,  23125 }, -- Chains of the Lich
-				{ 2,  23126 }, -- Waistband of Balzaphon
-				{ 3,  23124 }, -- Staff of Balzaphon
-			},
-		},
-		{ -- STRATSothosJarien
-			name = GREN..AL["Sothos and Jarien's Heirlooms"].." - "..format(AL["Tier %s Sets"], "0.5"),
-			ExtraList = true,
-			ContentPhase = 5,
-			AtlasMapBossID = 11,
-			[NORMAL_DIFF] = {
-				{ 1,  22327 }, -- Amulet of the Redeemed
-				{ 2,  22301 }, -- Ironweave Robe
-				{ 3,  22328 }, -- Legplates of Vigilance
-				{ 4,  22334 }, -- Band of Mending
-				{ 5,  22329 }, -- Scepter of Interminable Focus
-			},
-		},
-		KEYS,
+		
+KEYS,
 	},
 }
 
@@ -4985,27 +6011,32 @@ data["WorldBosses"] = {
 				{ 0, 17969 }, -- Red Sack of Gems
 			},
 		},
-		{ -- KKazzak
-			name = AL["Lord Kazzak"],
-			AtlasMapFile = "LordKazzak",
-			npcID = 12397,
+		
+		{ -- DEmeriss
+			name = AL["Emeriss"],
+			AtlasMapFile = "FourDragons",
+			npcID = 14889,
 			Level = 999,
-			ContentPhase = 2,
-			DisplayIDs = {{12449}},
-			AtlasMapBossID = 1,
+			ContentPhase = 4,
+			DisplayIDs = {{15366}},
 			[NORMAL_DIFF] = {
-				{ 1,  18546 }, -- Infernal Headcage
-				{ 2,  17111 }, -- Blazefury Medallion
-				{ 3,  18204 }, -- Eskhandar's Pelt
-				{ 4,  19135 }, -- Blacklight Bracer
-				{ 5,  18544 }, -- Doomhide Gauntlets
-				{ 6,  19134 }, -- Flayed Doomguard Belt
-				{ 7,  19133 }, -- Fel Infused Leggings
-				{ 8,  18543 }, -- Ring of Entropy
-				{ 9,  17112 }, -- Empyrean Demolisher
-				{ 10, 17113 }, -- Amberseal Keeper
-				{ 16, 18665 }, -- The Eye of Shadow
-				{ 18, 11938 }, -- Sack of Gems
+				{ 1,  20623 }, -- Circlet of Restless Dreams
+				{ 2,  20622 }, -- Dragonheart Necklace
+				{ 3,  20624 }, -- Ring of the Unliving
+				{ 4,  20621 }, -- Boots of the Endless Moor
+				{ 5,  20599 }, -- Polished Ironwood Crossbow
+				{ 9,  20579 }, -- Green Dragonskin Cloak
+				{ 10, 20615 }, -- Dragonspur Wraps
+				{ 11, 20616 }, -- Dragonbone Wristguards
+				{ 12, 20618 }, -- Gloves of Delusional Power
+				{ 13, 20617 }, -- Ancient Corroded Leggings
+				{ 14, 20619 }, -- Acid Inscribed Greaves
+				{ 15, 20582 }, -- Trance Stone
+				{ 16, 20644 }, -- Nightmare Engulfed Object
+				{ 17, 20600 }, -- Malfurion's Signet Ring
+				{ 24, 20580 }, -- Hammer of Bestial Fury
+				{ 25, 20581 }, -- Staff of Rampant Growth
+				{ 30, 11938 }, -- Sack of Gems
 				-- Hidden items
 				{ 0, 17962 }, -- Blue Sack of Gems
 				{ 0, 17963 }, -- Green Sack of Gems
@@ -5014,6 +6045,7 @@ data["WorldBosses"] = {
 				{ 0, 17969 }, -- Red Sack of Gems
 			},
 		},
+		
 		{ -- DLethon
 			name = AL["Lethon"],
 			AtlasMapFile = "FourDragons",
@@ -5049,39 +6081,7 @@ data["WorldBosses"] = {
 				{ 0, 17969 }, -- Red Sack of Gems
 			},
 		},
-		{ -- DEmeriss
-			name = AL["Emeriss"],
-			AtlasMapFile = "FourDragons",
-			npcID = 14889,
-			Level = 999,
-			ContentPhase = 4,
-			DisplayIDs = {{15366}},
-			[NORMAL_DIFF] = {
-				{ 1,  20623 }, -- Circlet of Restless Dreams
-				{ 2,  20622 }, -- Dragonheart Necklace
-				{ 3,  20624 }, -- Ring of the Unliving
-				{ 4,  20621 }, -- Boots of the Endless Moor
-				{ 5,  20599 }, -- Polished Ironwood Crossbow
-				{ 9,  20579 }, -- Green Dragonskin Cloak
-				{ 10, 20615 }, -- Dragonspur Wraps
-				{ 11, 20616 }, -- Dragonbone Wristguards
-				{ 12, 20618 }, -- Gloves of Delusional Power
-				{ 13, 20617 }, -- Ancient Corroded Leggings
-				{ 14, 20619 }, -- Acid Inscribed Greaves
-				{ 15, 20582 }, -- Trance Stone
-				{ 16, 20644 }, -- Nightmare Engulfed Object
-				{ 17, 20600 }, -- Malfurion's Signet Ring
-				{ 24, 20580 }, -- Hammer of Bestial Fury
-				{ 25, 20581 }, -- Staff of Rampant Growth
-				{ 30, 11938 }, -- Sack of Gems
-				-- Hidden items
-				{ 0, 17962 }, -- Blue Sack of Gems
-				{ 0, 17963 }, -- Green Sack of Gems
-				{ 0, 17964 }, -- Gray Sack of Gems
-				{ 0, 17965 }, -- Yellow Sack of Gems
-				{ 0, 17969 }, -- Red Sack of Gems
-			},
-		},
+		
 		{ -- DTaerar
 			name = AL["Taerar"],
 			AtlasMapFile = "FourDragons",
@@ -5115,6 +6115,7 @@ data["WorldBosses"] = {
 				{ 0, 17969 }, -- Red Sack of Gems
 			},
 		},
+		
 		{ -- DYsondre
 			name = AL["Ysondre"],
 			AtlasMapFile = "FourDragons",
@@ -5149,7 +6150,38 @@ data["WorldBosses"] = {
 				{ 0, 17969 }, -- Red Sack of Gems
 			},
 		},
-	}
+	
+		{ -- KKazzak
+			name = AL["Lord Kazzak"],
+			AtlasMapFile = "LordKazzak",
+			npcID = 12397,
+			Level = 999,
+			ContentPhase = 2,
+			DisplayIDs = {{12449}},
+			AtlasMapBossID = 1,
+			[NORMAL_DIFF] = {
+				{ 1,  18546 }, -- Infernal Headcage
+				{ 2,  17111 }, -- Blazefury Medallion
+				{ 3,  18204 }, -- Eskhandar's Pelt
+				{ 4,  19135 }, -- Blacklight Bracer
+				{ 5,  18544 }, -- Doomhide Gauntlets
+				{ 6,  19134 }, -- Flayed Doomguard Belt
+				{ 7,  19133 }, -- Fel Infused Leggings
+				{ 8,  18543 }, -- Ring of Entropy
+				{ 9,  17112 }, -- Empyrean Demolisher
+				{ 10, 17113 }, -- Amberseal Keeper
+				{ 16, 18665 }, -- The Eye of Shadow
+				{ 18, 11938 }, -- Sack of Gems
+				-- Hidden items
+				{ 0, 17962 }, -- Blue Sack of Gems
+				{ 0, 17963 }, -- Green Sack of Gems
+				{ 0, 17964 }, -- Gray Sack of Gems
+				{ 0, 17965 }, -- Yellow Sack of Gems
+				{ 0, 17969 }, -- Red Sack of Gems
+			},
+		},
+		
+}
 }
 
 data["MoltenCore"] = {
@@ -5160,208 +6192,331 @@ data["MoltenCore"] = {
 	ContentType = RAID40_CONTENT,
 	LoadDifficulty = RAID40_DIFF,
 	items = {
-		{	--MCLucifron
+		{ -- MCIncindis
+			name = AL["Incindis"],
+			[NORMAL_DIFF] = {
+				{ 1,  16812 }, -- Gloves of Prophecy
+				{ 2,  16826 }, -- Nightslayer Gloves
+				{ 3,  16839 }, -- Earthfury Gloves
+				{ 4,  16860 }, -- Lawbringer Gauntlets
+				{ 6,  16849 }, -- Giantstalker's Boots
+				{ 7,  16862 }, -- Sabatons of Might
+				{ 9,  58205 }, -- Primal Flameslinger
+				{ 10,  58206 }, -- Idol of the Forgotten Wilds
+				{ 11,  58207 }, -- Fist of the Flamewaker
+				{ 12,  58208 }, -- Shroud of Flowing Magma
+				{ 13,  58209 }, -- Sizzling Pyrestone Aureole
+				{ 16,  18870 }, -- Helm of the Lifegiver
+				{ 17,  19145 }, -- Robe of Volatile Power
+				{ 18,  19146 }, -- Wristguards of Stability
+				{ 19,  18872 }, -- Manastorm Leggings
+				{ 20,  18875 }, -- Salamander Scale Pants
+				{ 21,  18861 }, -- Flamewaker Legplates
+				{ 22,  18879 }, -- Heavy Dark Iron Ring
+				{ 23,  19147 }, -- Ring of Spell Power
+				{ 24,  17077 }, -- Crimson Shocker
+				{ 25,  18878 }, -- Sorcerous Dagger
+				{ 27,  41988 }, -- Molten Scale
+				{ 28,  47202 },
+				{ 29,  47124 },
+				{ 30,  47132 },
+				{ 31,  47004 },
+				{ 32,  47012 },
+				{ 33,  47247 },
+			},
+		},
+{	--MCLucifron
 			name = AL["Lucifron"],
 			npcID = 12118,
 			Level = 999,
 			DisplayIDs = {{13031},{12030}},
 			AtlasMapBossID = 1,
 			[NORMAL_DIFF] = {
-				{ 1, 16800 },	-- Arcanist Boots
-				{ 2, 16805 },	-- Felheart Gloves
-				{ 3, 16829 },	-- Cenarion Boots
-				{ 4, 16837 },	-- Earthfury Boots
-				{ 5, 16859 },	-- Lawbringer Boots
-				{ 6, 16863 },	-- Gauntlets of Might
-				{ 16, 18870 },	-- Helm of the Lifegiver
-				{ 17, 17109 },	-- Choker of Enlightenment
-				{ 18, 19145 },	-- Robe of Volatile Power
-				{ 19, 19146 },	-- Wristguards of Stability
-				{ 20, 18872 },	-- Manastorm Leggings
-				{ 21, 18875 },	-- Salamander Scale Pants
-				{ 22, 18861 },	-- Flamewaker Legplates
-				{ 23, 18879 },	-- Heavy Dark Iron Ring
-				{ 24, 19147 },	-- Ring of Spell Power
-				{ 25, 17077 },	-- Crimson Shocker
-				{ 26, 18878 },	-- Sorcerous Dagger
-				{ 30, 16665 },	-- Tome of Tranquilizing Shot
+				{ 1,  16800 }, -- Arcanist Boots
+				{ 2,  16829 }, -- Cenarion Boots
+				{ 3,  16837 }, -- Earthfury Boots
+				{ 4,  16859 }, -- Lawbringer Boots
+				{ 6,  16863 }, -- Gauntlets of Might
+				{ 7,  16805 }, -- Felheart Gloves
+				{ 16,  18870 }, -- Helm of the Lifegiver
+				{ 17,  17109 }, -- Choker of Enlightenment
+				{ 18,  19145 }, -- Robe of Volatile Power
+				{ 19,  19146 }, -- Wristguards of Stability
+				{ 20,  18872 }, -- Manastorm Leggings
+				{ 21,  18875 }, -- Salamander Scale Pants
+				{ 22,  18861 }, -- Flamewaker Legplates
+				{ 23,  18879 }, -- Heavy Dark Iron Ring
+				{ 24,  19147 }, -- Ring of Spell Power
+				{ 25,  17077 }, -- Crimson Shocker
+				{ 26,  18878 }, -- Sorcerous Dagger
+				{ 30,  16665 }, -- Tome of Tranquilizing Shot
+				{ 31,  47085 },
+				{ 32,  47337 },
+				{ 33,  47345 },
+				{ 34,  47127 },
+				{ 35,  47135 },
+				{ 36,  47007 },
+				{ 37,  47015 },
+				{ 38,  47244 },
+				{ 39,  47280 },
 			},
 		},
-		{	--MCMagmadar
+		
+{	--MCMagmadar
 			name = AL["Magmadar"],
 			npcID = 11982,
 			Level = 999,
 			DisplayIDs = {{10193}},
 			AtlasMapBossID = 2,
 			[NORMAL_DIFF] = {
-				{ 1,  16814 },	-- Pants of Prophecy
-				{ 2,  16796 },	-- Arcanist Leggings
-				{ 3,  16810 },	-- Felheart Pants
-				{ 4,  16822 },	-- Nightslayer Pants
-				{ 5,  16835 },	-- Cenarion Leggings
-				{ 6,  16847 },	-- Giantstalker's Leggings
-				{ 7,  16843 },	-- Earthfury Legguards
-				{ 8,  16855 },	-- Lawbringer Legplates
-				{ 9,  16867 },	-- Legplates of Might
-				{ 11, 18203 },	-- Eskhandar's Right Claw
-				{ 16, 17065 },	-- Medallion of Steadfast Might
-				{ 17, 18829 },	-- Deep Earth Spaulders
-				{ 18, 18823 },	-- Aged Core Leather Gloves
-				{ 19, 19143 },	-- Flameguard Gauntlets
-				{ 20, 19136 },	-- Mana Igniting Cord
-				{ 21, 18861 },	-- Flamewaker Legplates
-				{ 22, 19144 },	-- Sabatons of the Flamewalker
-				{ 23, 18824 },	-- Magma Tempered Boots
-				{ 24, 18821 },	-- Quick Strike Ring
-				{ 25, 18820 },	-- Talisman of Ephemeral Power
-				{ 26, 19142 },	-- Fire Runed Grimoire
-				{ 27, 17069 },	-- Striker's Mark
-				{ 28, 17073 },	-- Earthshaker
-				{ 29, 18822 },	-- Obsidian Edged Blade
+				{ 1,  16814 }, -- Pants of Prophecy
+				{ 2,  16796 }, -- Arcanist Leggings
+				{ 3,  16810 }, -- Felheart Pants
+				{ 4,  16835 }, -- Cenarion Leggings
+				{ 5,  16843 }, -- Earthfury Legguards
+				{ 6,  16855 }, -- Lawbringer Legplates
+				{ 7,  16867 }, -- Legplates of Might
+				{ 8,  16822 }, -- Nightslayer Pants
+				{ 9,  16847 }, -- Giantstalker's Leggings
+				{ 16,  17065 }, -- Medallion of Steadfast Might
+				{ 17,  18829 }, -- Deep Earth Spaulders
+				{ 18,  18823 }, -- Aged Core Leather Gloves
+				{ 19,  19143 }, -- Flameguard Gauntlets
+				{ 20,  19136 }, -- Mana Igniting Cord
+				{ 21,  18861 }, -- Flamewaker Legplates
+				{ 22,  19144 }, -- Sabatons of the Flamewalker
+				{ 23,  18824 }, -- Magma Tempered Boots
+				{ 24,  18821 }, -- Quick Strike Ring
+				{ 25,  18820 }, -- Talisman of Ephemeral Power
+				{ 26,  19142 }, -- Fire Runed Grimoire
+				{ 27,  17069 }, -- Striker's Mark
+				{ 28,  18203 }, -- Eskhandar's Right Claw
+				{ 29,  17073 }, -- Earthshaker
+				{ 30,  18822 }, -- Obsidian Edged Blade
+				{ 31,  47204 },
+				{ 32,  47084 },
+				{ 33,  47282 },
+				{ 34,  47336 },
+				{ 35,  47344 },
+				{ 36,  47126 },
+				{ 37,  47134 },
+				{ 38,  47006 },
+				{ 39,  47014 },
+				{ 40,  47246 },
 			},
 		},
-		{	--MCGehennas
-			name = AL["Gehennas"],
-			npcID = 12259,
-			Level = 999,
-			DisplayIDs = {{13030},{12002}},
-			AtlasMapBossID = 3,
-			[NORMAL_DIFF] = {
-				{ 1,  16812 },	-- Gloves of Prophecy
-				{ 2,  16826 },	-- Nightslayer Gloves
-				{ 3,  16849 },	-- Giantstalker's Boots
-				{ 4,  16839 },	-- Earthfury Gauntlets
-				{ 5,  16860 },	-- Lawbringer Gauntlets
-				{ 6,  16862 },	-- Sabatons of Might
-				{ 16, 18870 },	-- Helm of the Lifegiver
-				{ 17, 19145 },	-- Robe of Volatile Power
-				{ 18, 19146 },	-- Wristguards of Stability
-				{ 19, 18872 },	-- Manastorm Leggings
-				{ 20, 18875 },	-- Salamander Scale Pants
-				{ 21, 18861 },	-- Flamewaker Legplates
-				{ 22, 18879 },	-- Heavy Dark Iron Ring
-				{ 23, 19147 },	-- Ring of Spell Power
-				{ 24, 17077 },	-- Crimson Shocker
-				{ 25, 18878 },	-- Sorcerous Dagger
-			},
-		},
-		{	--MCGarr
+		
+{	--MCGarr
 			name = AL["Garr"],
 			npcID = 12057,
 			Level = 999,
 			DisplayIDs = {{12110}, {5781}},
 			AtlasMapBossID = 4,
 			[NORMAL_DIFF] = {
-				{ 1, 18564 },	-- Bindings of the Windseeker
-				{ 3,  16813 },	-- Circlet of Prophecy
-				{ 4,  16795 },	-- Arcanist Crown
-				{ 5,  16808 },	-- Felheart Horns
-				{ 6,  16821 },	-- Nightslayer Cover
-				{ 7,  16834 },	-- Cenarion Helm
-				{ 8,  16846 },	-- Giantstalker's Helmet
-				{ 9,  16842 },	-- Earthfury Helmet
-				{ 10,  16854 },	-- Lawbringer Helm
-				{ 11,  16866 },	-- Helm of Might
-				{ 16, 18829 },	-- Deep Earth Spaulders
-				{ 17, 18823 },	-- Aged Core Leather Gloves
-				{ 18, 19143 },	-- Flameguard Gauntlets
-				{ 19, 19136 },	-- Mana Igniting Cord
-				{ 20, 18861 },	-- Flamewaker Legplates
-				{ 21, 19144 },	-- Sabatons of the Flamewalker
-				{ 22, 18824 },	-- Magma Tempered Boots
-				{ 23, 18821 },	-- Quick Strike Ring
-				{ 24, 18820 },	-- Talisman of Ephemeral Power
-				{ 25, 19142 },	-- Fire Runed Grimoire
-				{ 26, 17066 },	-- Drillborer Disk
-				{ 27, 17071 },	-- Gutgore Ripper
-				{ 28, 17105 },	-- Aurastone Hammer
-				{ 29, 18832 },	-- Brutality Blade
-				{ 30, 18822 },	-- Obsidian Edged Blade
+				{ 1,  16813 }, -- Circlet of Prophecy
+				{ 2,  16795 }, -- Arcanist Crown
+				{ 3,  16808 }, -- Felheart Horns
+				{ 4,  16821 }, -- Nightslayer Cover
+				{ 5,  16834 }, -- Cenarion Helm
+				{ 6,  16846 }, -- Giantstalker's Helmet
+				{ 7,  16842 }, -- Earthfury Helmet
+				{ 8,  16854 }, -- Lawbringer Helm
+				{ 9,  16866 }, -- Helm of Might
+				{ 13,  17782 }, -- Talisman of Binding Shard
+				{ 14,  18564 }, -- Bindings of the Windseeker
+				{ 15,  19019 }, -- Thunderfury, Blessed Blade of the Windseeker
+				{ 16,  18829 }, -- Deep Earth Spaulders
+				{ 17,  18823 }, -- Aged Core Leather Gloves
+				{ 18,  19143 }, -- Flameguard Gauntlets
+				{ 19,  19136 }, -- Mana Igniting Cord
+				{ 20,  18861 }, -- Flamewaker Legplates
+				{ 21,  19144 }, -- Sabatons of the Flamewalker
+				{ 22,  18824 }, -- Magma Tempered Boots
+				{ 23,  18821 }, -- Quick Strike Ring
+				{ 24,  18820 }, -- Talisman of Ephemeral Power
+				{ 25,  19142 }, -- Fire Runed Grimoire
+				{ 26,  17066 }, -- Drillborer Disk
+				{ 27,  17071 }, -- Gutgore Ripper
+				{ 28,  17105 }, -- Aurastone Hammer
+				{ 29,  18832 }, -- Brutality Blade
+				{ 30,  18822 }, -- Obsidian Edged Blade
+				{ 31,  47198 },
+				{ 32,  47078 },
+				{ 33,  47276 },
+				{ 34,  47330 },
+				{ 35,  47338 },
+				{ 36,  47120 },
+				{ 37,  47128 },
+				{ 38,  47000 },
+				{ 39,  47008 },
+				{ 40,  47240 },
 			},
 		},
-		{	--MCShazzrah
+		
+{	--MCShazzrah
 			name = AL["Shazzrah"],
 			npcID = 12264,
 			Level = 999,
 			DisplayIDs = {{13032}},
 			AtlasMapBossID = 5,
 			[NORMAL_DIFF] = {
-				{ 1,  16811 },	-- Boots of Prophecy
-				{ 2,  16801 },	-- Arcanist Gloves
-				{ 3,  16803 },	-- Felheart Slippers
-				{ 4,  16824 },	-- Nightslayer Boots
-				{ 5,  16831 },	-- Cenarion Gloves
-				{ 6,  16852 },	-- Giantstalker's Gloves
-				{ 16, 18870 },	-- Helm of the Lifegiver
-				{ 17, 19145 },	-- Robe of Volatile Power
-				{ 18, 19146 },	-- Wristguards of Stability
-				{ 19, 18872 },	-- Manastorm Leggings
-				{ 20, 18875 },	-- Salamander Scale Pants
-				{ 21, 18861 },	-- Flamewaker Legplates
-				{ 22, 18879 },	-- Heavy Dark Iron Ring
-				{ 23, 19147 },	-- Ring of Spell Power
-				{ 24, 17077 },	-- Crimson Shocker
-				{ 25, 18878 },	-- Sorcerous Dagger
+				{ 1,  16811 }, -- Boots of Prophecy
+				{ 2,  16803 }, -- Felheart Slippers
+				{ 3,  16824 }, -- Nightslayer Boots
+				{ 5,  16831 }, -- Cenarion Gloves
+				{ 6,  16801 }, -- Arcanist Gloves
+				{ 7,  16852 }, -- Giantstalker's Gloves
+				{ 16,  18870 }, -- Helm of the Lifegiver
+				{ 17,  19145 }, -- Robe of Volatile Power
+				{ 18,  19146 }, -- Wristguards of Stability
+				{ 19,  18872 }, -- Manastorm Leggings
+				{ 20,  18875 }, -- Salamander Scale Pants
+				{ 21,  18861 }, -- Flamewaker Legplates
+				{ 22,  18879 }, -- Heavy Dark Iron Ring
+				{ 23,  19147 }, -- Ring of Spell Power
+				{ 24,  17077 }, -- Crimson Shocker
+				{ 25,  18878 }, -- Sorcerous Dagger
+				{ 26,  47205 },
+				{ 27,  47283 },
+				{ 28,  47334 },
+				{ 29,  47342 },
+				{ 30,  47082 },
 			},
 		},
-		{	--MCGeddon
+		
+{	--MCGeddon
 			name = AL["Baron Geddon"],
 			npcID = 12056,
 			Level = 999,
 			DisplayIDs = {{12129}},
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
-				{ 1,  18563 },	-- Bindings of the Windseeker
-				{ 3,  16797 },	-- Arcanist Mantle
-				{ 4,  16807 },	-- Felheart Shoulder Pads
-				{ 5,  16836 },	-- Cenarion Spaulders
-				{ 6,  16844 },	-- Earthfury Epaulets
-				{ 7,  16856 },	-- Lawbringer Spaulders
-				{ 16, 18829 },	-- Deep Earth Spaulders
-				{ 17, 18823 },	-- Aged Core Leather Gloves
-				{ 18, 19143 },	-- Flameguard Gauntlets
-				{ 19, 19136 },	-- Mana Igniting Cord
-				{ 20, 18861 },	-- Flamewaker Legplates
-				{ 21, 19144 },	-- Sabatons of the Flamewalker
-				{ 22, 18824 },	-- Magma Tempered Boots
-				{ 23, 18821 },	-- Quick Strike Ring
-				{ 24, 17110 },	-- Seal of the Archmagus
-				{ 25, 18820 },	-- Talisman of Ephemeral Power
-				{ 26, 19142 },	-- Fire Runed Grimoire
-				{ 27, 18822 },	-- Obsidian Edged Blade
+				{ 1,  16797 }, -- Arcanist Mantle
+				{ 2,  16807 }, -- Felheart Shoulder Pads
+				{ 3,  16836 }, -- Cenarion Spaulders
+				{ 4,  16844 }, -- Earthfury Epaulets
+				{ 5,  16856 }, -- Lawbringer Spaulders
+				{ 14,  18563 }, -- Bindings of the Windseeker
+				{ 15,  19019 }, -- Thunderfury, Blessed Blade of the Windseeker
+				{ 16,  18829 }, -- Deep Earth Spaulders
+				{ 17,  18823 }, -- Aged Core Leather Gloves
+				{ 18,  19143 }, -- Flameguard Gauntlets
+				{ 19,  19136 }, -- Mana Igniting Cord
+				{ 20,  18861 }, -- Flamewaker Legplates
+				{ 21,  19144 }, -- Sabatons of the Flamewalker
+				{ 22,  18824 }, -- Magma Tempered Boots
+				{ 23,  18821 }, -- Quick Strike Ring
+				{ 24,  17110 }, -- Seal of the Archmagus
+				{ 25,  18820 }, -- Talisman of Ephemeral Power
+				{ 26,  19142 }, -- Fire Runed Grimoire
+				{ 27,  18822 }, -- Obsidian Edged Blade
+				{ 28,  47079 },
+				{ 29,  47277 },
+				{ 30,  47331 },
+				{ 31,  47339 },
+				{ 32,  47121 },
+				{ 33,  47129 },
+				{ 34,  47001 },
+				{ 35,  47009 },
 			},
 		},
-		{	--MCGolemagg
+		
+{	--MCGolemagg
 			name = AL["Golemagg the Incinerator"],
 			npcID = 11988,
 			Level = 999,
 			DisplayIDs = {{11986}},
 			AtlasMapBossID = 7,
 			[NORMAL_DIFF] = {
-				{ 1,  16815 },	-- Robes of Prophecy
-				{ 2,  16798 },	-- Arcanist Robes
-				{ 3,  16809 },	-- Felheart Robes
-				{ 4,  16820 },	-- Nightslayer Chestpiece
-				{ 5,  16833 },	-- Cenarion Vestments
-				{ 6,  16845 },	-- Giantstalker's Breastplate
-				{ 7,  16841 },	-- Earthfury Vestments
-				{ 8,  16853 },	-- Lawbringer Chestguard
-				{ 9,  16865 },	-- Breastplate of Might
-				{ 11, 17203 },	-- Sulfuron Ingot
-				{ 16, 18829 },	-- Deep Earth Spaulders
-				{ 17, 18823 },	-- Aged Core Leather Gloves
-				{ 18, 19143 },	-- Flameguard Gauntlets
-				{ 19, 19136 },	-- Mana Igniting Cord
-				{ 20, 18861 },	-- Flamewaker Legplates
-				{ 21, 19144 },	-- Sabatons of the Flamewalker
-				{ 22, 18824 },	-- Magma Tempered Boots
-				{ 23, 18821 },	-- Quick Strike Ring
-				{ 24, 18820 },	-- Talisman of Ephemeral Power
-				{ 25, 19142 },	-- Fire Runed Grimoire
-				{ 26, 17072 },	-- Blastershot Launcher
-				{ 27, 17103 },	-- Azuresong Mageblade
-				{ 28, 18822 },	-- Obsidian Edged Blade
-				{ 29, 18842 },	-- Staff of Dominance
+				{ 1,  16815 }, -- Robes of Prophecy
+				{ 2,  16798 }, -- Arcanist Robes
+				{ 3,  16809 }, -- Felheart Robes
+				{ 4,  16820 }, -- Nightslayer Chestpiece
+				{ 5,  16833 }, -- Cenarion Vestments
+				{ 6,  16845 }, -- Giantstalker's Breastplate
+				{ 7,  16841 }, -- Earthfury Chestpiece
+				{ 8,  16853 }, -- Lawbringer Chestguard
+				{ 9,  16865 }, -- Breastplate of Might
+				{ 14,  17203 }, -- Sulfuron Ingot
+				{ 15,  17182 }, -- Sulfuras, Hand of Ragnaros
+				{ 16,  18829 }, -- Deep Earth Spaulders
+				{ 17,  18823 }, -- Aged Core Leather Gloves
+				{ 18,  19143 }, -- Flameguard Gauntlets
+				{ 19,  19136 }, -- Mana Igniting Cord
+				{ 20,  18861 }, -- Flamewaker Legplates
+				{ 21,  19144 }, -- Sabatons of the Flamewalker
+				{ 22,  18824 }, -- Magma Tempered Boots
+				{ 23,  18821 }, -- Quick Strike Ring
+				{ 24,  18820 }, -- Talisman of Ephemeral Power
+				{ 25,  19142 }, -- Fire Runed Grimoire
+				{ 26,  17072 }, -- Blastershot Launcher
+				{ 27,  17103 }, -- Azuresong Mageblade
+				{ 28,  18822 }, -- Obsidian Edged Blade
+				{ 29,  18842 }, -- Staff of Dominance
+				{ 30,  47200 },
+				{ 31,  47080 },
+				{ 32,  47332 },
+				{ 33,  47340 },
+				{ 34,  47122 },
+				{ 35,  47130 },
+				{ 36,  47002 },
+				{ 37,  47010 },
+				{ 38,  47242 },
+			},
+		},
+		
+		{ -- MCTwins
+			name = AL["Basalthar & Smoldaris"],
+			[NORMAL_DIFF] = {
+				{ 2,  18820 }, -- Talisman of Ephemeral Power
+				{ 3,  18821 }, -- Quick Strike Ring
+				{ 4,  18823 }, -- Aged Core Leather Gloves
+				{ 5,  18824 }, -- Magma Tempered Boots
+				{ 6,  18829 }, -- Deep Earth Spaulders
+				{ 7,  18861 }, -- Flamewaker Legplates
+				{ 8,  19136 }, -- Mana Igniting Cord
+				{ 9,  19142 }, -- Fire Runed Grimoire
+				{ 10,  19143 }, -- Flameguard Gauntlets
+				{ 11,  19144 }, -- Sabatons of the Flamewalker
+				{ 12,  18822 }, -- Obsidian Edged Blade
+				{ 13,  58212 }, -- Treads of Scalding Rage
+				{ 14,  58210 }, -- Grasps of Sundering Power
+				{ 15,  58242 }, -- Sulfuron Aegis
+				{ 16,  58238 }, -- Runed Wardstone
+				{ 17,  58237 }, -- Emberwoven Binding Garments
+				{ 18,  58215 }, -- Ash-Forged Greaves
+				{ 21,  58241 }, -- Totem of Eruption
+				{ 22,  58213 }, -- Smoldaris’ Fractured Eye
+				{ 23,  58211 }, -- Molten Emberstone
+				{ 24,  58239 }, -- Overheated Skyrazors
+				{ 25,  58246 }, -- Tablet of Molten Blast VI
+			},
+		},
+		{ -- MCThaurissan
+			name = AL["Sorcerer-Thane Thaurissan"],
+			[NORMAL_DIFF] = {
+				{ 1,  18820 }, -- Talisman of Ephemeral Power
+				{ 2,  18821 }, -- Quick Strike Ring
+				{ 3,  18823 }, -- Aged Core Leather Gloves
+				{ 4,  18824 }, -- Magma Tempered Boots
+				{ 5,  18829 }, -- Deep Earth Spaulders
+				{ 6,  18861 }, -- Flamewaker Legplates
+				{ 7,  19136 }, -- Mana Igniting Cord
+				{ 8,  19142 }, -- Fire Runed Grimoire
+				{ 9,  19143 }, -- Flameguard Gauntlets
+				{ 10,  19144 }, -- Sabatons of the Flamewalker
+				{ 11,  18822 }, -- Obsidian Edged Blade
+				{ 13,  58212 }, -- Treads of Scalding Rage
+				{ 14,  58210 }, -- Grasps of Sundering Power
+				{ 15,  58242 }, -- Sulfuron Aegis
+				{ 16,  58238 }, -- Runed Wardstone
+				{ 17,  58237 }, -- Emberwoven Binding Garments
+				{ 18,  58215 }, -- Ash-Forged Greaves
+				{ 20,  58243 }, -- Leggings of the Deep Delve
+				{ 21,  58240 }, -- Libram of Final Judgement
+				{ 22,  58244 }, -- Sigil of Ancient Accord
+				{ 23,  58214 }, -- Modrag'zan, Heart of the Mountain
+				{ 25,  41989 }, -- Signet of Thaurissan
 			},
 		},
 		{ -- MCSulfuron
@@ -5375,19 +6530,23 @@ data["MoltenCore"] = {
 				{ 2,  16823 }, -- Nightslayer Shoulder Pads
 				{ 3,  16848 }, -- Giantstalker's Epaulets
 				{ 4,  16868 }, -- Pauldrons of Might
-				{ 16, 18870 }, -- Helm of the Lifegiver
-				{ 17, 19145 }, -- Robe of Volatile Power
-				{ 18, 19146 }, -- Wristguards of Stability
-				{ 19, 18872 }, -- Manastorm Leggings
-				{ 20, 18875 }, -- Salamander Scale Pants
-				{ 21, 18861 }, -- Flamewaker Legplates
-				{ 22, 18879 }, -- Heavy Dark Iron Ring
-				{ 23, 19147 }, -- Ring of Spell Power
-				{ 24, 17077 }, -- Crimson Shocker
-				{ 25, 18878 }, -- Sorcerous Dagger
-				{ 26, 17074 }, -- Shadowstrike
+				{ 16,  18870 }, -- Helm of the Lifegiver
+				{ 17,  19145 }, -- Robe of Volatile Power
+				{ 18,  19146 }, -- Wristguards of Stability
+				{ 19,  18872 }, -- Manastorm Leggings
+				{ 20,  18875 }, -- Salamander Scale Pants
+				{ 21,  18861 }, -- Flamewaker Legplates
+				{ 22,  18879 }, -- Heavy Dark Iron Ring
+				{ 23,  19147 }, -- Ring of Spell Power
+				{ 24,  17077 }, -- Crimson Shocker
+				{ 25,  18878 }, -- Sorcerous Dagger
+				{ 26,  17074 }, -- Shadowstrike
+				{ 27,  17223 }, -- Thunderstrike
+				{ 28,  47199 },
+				{ 29,  47241 },
 			},
 		},
+		
 		{ -- MCMajordomo
 			name = AL["Majordomo Executus"],
 			npcID = 12018,
@@ -5405,11 +6564,17 @@ data["MoltenCore"] = {
 				{ 7,  18806 }, -- Core Forged Greaves
 				{ 8,  19140 }, -- Cauterizing Band
 				{ 9,  18805 }, -- Core Hound Tooth
-				{ 10, 18803 }, -- Finkle's Lava Dredger
-				{ 16, 18703 }, -- Ancient Petrified Leaf
-				{ 18, 18646 }, -- The Eye of Divinity
+				{ 10,  18803 }, -- Finkle's Lava Dredger
+				{ 16,  18703 }, -- Ancient Petrified Leaf
+				{ 17,  18714 }, -- Ancient Sinew Wrapped Lamina
+				{ 18,  18713 }, -- Rhok'delar, Longbow of the Ancient Keepers
+				{ 19,  18715 }, -- Lok'delar, Stave of the Ancient Keepers
+				{ 21,  18646 }, -- The Eye of Divinity
+				{ 22,  18608 }, -- Benediction
+				{ 23,  18609 }, -- Anathema
 			},
 		},
+		
 		{ -- MCRagnaros
 			name = AL["Ragnaros"],
 			npcID = 11502,
@@ -5417,48 +6582,46 @@ data["MoltenCore"] = {
 			DisplayIDs = {{11121}},
 			AtlasMapBossID = 10,
 			[NORMAL_DIFF] = {
-				{ 1, 17204 }, -- Eye of Sulfuras
-				{ 2, 19017 }, -- Essence of the Firelord
-				{ 4,  16922 }, -- Leggings of Transcendence
-				{ 5,  16915 }, -- Netherwind Pants
-				{ 6,  16930 }, -- Nemesis Leggings
-				{ 7,  16909 }, -- Bloodfang Pants
-				{ 8,  16901 }, -- Stormrage Legguards
-				{ 9,  16938 }, -- Dragonstalker's Legguards
-				{ 10,  16946 }, -- Legplates of Ten Storms
-				{ 11,  16954 }, -- Judgement Legplates
-				{ 12,  16962 }, -- Legplates of Wrath
-				{ 14, 17082 }, -- Shard of the Flame
-				{ 16, 18817 }, -- Crown of Destruction
-				{ 17, 18814 }, -- Choker of the Fire Lord
-				{ 18, 17102 }, -- Cloak of the Shrouded Mists
-				{ 19, 17107 }, -- Dragon's Blood Cape
-				{ 20, 19137 }, -- Onslaught Girdle
-				{ 21, 17063 }, -- Band of Accuria
-				{ 22, 19138 }, -- Band of Sulfuras
-				{ 23, 18815 }, -- Essence of the Pure Flame
-				{ 24, 17106 }, -- Malistar's Defender
-				{ 25, 18816 }, -- Perdition's Blade
-				{ 26, 17104 }, -- Spinal Reaper
-				{ 27, 17076 }, -- Bonereaver's Edge
+				{ 1,  16922 }, -- Leggings of Transcendence
+				{ 2,  16915 }, -- Netherwind Pants
+				{ 3,  16930 }, -- Nemesis Leggings
+				{ 4,  16909 }, -- Bloodfang Pants
+				{ 5,  16901 }, -- Stormrage Legguards
+				{ 6,  16938 }, -- Dragonstalker's Legguards
+				{ 7,  16946 }, -- Legplates of Ten Storms
+				{ 8,  16954 }, -- Judgement Legplates
+				{ 9,  16962 }, -- Legplates of Wrath
+				{ 11,  17204 }, -- Eye of Sulfuras
+				{ 12,  17182 }, -- Sulfuras, Hand of Ragnaros
+				{ 14,  19017 }, -- Essence of the Firelord
+				{ 15,  19019 }, -- Thunderfury, Blessed Blade of the Windseeker
+				{ 16,  18817 }, -- Crown of Destruction
+				{ 17,  18814 }, -- Choker of the Fire Lord
+				{ 18,  17102 }, -- Cloak of the Shrouded Mists
+				{ 19,  17107 }, -- Dragon's Blood Cape
+				{ 20,  19137 }, -- Onslaught Girdle
+				{ 21,  17063 }, -- Band of Accuria
+				{ 22,  19138 }, -- Band of Sulfuras
+				{ 23,  18815 }, -- Essence of the Pure Flame
+				{ 24,  17082 }, -- Shard of the Flame
+				{ 25,  17106 }, -- Malistar's Defender
+				{ 26,  18816 }, -- Perdition's Blade
+				{ 27,  17104 }, -- Spinal Reaper
+				{ 28,  17076 }, -- Bonereaver's Edge
+				{ 30,  92080 }, -- Molten Corehound
+				{ 31,  47212 },
+				{ 32,  47092 },
+				{ 33,  47290 },
+				{ 34,  47352 },
+				{ 35,  47360 },
+				{ 36,  47142 },
+				{ 37,  47150 },
+				{ 38,  47022 },
+				{ 39,  47030 },
+				{ 40,  47254 },
 			},
 		},
-		{ -- MCRANDOMBOSSDROPS
-			name = AL["All bosses"],
-			ExtraList = true,
-			[NORMAL_DIFF] = {
-				{ 1,  18264 }, -- Plans: Elemental Sharpening Stone
-				{ 3,  18292 }, -- Schematic: Core Marksman Rifle
-				{ 4,  18291 }, -- Schematic: Force Reactive Disk
-				{ 5, 18290 }, -- Schematic: Biznicks 247x128 Accurascope
-				{ 7, 18259 }, -- Formula: Enchant Weapon - Spell Power
-				{ 8, 18260 }, -- Formula: Enchant Weapon - Healing Power
-				{ 16, 18252 }, -- Pattern: Core Armor Kit
-				{ 18, 18265 }, -- Pattern: Flarecore Wraps
-				{ 19, 21371 }, -- Pattern: Core Felcloth Bag
-				{ 21, 18257 }, -- Recipe: Major Rejuvenation Potion
-			},
-		},
+		
 		{ -- MCTrashMobs
 			name = AL["Trash"],
 			ExtraList = true,
@@ -5472,22 +6635,106 @@ data["MoltenCore"] = {
 				{ 7,  16838 }, -- Earthfury Belt
 				{ 8,  16858 }, -- Lawbringer Belt
 				{ 9,  16864 }, -- Belt of Might
-				{ 12, 17011 }, -- Lava Core
-				{ 13, 17010 }, -- Fiery Core
-				{ 14, 11382 }, -- Blood of the Mountain
-				{ 15, 17012 }, -- Core Leather
-				{ 16, 16819 }, -- Vambraces of Prophecy
-				{ 17, 16799 }, -- Arcanist Bindings
-				{ 18, 16804 }, -- Felheart Bracers
-				{ 19, 16825 }, -- Nightslayer Bracelets
-				{ 20, 16830 }, -- Cenarion Bracers
-				{ 21, 16850 }, -- Giantstalker's Bracers
-				{ 22, 16840 }, -- Earthfury Bracers
-				{ 23, 16857 }, -- Lawbringer Bracers
-				{ 24, 16861 }, -- Bracers of Might
+				{ 11,  81260 }, -- Lavashard Axe
+				{ 12,  17011 }, -- Lava Core
+				{ 13,  17010 }, -- Fiery Core
+				{ 14,  11382 }, -- Blood of the Mountain
+				{ 15,  17012 }, -- Core Leather
+				{ 16,  16819 }, -- Vambraces of Prophecy
+				{ 17,  16799 }, -- Arcanist Bindings
+				{ 18,  16804 }, -- Felheart Bracers
+				{ 19,  16825 }, -- Nightslayer Bracelets
+				{ 20,  16830 }, -- Cenarion Bracers
+				{ 21,  16850 }, -- Giantstalker's Bracers
+				{ 22,  16840 }, -- Earthfury Bracers
+				{ 23,  16857 }, -- Lawbringer Bracers
+				{ 24,  16861 }, -- Bracers of Might
+				{ 26,  81261 }, -- Boots of Blistering Flames
+				{ 27,  81262 }, -- Core Forged Helmet
+				{ 28,  81263 }, -- Lost Dark Iron Chain
+				{ 29,  81264 }, -- Shoulderpads of True Flight
+				{ 30,  81265 }, -- Ashskin Belt
+				{ 31,  47203 },
+				{ 32,  47083 },
+				{ 33,  47281 },
+				{ 34,  47335 },
+				{ 35,  47343 },
+				{ 36,  47125 },
+				{ 37,  47133 },
+				{ 38,  47005 },
+				{ 39,  47013 },
+				{ 40,  47245 },
+				{ 41,  47201 },
+				{ 42,  47081 },
+				{ 43,  47279 },
+				{ 44,  47333 },
+				{ 45,  47341 },
+				{ 46,  47123 },
+				{ 47,  47131 },
+				{ 48,  47003 },
+				{ 49,  47011 },
+				{ 50,  47243 },
 			},
 		},
-		T1_SET,
+		
+		{ -- MCRANDOMBOSSDROPS
+			name = AL["All bosses"],
+			ExtraList = true,
+			[NORMAL_DIFF] = {
+				{ 1,  18264 }, -- Plans: Elemental Sharpening Stone
+				{ 2,  18262 }, -- Elemental Sharpening Stone
+				{ 4,  18292 }, -- Schematic: Core Marksman Rifle
+				{ 5,  18282 }, -- Core Marksman Rifle
+				{ 7,  18291 }, -- Schematic: Force Reactive Disk
+				{ 8,  18168 }, -- Force Reactive Disk
+				{ 10,  18290 }, -- Schematic: Biznicks 247x128 Accurascope
+				{ 11,  18283 }, -- Biznicks 247x128 Accurascope
+				{ 13,  18259 }, -- Formula: Enchant Weapon - Spell Power
+				{ 16,  18252 }, -- Pattern: Core Armor Kit
+				{ 17,  18251 }, -- Core Armor Kit
+				{ 19,  18265 }, -- Pattern: Flarecore Wraps
+				{ 20,  18263 }, -- Flarecore Wraps
+				{ 22,  21371 }, -- Pattern: Core Felcloth Bag
+				{ 23,  21342 }, -- Core Felcloth Bag
+				{ 25,  18257 }, -- Recipe: Major Rejuvenation Potion
+				{ 26,  18253 }, -- Major Rejuvenation Potion
+				{ 28,  18260 }, -- Formula: Enchant Weapon - Healing Power
+			},
+		},
+		
+{	--MCGehennas
+			name = AL["Gehennas"],
+			npcID = 12259,
+			Level = 999,
+			DisplayIDs = {{13030},{12002}},
+			AtlasMapBossID = 3,
+			[NORMAL_DIFF] = {
+				{ 1,  16812 }, -- Gloves of Prophecy
+				{ 2,  16839 }, -- Earthfury Gloves
+				{ 3,  16860 }, -- Lawbringer Gauntlets
+				{ 4,  16826 }, -- Nightslayer Gloves
+				{ 6,  16862 }, -- Sabatons of Might
+				{ 7,  16849 }, -- Giantstalker's Boots
+				{ 16,  18870 }, -- Helm of the Lifegiver
+				{ 17,  19145 }, -- Robe of Volatile Power
+				{ 18,  19146 }, -- Wristguards of Stability
+				{ 19,  18872 }, -- Manastorm Leggings
+				{ 20,  18875 }, -- Salamander Scale Pants
+				{ 21,  18861 }, -- Flamewaker Legplates
+				{ 22,  18879 }, -- Heavy Dark Iron Ring
+				{ 23,  19147 }, -- Ring of Spell Power
+				{ 24,  17077 }, -- Crimson Shocker
+				{ 25,  18878 }, -- Sorcerous Dagger
+				{ 26,  47202 },
+				{ 27,  47124 },
+				{ 28,  47132 },
+				{ 29,  47004 },
+				{ 30,  47012 },
+				{ 31,  47247 },
+			},
+		},
+		
+T1_SET,
 	}
 }
 
@@ -5499,6 +6746,23 @@ data["Onyxia"] = {
 	ContentType = RAID40_CONTENT,
 	LoadDifficulty = RAID40_DIFF,
 	items = {
+		{ -- Axelus
+			name = AL["Broodcommander Axelus"],
+			[NORMAL_DIFF] = {
+				{ 1,  33087 }, -- Libram of Ardour
+				{ 2,  33089 }, -- Totem of Thundercall
+				{ 3,  33098 }, -- Idol of Equilibrium
+				{ 4,  33154 }, -- Ring of Burning Talons
+				{ 5,  33149 }, -- Battle Standard of the Broodcommander
+				{ 6,  33151 }, -- Onyxian Brood Egg
+				{ 7,  33153 }, -- Ignited Obsidian Scale
+				{ 8,  33150 }, -- Yoxtez, Black Breath of the Dragonflight
+				{ 9,  33152 }, -- Prestor's Rod of Command
+				{ 10,  33155 }, -- Scaleshield of Obsidian Flight
+				{ 11,  33156 }, -- Dragonhunter Javelin
+				{ 12,  33157 }, -- Broodwarden's Bulwarkblade
+			},
+		},
 		{ -- Onyxia
 			name = AL["Onyxia"],
 			npcID = 10184,
@@ -5515,27 +6779,38 @@ data["Onyxia"] = {
 				{ 7,  16947 }, -- Helmet of Ten Storms
 				{ 8,  16955 }, -- Judgement Crown
 				{ 9,  16963 }, -- Helm of Wrath
-				{ 11, 18423 }, -- Head of Onyxia
-				{ 12, 15410 }, -- Scale of Onyxia
-				{ 16, 18705 }, -- Mature Black Dragon Sinew
-				{ 18, 18205 }, -- Eskhandar's Collar
-				{ 19, 17078 }, -- Sapphiron Drape
-				{ 20, 18813 }, -- Ring of Binding
-				{ 21, 17064 }, -- Shard of the Scale
-				{ 22, 17067 }, -- Ancient Cornerstone Grimoire
-				{ 23, 17068 }, -- Deathbringer
-				{ 24, 17075 }, -- Vis'kag the Bloodletter
-				{ 26, 17966 }, -- Onyxia Hide Backpack
-				{ 27, 11938 }, -- Sack of Gems
-				-- Hidden items
-				{ 0, 17962 }, -- Blue Sack of Gems
-				{ 0, 17963 }, -- Green Sack of Gems
-				{ 0, 17964 }, -- Gray Sack of Gems
-				{ 0, 17965 }, -- Yellow Sack of Gems
-				{ 0, 17969 }, -- Red Sack of Gems
+				{ 11,  18423 }, -- Head of Onyxia
+				{ 12,  18422 }, -- Head of Onyxia
+				{ 13,  18404 }, -- Onyxia Tooth Pendant
+				{ 14,  18403 }, -- Dragonslayer's Signet
+				{ 15,  18406 }, -- Onyxia Blood Talisman
+				{ 16,  18705 }, -- Mature Black Dragon Sinew
+				{ 17,  18713 }, -- Rhok'delar, Longbow of the Ancient Keepers
+				{ 19,  18205 }, -- Eskhandar's Collar
+				{ 20,  17078 }, -- Sapphiron Drape
+				{ 21,  18813 }, -- Ring of Binding
+				{ 22,  17064 }, -- Shard of the Scale
+				{ 23,  17067 }, -- Ancient Cornerstone Grimoire
+				{ 24,  17068 }, -- Deathbringer
+				{ 25,  17075 }, -- Vis'kag the Bloodletter
+				{ 27,  17966 }, -- Onyxia Hide Backpack
+				{ 28,  30017 }, -- Onyxian Drake
+				{ 29,  15410 }, -- Scale of Onyxia
+				{ 30,  15138 }, -- Onyxia Scale Cloak
+				{ 31,  47206 },
+				{ 32,  47086 },
+				{ 33,  47284 },
+				{ 34,  47346 },
+				{ 35,  47354 },
+				{ 36,  47136 },
+				{ 37,  47144 },
+				{ 38,  47016 },
+				{ 39,  47024 },
+				{ 40,  47248 },
 			},
 		},
-	},
+	
+},
 }
 
 data["Zul'Gurub"] = {
@@ -5563,15 +6838,43 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 16, 19918 }, -- Jeklik's Crusher
-				{ 18, 19923 }, -- Jeklik's Opaline Talisman
-				{ 19, 19928 }, -- Animist's Spaulders
-				{ 20, 20262 }, -- Seafury Boots
-				{ 21, 20265 }, -- Peacekeeper Boots
-				{ 22, 19920 }, -- Primalist's Band
-				{ 23, 19915 }, -- Zulian Defender
+				{ 16,  19918 }, -- Jeklik's Crusher
+				{ 18,  19923 }, -- Jeklik's Opaline Talisman
+				{ 19,  19928 }, -- Animist's Spaulders
+				{ 20,  20262 }, -- Seafury Boots
+				{ 21,  20265 }, -- Peacekeeper Boots
+				{ 22,  19920 }, -- Primalist's Band
+				{ 23,  19915 }, -- Zulian Defender
+				{ 24,  19826 },
+				{ 25,  19832 },
+				{ 26,  19845 },
+				{ 27,  19841 },
+				{ 28,  19834 },
+				{ 29,  19831 },
+				{ 30,  20033 },
+				{ 31,  20034 },
+				{ 32,  19822 },
+				{ 33,  19828 },
+				{ 34,  19825 },
+				{ 35,  19838 },
+				{ 36,  19830 },
+				{ 37,  19836 },
+				{ 38,  19824 },
+				{ 39,  19827 },
+				{ 40,  19846 },
+				{ 41,  19833 },
+				{ 42,  19843 },
+				{ 43,  19848 },
+				{ 44,  19840 },
+				{ 45,  19829 },
+				{ 46,  19835 },
+				{ 47,  19823 },
+				{ 48,  19842 },
+				{ 49,  19849 },
+				{ 50,  19839 },
 			},
 		},
+		
 		{ -- ZGVenoxis
 			name = AL["High Priest Venoxis"],
 			npcID = 14507,
@@ -5588,14 +6891,42 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 16, 19904 }, -- Runed Bloodstained Hauberk
-				{ 17, 19903 }, -- Fang of Venoxis
-				{ 19, 19907 }, -- Zulian Tigerhide Cloak
-				{ 20, 19906 }, -- Blooddrenched Footpads
-				{ 21, 19905 }, -- Zanzil's Band
-				{ 22, 19900 }, -- Zulian Stone Axe
+				{ 16,  19904 }, -- Runed Bloodstained Hauberk
+				{ 17,  19903 }, -- Fang of Venoxis
+				{ 19,  19907 }, -- Zulian Tigerhide Cloak
+				{ 20,  19906 }, -- Blooddrenched Footpads
+				{ 21,  19905 }, -- Zanzil's Band
+				{ 22,  19900 }, -- Zulian Stone Axe
+				{ 23,  19826 },
+				{ 24,  19832 },
+				{ 25,  19845 },
+				{ 26,  19841 },
+				{ 27,  19834 },
+				{ 28,  19831 },
+				{ 29,  20033 },
+				{ 30,  20034 },
+				{ 31,  19822 },
+				{ 32,  19828 },
+				{ 33,  19825 },
+				{ 34,  19838 },
+				{ 35,  19830 },
+				{ 36,  19836 },
+				{ 37,  19824 },
+				{ 38,  19827 },
+				{ 39,  19846 },
+				{ 40,  19833 },
+				{ 41,  19843 },
+				{ 42,  19848 },
+				{ 43,  19840 },
+				{ 44,  19829 },
+				{ 45,  19835 },
+				{ 46,  19823 },
+				{ 47,  19842 },
+				{ 48,  19849 },
+				{ 49,  19839 },
 			},
 		},
+		
 		{ -- ZGMarli
 			name = AL["High Priestess Mar'li"],
 			npcID = 14510,
@@ -5612,14 +6943,43 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 16, 20032 }, -- Flowing Ritual Robes
-				{ 17, 19927 }, -- Mar'li's Touch
-				{ 19, 19871 }, -- Talisman of Protection
-				{ 20, 19919 }, -- Bloodstained Greaves
-				{ 21, 19925 }, -- Band of Jin
-				{ 22, 19930 }, -- Mar'li's Eye
+				{ 16,  20032 }, -- Flowing Ritual Robes
+				{ 17,  19927 }, -- Mar'li's Touch
+				{ 19,  19871 }, -- Talisman of Protection
+				{ 20,  19919 }, -- Bloodstained Greaves
+				{ 21,  19925 }, -- Band of Jin
+				{ 22,  19930 }, -- Mar'li's Eye
+				{ 24,  81003 }, -- Ancient Hakkari Flayer
+				{ 25,  19826 },
+				{ 26,  19832 },
+				{ 27,  19845 },
+				{ 28,  19841 },
+				{ 29,  19834 },
+				{ 30,  19831 },
+				{ 31,  20033 },
+				{ 32,  20034 },
+				{ 33,  19822 },
+				{ 34,  19828 },
+				{ 35,  19825 },
+				{ 36,  19838 },
+				{ 37,  19830 },
+				{ 38,  19836 },
+				{ 39,  19824 },
+				{ 40,  19827 },
+				{ 41,  19846 },
+				{ 42,  19833 },
+				{ 43,  19843 },
+				{ 44,  19848 },
+				{ 45,  19840 },
+				{ 46,  19829 },
+				{ 47,  19835 },
+				{ 48,  19823 },
+				{ 49,  19842 },
+				{ 50,  19849 },
+				{ 51,  19839 },
 			},
 		},
+		
 		{ -- ZGMandokir
 			name = AL["Bloodlord Mandokir"],
 			npcID = 11382,
@@ -5636,22 +6996,59 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 11, 22637 }, -- Primal Hakkari Idol
-				{ 16, 19872 }, -- Swift Razzashi Raptor
-				{ 17, 20038 }, -- Mandokir's Sting
-				{ 18, 19867 }, -- Bloodlord's Defender
-				{ 19, 19866 }, -- Warblade of the Hakkari
-				{ 20, 19874 }, -- Halberd of Smiting
-				{ 22, 19878 }, -- Bloodsoaked Pauldrons
-				{ 23, 19870 }, -- Hakkari Loa Cloak
-				{ 24, 19869 }, -- Blooddrenched Grips
-				{ 25, 19895 }, -- Bloodtinged Kilt
-				{ 26, 19877 }, -- Animist's Leggings
-				{ 27, 19873 }, -- Overlord's Crimson Band
-				{ 28, 19863 }, -- Primalist's Seal
-				{ 29, 19893 }, -- Zanzil's Seal
+				{ 11,  22637 }, -- Primal Hakkari Idol
+				{ 16,  19872 }, -- Armored Razzashi Raptor
+				{ 17,  20038 }, -- Mandokir's Sting
+				{ 18,  19867 }, -- Bloodlord's Defender
+				{ 19,  19866 }, -- Warblade of the Hakkari
+				{ 20,  19874 }, -- Halberd of Smiting
+				{ 22,  19878 }, -- Bloodsoaked Pauldrons
+				{ 23,  19870 }, -- Hakkari Loa Cloak
+				{ 24,  19869 }, -- Blooddrenched Grips
+				{ 25,  19895 }, -- Bloodtinged Kilt
+				{ 26,  19877 }, -- Animist's Leggings
+				{ 27,  19873 }, -- Overlord's Crimson Band
+				{ 28,  19863 }, -- Primalist's Seal
+				{ 29,  19893 }, -- Zanzil's Seal
+				{ 30,  19826 },
+				{ 31,  19832 },
+				{ 32,  19845 },
+				{ 33,  19841 },
+				{ 34,  19834 },
+				{ 35,  19831 },
+				{ 36,  20033 },
+				{ 37,  20034 },
+				{ 38,  19822 },
+				{ 39,  19828 },
+				{ 40,  19825 },
+				{ 41,  19838 },
+				{ 42,  19830 },
+				{ 43,  19836 },
+				{ 44,  19824 },
+				{ 45,  19827 },
+				{ 46,  19846 },
+				{ 47,  19833 },
+				{ 48,  19843 },
+				{ 49,  19848 },
+				{ 50,  19840 },
+				{ 51,  19829 },
+				{ 52,  19835 },
+				{ 53,  19823 },
+				{ 54,  19842 },
+				{ 55,  19849 },
+				{ 56,  19839 },
+				{ 57,  19789 },
+				{ 58,  19787 },
+				{ 59,  19788 },
+				{ 60,  19784 },
+				{ 61,  19790 },
+				{ 62,  19785 },
+				{ 63,  19786 },
+				{ 64,  19783 },
+				{ 65,  19782 },
 			},
 		},
+		
 		{ -- ZGGrilek
 			name = AL["Gri'lek"],
 			npcID = 15082,
@@ -5662,8 +7059,18 @@ data["Zul'Gurub"] = {
 				{ 1,  19961 }, -- Gri'lek's Grinder
 				{ 2,  19962 }, -- Gri'lek's Carver
 				{ 4,  19939 }, -- Gri'lek's Blood
+				{ 5,  19959 },
+				{ 6,  19957 },
+				{ 7,  19958 },
+				{ 8,  19954 },
+				{ 9,  19955 },
+				{ 10,  19953 },
+				{ 11,  19956 },
+				{ 12,  19951 },
+				{ 13,  19952 },
 			},
 		},
+		
 		{ -- ZGHazzarah
 			name = AL["Hazza'rah"],
 			npcID = 15083,
@@ -5674,8 +7081,18 @@ data["Zul'Gurub"] = {
 				{ 1,  19967 }, -- Thoughtblighter
 				{ 2,  19968 }, -- Fiery Retributer
 				{ 4,  19942 }, -- Hazza'rah's Dream Thread
+				{ 5,  19959 },
+				{ 6,  19957 },
+				{ 7,  19958 },
+				{ 8,  19954 },
+				{ 9,  19955 },
+				{ 10,  19953 },
+				{ 11,  19956 },
+				{ 12,  19951 },
+				{ 13,  19952 },
 			},
 		},
+		
 		{ -- ZGRenataki
 			name = AL["Renataki"],
 			npcID = 15084,
@@ -5686,8 +7103,18 @@ data["Zul'Gurub"] = {
 				{ 1,  19964 }, -- Renataki's Soul Conduit
 				{ 2,  19963 }, -- Pitchfork of Madness
 				{ 4,  19940 }, -- Renataki's Tooth
+				{ 5,  19959 },
+				{ 6,  19957 },
+				{ 7,  19958 },
+				{ 8,  19954 },
+				{ 9,  19955 },
+				{ 10,  19953 },
+				{ 11,  19956 },
+				{ 12,  19951 },
+				{ 13,  19952 },
 			},
 		},
+		
 		{ -- ZGWushoolay
 			name = AL["Wushoolay"],
 			npcID = 15085,
@@ -5698,8 +7125,18 @@ data["Zul'Gurub"] = {
 				{ 1,  19993 }, -- Hoodoo Hunting Bow
 				{ 2,  19965 }, -- Wushoolay's Poker
 				{ 4,  19941 }, -- Wushoolay's Mane
+				{ 5,  19959 },
+				{ 6,  19957 },
+				{ 7,  19958 },
+				{ 8,  19954 },
+				{ 9,  19955 },
+				{ 10,  19953 },
+				{ 11,  19956 },
+				{ 12,  19951 },
+				{ 13,  19952 },
 			},
 		},
+		
 		{ -- ZGGahzranka
 			name = AL["Gahz'ranka"],
 			npcID = 15114,
@@ -5712,8 +7149,10 @@ data["Zul'Gurub"] = {
 				{ 4,  19947 }, -- Nat Pagle's Broken Reel
 				{ 5,  19946 }, -- Tigule's Harpoon
 				{ 7,  22739 }, -- Tome of Polymorph: Turtle
+				{ 8,  56084 }, -- Middle Piece of an Ancient Idol
 			},
 		},
+		
 		{ -- ZGThekal
 			name = AL["High Priest Thekal"],
 			npcID = 14509,
@@ -5730,16 +7169,44 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 16, 19902 }, -- Swift Zulian Tiger
-				{ 17, 19897 }, -- Betrayer's Boots
-				{ 18, 19896 }, -- Thekal's Grasp
-				{ 20, 19899 }, -- Ritualistic Legguards
-				{ 21, 20260 }, -- Seafury Leggings
-				{ 22, 20266 }, -- Peacekeeper Leggings
-				{ 23, 19898 }, -- Seal of Jin
-				{ 24, 19901 }, -- Zulian Slicer
+				{ 16,  19902 }, -- Swift Zulian Tiger
+				{ 17,  19897 }, -- Betrayer's Boots
+				{ 18,  19896 }, -- Thekal's Grasp
+				{ 20,  19899 }, -- Ritualistic Legguards
+				{ 21,  20260 }, -- Seafury Leggings
+				{ 22,  20266 }, -- Peacekeeper Leggings
+				{ 23,  19898 }, -- Seal of Jin
+				{ 24,  19901 }, -- Zulian Slicer
+				{ 25,  19826 },
+				{ 26,  19832 },
+				{ 27,  19845 },
+				{ 28,  19841 },
+				{ 29,  19834 },
+				{ 30,  19831 },
+				{ 31,  20033 },
+				{ 32,  20034 },
+				{ 33,  19822 },
+				{ 34,  19828 },
+				{ 35,  19825 },
+				{ 36,  19838 },
+				{ 37,  19830 },
+				{ 38,  19836 },
+				{ 39,  19824 },
+				{ 40,  19827 },
+				{ 41,  19846 },
+				{ 42,  19833 },
+				{ 43,  19843 },
+				{ 44,  19848 },
+				{ 45,  19840 },
+				{ 46,  19829 },
+				{ 47,  19835 },
+				{ 48,  19823 },
+				{ 49,  19842 },
+				{ 50,  19849 },
+				{ 51,  19839 },
 			},
 		},
+		
 		{ -- ZGArlokk
 			name = AL["High Priestess Arlokk"],
 			npcID = 14515,
@@ -5756,14 +7223,42 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 16, 19910 }, -- Arlokk's Grasp
-				{ 17, 19909 }, -- Will of Arlokk
-				{ 19, 19913 }, -- Bloodsoaked Greaves
-				{ 20, 19912 }, -- Overlord's Onyx Band
-				{ 21, 19922 }, -- Arlokk's Hoodoo Stick
-				{ 23, 19914 }, -- Panther Hide Sack
+				{ 16,  19910 }, -- Arlokk's Grasp
+				{ 17,  19909 }, -- Will of Arlokk
+				{ 19,  19913 }, -- Bloodsoaked Greaves
+				{ 20,  19912 }, -- Overlord's Onyx Band
+				{ 21,  19922 }, -- Arlokk's Hoodoo Stick
+				{ 22,  19914 }, -- Panther Hide Sack
+				{ 23,  19826 },
+				{ 24,  19832 },
+				{ 25,  19845 },
+				{ 26,  19841 },
+				{ 27,  19834 },
+				{ 28,  19831 },
+				{ 29,  20033 },
+				{ 30,  20034 },
+				{ 31,  19822 },
+				{ 32,  19828 },
+				{ 33,  19825 },
+				{ 34,  19838 },
+				{ 35,  19830 },
+				{ 36,  19836 },
+				{ 37,  19824 },
+				{ 38,  19827 },
+				{ 39,  19846 },
+				{ 40,  19833 },
+				{ 41,  19843 },
+				{ 42,  19848 },
+				{ 43,  19840 },
+				{ 44,  19829 },
+				{ 45,  19835 },
+				{ 46,  19823 },
+				{ 47,  19842 },
+				{ 48,  19849 },
+				{ 49,  19839 },
 			},
 		},
+		
 		{ -- ZGJindo
 			name = AL["Jin'do the Hexxer"],
 			npcID = 11380,
@@ -5780,21 +7275,58 @@ data["Zul'Gurub"] = {
 				{ 7,  19718 }, -- Primal Hakkari Stanchion
 				{ 8,  19719 }, -- Primal Hakkari Girdle
 				{ 9,  19720 }, -- Primal Hakkari Sash
-				{ 11, 22637 }, -- Primal Hakkari Idol
-				{ 16, 19885 }, -- Jin'do's Evil Eye
-				{ 17, 19891 }, -- Jin'do's Bag of Whammies
-				{ 18, 19890 }, -- Jin'do's Hexxer
-				{ 19, 19884 }, -- Jin'do's Judgement
-				{ 21, 19886 }, -- The Hexxer's Cover
-				{ 22, 19875 }, -- Bloodstained Coif
-				{ 23, 19888 }, -- Overlord's Embrace
-				{ 24, 19929 }, -- Bloodtinged Gloves
-				{ 25, 19894 }, -- Bloodsoaked Gauntlets
-				{ 26, 19889 }, -- Blooddrenched Leggings
-				{ 27, 19887 }, -- Bloodstained Legplates
-				{ 28, 19892 }, -- Animist's Boots
+				{ 11,  22637 }, -- Primal Hakkari Idol
+				{ 16,  19885 }, -- Jin'do's Evil Eye
+				{ 17,  19891 }, -- Jin'do's Bag of Whammies
+				{ 18,  19890 }, -- Jin'do's Hexxer
+				{ 19,  19884 }, -- Jin'do's Judgement
+				{ 21,  19886 }, -- The Hexxer's Cover
+				{ 22,  19875 }, -- Bloodstained Coif
+				{ 23,  19888 }, -- Overlord's Embrace
+				{ 24,  19929 }, -- Bloodtinged Gloves
+				{ 25,  19894 }, -- Bloodsoaked Gauntlets
+				{ 26,  19889 }, -- Blooddrenched Leggings
+				{ 27,  19887 }, -- Bloodstained Legplates
+				{ 28,  19892 }, -- Animist's Boots
+				{ 29,  19826 },
+				{ 30,  19832 },
+				{ 31,  19845 },
+				{ 32,  19841 },
+				{ 33,  19834 },
+				{ 34,  19831 },
+				{ 35,  20033 },
+				{ 36,  20034 },
+				{ 37,  19822 },
+				{ 38,  19828 },
+				{ 39,  19825 },
+				{ 40,  19838 },
+				{ 41,  19830 },
+				{ 42,  19836 },
+				{ 43,  19824 },
+				{ 44,  19827 },
+				{ 45,  19846 },
+				{ 46,  19833 },
+				{ 47,  19843 },
+				{ 48,  19848 },
+				{ 49,  19840 },
+				{ 50,  19829 },
+				{ 51,  19835 },
+				{ 52,  19823 },
+				{ 53,  19842 },
+				{ 54,  19849 },
+				{ 55,  19839 },
+				{ 56,  19789 },
+				{ 57,  19787 },
+				{ 58,  19788 },
+				{ 59,  19784 },
+				{ 60,  19790 },
+				{ 61,  19785 },
+				{ 62,  19786 },
+				{ 63,  19783 },
+				{ 64,  19782 },
 			},
 		},
+		
 		{ -- ZGHakkar
 			name = AL["Hakkar"],
 			npcID = 14834,
@@ -5803,23 +7335,26 @@ data["Zul'Gurub"] = {
 			AtlasMapBossID = 11,
 			[NORMAL_DIFF] = {
 				{ 1,  19857 }, -- Cloak of Consumption
-				{ 2,  20257, [ATLASLOOT_IT_ALLIANCE] = 20264 }, -- Seafury Gauntlets
-				--{ 3,  20264, [ATLASLOOT_IT_HORDE] = 20257 }, -- Peacekeeper Gauntlets
-				{ 3,  19855 }, -- Bloodsoaked Legplates
-				{ 4,  19876 }, -- Soul Corrupter's Necklace
-				{ 5,  19856 }, -- The Eye of Hakkar
-				{ 7, 19802 }, -- Heart of Hakkar
-				{ 16,  19861 }, -- Touch of Chaos
-				{ 17,  19853 }, -- Gurubashi Dwarf Destroyer
-				{ 18, 19862 }, -- Aegis of the Blood God
-				{ 19, 19864 }, -- Bloodcaller
-				{ 20, 19865 }, -- Warblade of the Hakkari
-				{ 21, 19866 }, -- Warblade of the Hakkari
-				{ 22, 19852 }, -- Ancient Hakkari Manslayer
-				{ 23, 19859 }, -- Fang of the Faceless
-				{ 24, 19854 }, -- Zin'rokh, Destroyer of Worlds
+				{ 2,  20257 }, -- Seafury Gauntlets
+				{ 3,  20264 }, -- Peacekeeper Gauntlets
+				{ 4,  19855 }, -- Bloodsoaked Legplates
+				{ 6,  19876 }, -- Soul Corrupter's Necklace
+				{ 7,  19856 }, -- The Eye of Hakkar
+				{ 8,  19861 }, -- Touch of Chaos
+				{ 9,  19853 }, -- Gurubashi Dwarf Destroyer
+				{ 10,  19862 }, -- Aegis of the Blood God
+				{ 11,  19864 }, -- Bloodcaller
+				{ 12,  19865 }, -- Warblade of the Hakkari
+				{ 13,  19852 }, -- Ancient Hakkari Manslayer
+				{ 14,  19859 }, -- Fang of the Faceless
+				{ 15,  19854 }, -- Zin'rokh, Destroyer of Worlds
+				{ 16,  19802 }, -- Heart of Hakkar
+				{ 17,  19950 }, -- Zandalarian Hero Charm(ZHC)
+				{ 18,  19949 }, -- Zandalarian Hero Medallion
+				{ 19,  19948 }, -- Zandalarian Hero Badge
 			},
 		},
+		
 		{ -- ZGShared
 			name = AL["High Priest Shared loot"],
 			ExtraList = true,
@@ -5836,6 +7371,7 @@ data["Zul'Gurub"] = {
 				{ 11, 22713 }, -- Zulian Scepter of Rites
 			},
 		},
+		
 		{ -- ZGTrash1
 			name = AL["Trash"],
 			ExtraList = true,
@@ -5845,31 +7381,24 @@ data["Zul'Gurub"] = {
 				{ 3,  20261 }, -- Shadow Panther Hide Belt
 				{ 4,  19921 }, -- Zulian Hacker
 				{ 5,  19908 }, -- Sceptre of Smiting
-				{ 16,  20258 }, -- Zulian Ceremonial Staff
-				{ 17, 19726 }, -- Bloodvine
-				{ 18, 19774 }, -- Souldarite
-				{ 19, 19767 }, -- Primal Bat Leather
-				{ 20, 19768 }, -- Primal Tiger Leather
-				{ 7, 19706 }, -- Bloodscalp Coin
-				{ 8, 19701 }, -- Gurubashi Coin
-				{ 9, 19700 }, -- Hakkari Coin
-				{ 10, 19699 }, -- Razzashi Coin
-				{ 11, 19704 }, -- Sandfury Coin
-				{ 12, 19705 }, -- Skullsplitter Coin
-				{ 13, 19702 }, -- Vilebranch Coin
-				{ 14, 19703 }, -- Witherbark Coin
-				{ 15, 19698 }, -- Zulian Coin
-				{ 22, 19708 }, -- Blue Hakkari Bijou
-				{ 23, 19713 }, -- Bronze Hakkari Bijou
-				{ 24, 19715 }, -- Gold Hakkari Bijou
-				{ 25, 19711 }, -- Green Hakkari Bijou
-				{ 26, 19710 }, -- Orange Hakkari Bijou
-				{ 27, 19712 }, -- Purple Hakkari Bijou
-				{ 28, 19707 }, -- Red Hakkari Bijou
-				{ 29, 19714 }, -- Silver Hakkari Bijou
-				{ 30, 19709 }, -- Yellow Hakkari Bijou
+				{ 6,  20258 }, -- Zulian Ceremonial Staff
+				{ 8,  19727 }, -- Blood Scythe
+				{ 10,  19726 }, -- Bloodvine
+				{ 11,  19774 }, -- Souldarite
+				{ 12,  19767 }, -- Primal Bat Leather
+				{ 13,  19768 }, -- Primal Tiger Leather
+				{ 16,  19820 }, -- Punctured Voodoo Doll
+				{ 17,  19818 }, -- Punctured Voodoo Doll
+				{ 18,  19819 }, -- Punctured Voodoo Doll
+				{ 19,  19814 }, -- Punctured Voodoo Doll
+				{ 20,  19821 }, -- Punctured Voodoo Doll
+				{ 21,  19816 }, -- Punctured Voodoo Doll
+				{ 22,  19817 }, -- Punctured Voodoo Doll
+				{ 23,  19815 }, -- Punctured Voodoo Doll
+				{ 24,  19813 }, -- Punctured Voodoo Doll
 			},
 		},
+		
 		{ -- ZGEnchants
 			name = AL["Enchants"],
 			ExtraList = true,
@@ -5883,10 +7412,35 @@ data["Zul'Gurub"] = {
 				{ 7,  19786 }, -- Vodouisant's Vigilant Embrace
 				{ 8,  19783 }, -- Syncretist's Sigil
 				{ 9,  19782 }, -- Presence of Might
-				{ 16, 20077 }, -- Zandalar Signet of Might
-				{ 17, 20076 }, -- Zandalar Signet of Mojo
-				{ 18, 20078 }, -- Zandalar Signet of Serenity
-				{ 20, 22635 }, -- Savage Guard
+				{ 16,  20077 }, -- Zandalar Signet of Might
+				{ 17,  20076 }, -- Zandalar Signet of Mojo
+				{ 18,  20078 }, -- Zandalar Signet of Serenity
+				{ 19,  65033 }, -- Zandalar Signet of Tenacity
+				{ 21,  22635 }, -- Savage Guard
+			},
+		},
+		
+		{ -- ZGTrash2
+			name = AL["Trash Mobs 2"],
+			[NORMAL_DIFF] = {
+				{ 1,  19706 }, -- Bloodscalp Coin
+				{ 2,  19701 }, -- Gurubashi Coin
+				{ 3,  19700 }, -- Hakkari Coin
+				{ 4,  19699 }, -- Razzashi Coin
+				{ 5,  19704 }, -- Sandfury Coin
+				{ 6,  19705 }, -- Skullsplitter Coin
+				{ 7,  19702 }, -- Vilebranch Coin
+				{ 8,  19703 }, -- Witherbark Coin
+				{ 9,  19698 }, -- Zulian Coin
+				{ 16,  19708 }, -- Blue Hakkari Bijou
+				{ 17,  19713 }, -- Bronze Hakkari Bijou
+				{ 18,  19715 }, -- Gold Hakkari Bijou
+				{ 19,  19711 }, -- Green Hakkari Bijou
+				{ 20,  19710 }, -- Orange Hakkari Bijou
+				{ 21,  19712 }, -- Purple Hakkari Bijou
+				{ 22,  19707 }, -- Red Hakkari Bijou
+				{ 23,  19714 }, -- Silver Hakkari Bijou
+				{ 24,  19709 }, -- Yellow Hakkari Bijou
 			},
 		},
 		{ -- ZGMuddyChurningWaters
@@ -5897,6 +7451,7 @@ data["Zul'Gurub"] = {
 				{ 1,  19975 }, -- Zulian Mudskunk
 			},
 		},
+		
 		{ -- ZGJinxedHoodooPile
 			name = AL["Jinxed Hoodoo Pile"],
 			ExtraList = true,
@@ -5914,7 +7469,8 @@ data["Zul'Gurub"] = {
 				{ 11, 19813 }, -- Punctured Voodoo Doll
 			},
 		},
-	},
+	
+},
 }
 
 data["BlackwingLair"] = {
@@ -5939,17 +7495,28 @@ data["BlackwingLair"] = {
 				{ 4,  16911 }, -- Bloodfang Bracers
 				{ 5,  16904 }, -- Stormrage Bracers
 				{ 6,  16935 }, -- Dragonstalker's Bracers
-				{ 7,  16943 }, -- Bracers of Ten Storms
+				{ 7,  16943 }, -- Bindings of Ten Storms
 				{ 8,  16951 }, -- Judgement Bindings
 				{ 9,  16959 }, -- Bracelets of Wrath
-				{ 16, 19336 }, -- Arcane Infused Gem
-				{ 17, 19337 }, -- The Black Book
-				{ 19, 19370 }, -- Mantle of the Blackwing Cabal
-				{ 20, 19369 }, -- Gloves of Rapid Evolution
-				{ 21, 19335 }, -- Spineshatter
-				{ 22, 19334 }, -- The Untamed Blade
+				{ 16,  19336 }, -- Arcane Infused Gem
+				{ 17,  19337 }, -- The Black Book
+				{ 19,  19370 }, -- Mantle of the Blackwing Cabal
+				{ 20,  19369 }, -- Gloves of Rapid Evolution
+				{ 21,  19335 }, -- Spineshatter
+				{ 22,  19334 }, -- The Untamed Blade
+				{ 23,  47209 },
+				{ 24,  47089 },
+				{ 25,  47287 },
+				{ 26,  47349 },
+				{ 27,  47357 },
+				{ 28,  47139 },
+				{ 29,  47147 },
+				{ 30,  47019 },
+				{ 31,  47027 },
+				{ 32,  47251 },
 			},
 		},
+		
 		{ -- BWLVaelastrasz
 			name = AL["Vaelastrasz the Corrupt"],
 			npcID = 13020,
@@ -5966,14 +7533,25 @@ data["BlackwingLair"] = {
 				{ 7,  16944 }, -- Belt of Ten Storms
 				{ 8,  16952 }, -- Judgement Belt
 				{ 9,  16960 }, -- Waistband of Wrath
-				{ 16, 19339 }, -- Mind Quickening Gem
-				{ 17, 19340 }, -- Rune of Metamorphosis
-				{ 19, 19372 }, -- Helm of Endless Rage
-				{ 20, 19371 }, -- Pendant of the Fallen Dragon
-				{ 21, 19348 }, -- Red Dragonscale Protector
-				{ 22, 19346 }, -- Dragonfang Blade
+				{ 16,  19339 }, -- Mind Quickening Gem
+				{ 17,  19340 }, -- Rune of Metamorphosis
+				{ 19,  19372 }, -- Helm of Endless Rage
+				{ 20,  19371 }, -- Pendant of the Fallen Dragon
+				{ 21,  19348 }, -- Red Dragonscale Protector
+				{ 22,  19346 }, -- Dragonfang Blade
+				{ 23,  47211 },
+				{ 24,  47091 },
+				{ 25,  47289 },
+				{ 26,  47351 },
+				{ 27,  47359 },
+				{ 28,  47141 },
+				{ 29,  47149 },
+				{ 30,  47021 },
+				{ 31,  47029 },
+				{ 32,  47253 },
 			},
 		},
+		
 		{ -- BWLLashlayer
 			name = AL["Broodlord Lashlayer"],
 			npcID = 12017,
@@ -5990,15 +7568,26 @@ data["BlackwingLair"] = {
 				{ 7,  16949 }, -- Greaves of Ten Storms
 				{ 8,  16957 }, -- Judgement Sabatons
 				{ 9,  16965 }, -- Sabatons of Wrath
-				{ 16, 19341 }, -- Lifegiving Gem
-				{ 17, 19342 }, -- Venomous Totem
-				{ 19, 19373 }, -- Black Brood Pauldrons
-				{ 20, 19374 }, -- Bracers of Arcane Accuracy
-				{ 21, 19350 }, -- Heartstriker
-				{ 22, 19351 }, -- Maladath, Runed Blade of the Black Flight
-				{ 24, 20383 }, -- Head of the Broodlord Lashlayer
+				{ 15,  20383 }, -- Head of the Broodlord Lashlayer
+				{ 16,  19341 }, -- Lifegiving Gem
+				{ 17,  19342 }, -- Venomous Totem
+				{ 19,  19373 }, -- Black Brood Pauldrons
+				{ 20,  19374 }, -- Bracers of Arcane Accuracy
+				{ 21,  19350 }, -- Heartstriker
+				{ 22,  19351 }, -- Maladath, Runed Blade of the Black Flight
+				{ 23,  47213 },
+				{ 24,  47093 },
+				{ 25,  47291 },
+				{ 26,  47353 },
+				{ 27,  47361 },
+				{ 28,  47143 },
+				{ 29,  47151 },
+				{ 30,  47023 },
+				{ 31,  47031 },
+				{ 32,  47255 },
 			},
 		},
+		
 		{ -- BWLFiremaw
 			name = AL["Firemaw"],
 			npcID = 11983,
@@ -6015,20 +7604,50 @@ data["BlackwingLair"] = {
 				{ 7,  16948 }, -- Gauntlets of Ten Storms
 				{ 8,  16956 }, -- Judgement Gauntlets
 				{ 9,  16964 }, -- Gauntlets of Wrath
-				{ 13, 19344 }, -- Natural Alignment Crystal
-				{ 14, 19343 }, -- Scrolls of Blinding Light
-				{ 16, 19394 }, -- Drake Talon Pauldrons
-				{ 17, 19398 }, -- Cloak of Firemaw
-				{ 18, 19399 }, -- Black Ash Robe
-				{ 19, 19400 }, -- Firemaw's Clutch
-				{ 20, 19396 }, -- Taut Dragonhide Belt
-				{ 21, 19401 }, -- Primalist's Linked Legguards
-				{ 22, 19402 }, -- Legguards of the Fallen Crusader
-				{ 24, 19365 }, -- Claw of the Black Drake
-				{ 25, 19353 }, -- Drake Talon Cleaver
-				{ 26, 19355 }, -- Shadow Wing Focus Staff
-				{ 28, 19397 }, -- Ring of Blackrock
-				{ 29, 19395 }, -- Rejuvenating Gem
+				{ 13,  19344 }, -- Natural Alignment Crystal
+				{ 14,  19343 }, -- Scrolls of Blinding Light
+				{ 16,  19394 }, -- Drake Talon Pauldrons
+				{ 17,  19398 }, -- Cloak of Firemaw
+				{ 18,  19399 }, -- Black Ash Robe
+				{ 19,  19400 }, -- Firemaw's Clutch
+				{ 20,  19396 }, -- Taut Dragonhide Belt
+				{ 21,  19401 }, -- Primalist's Linked Legguards
+				{ 22,  19402 }, -- Legguards of the Fallen Crusader
+				{ 24,  19365 }, -- Claw of the Black Drake
+				{ 25,  19353 }, -- Drake Talon Cleaver
+				{ 26,  19355 }, -- Shadow Wing Focus Staff
+				{ 28,  19397 }, -- Ring of Blackrock
+				{ 29,  19395 }, -- Rejuvenating Gem
+				{ 30,  47210 },
+				{ 31,  47090 },
+				{ 32,  47288 },
+				{ 33,  47350 },
+				{ 34,  47358 },
+				{ 35,  47140 },
+				{ 36,  47148 },
+				{ 37,  47020 },
+				{ 38,  47028 },
+				{ 39,  47252 },
+			},
+		},
+		
+		{ -- BWLEzzel
+			name = AL["Ezzel Darkbrewer"],
+			[NORMAL_DIFF] = {
+				{ 1,  33077 }, -- Apron of Fuming Protection
+				{ 2,  33074 }, -- Taut Dragonhide Boots
+				{ 3,  33073 }, -- Philosopher's Barrier
+				{ 4,  33080 }, -- Wingbone Vambraces
+				{ 5,  33075 }, -- Staff of Cleansing Vapors
+				{ 6,  33079 }, -- Philosopher's Stone Replica
+				{ 7,  33078 }, -- Vials of Volatile Acid
+				{ 8,  33076 }, -- Ichorus
+				{ 9,  33081 }, -- Flask of Petrified Gold
+				{ 10,  33086 }, -- Libram of Hallowed Ground
+				{ 11,  33090 }, -- Totem of Distant Tremors
+				{ 12,  33097 }, -- Idol of Acidity
+				{ 13,  33085 }, -- Over-Tinkered Lens
+				{ 14,  42311 }, -- Transmutation Alloy
 			},
 		},
 		{ -- BWLEbonroc
@@ -6047,21 +7666,31 @@ data["BlackwingLair"] = {
 				{ 7,  16948 }, -- Gauntlets of Ten Storms
 				{ 8,  16956 }, -- Judgement Gauntlets
 				{ 9,  16964 }, -- Gauntlets of Wrath
-				{ 11, 19345 }, -- Aegis of Preservation
-				{ 12, 19406 }, -- Drake Fang Talisman
-				{ 13, 19395 }, -- Rejuvenating Gem
-				{ 16, 19394 }, -- Drake Talon Pauldrons
-				{ 17, 19407 }, -- Ebony Flame Gloves
-				{ 18, 19396 }, -- Taut Dragonhide Belt
-				{ 19, 19405 }, -- Malfurion's Blessed Bulwark
-				{ 21, 19368 }, -- Dragonbreath Hand Cannon
-				{ 22, 19353 }, -- Drake Talon Cleaver
-				{ 23, 19355 }, -- Shadow Wing Focus Staff
-				{ 26, 19403 }, -- Band of Forced Concentration
-				{ 27, 19397 }, -- Ring of Blackrock
-
+				{ 13,  19345 }, -- Aegis of Preservation
+				{ 16,  19394 }, -- Drake Talon Pauldrons
+				{ 17,  19407 }, -- Ebony Flame Gloves
+				{ 18,  19396 }, -- Taut Dragonhide Belt
+				{ 19,  19405 }, -- Malfurion's Blessed Bulwark
+				{ 21,  19368 }, -- Dragonbreath Hand Cannon
+				{ 22,  19353 }, -- Drake Talon Cleaver
+				{ 23,  19355 }, -- Shadow Wing Focus Staff
+				{ 25,  19403 }, -- Band of Forced Concentration
+				{ 26,  19397 }, -- Ring of Blackrock
+				{ 27,  19406 }, -- Drake Fang Talisman
+				{ 28,  19395 }, -- Rejuvenating Gem
+				{ 29,  47210 },
+				{ 30,  47090 },
+				{ 31,  47288 },
+				{ 32,  47350 },
+				{ 33,  47358 },
+				{ 34,  47140 },
+				{ 35,  47148 },
+				{ 36,  47020 },
+				{ 37,  47028 },
+				{ 38,  47252 },
 			},
 		},
+		
 		{ -- BWLFlamegor
 			name = AL["Flamegor"],
 			npcID = 11981,
@@ -6078,20 +7707,31 @@ data["BlackwingLair"] = {
 				{ 7,  16948 }, -- Gauntlets of Ten Storms
 				{ 8,  16956 }, -- Judgement Gauntlets
 				{ 9,  16964 }, -- Gauntlets of Wrath
-				{ 11, 19395 }, -- Rejuvenating Gem
-				{ 12, 19431 }, -- Styleen's Impeding Scarab
-				{ 16, 19394 }, -- Drake Talon Pauldrons
-				{ 17, 19430 }, -- Shroud of Pure Thought
-				{ 18, 19396 }, -- Taut Dragonhide Belt
-				{ 19, 19433 }, -- Emberweave Leggings
-				{ 21, 19367 }, -- Dragon's Touch
-				{ 22, 19353 }, -- Drake Talon Cleaver
-				{ 23, 19357 }, -- Herald of Woe
-				{ 24, 19355 }, -- Shadow Wing Focus Staff
-				{ 26, 19432 }, -- Circle of Applied Force
-				{ 27, 19397 }, -- Ring of Blackrock
+				{ 16,  19394 }, -- Drake Talon Pauldrons
+				{ 17,  19430 }, -- Shroud of Pure Thought
+				{ 18,  19396 }, -- Taut Dragonhide Belt
+				{ 19,  19433 }, -- Emberweave Leggings
+				{ 21,  19367 }, -- Dragon's Touch
+				{ 22,  19353 }, -- Drake Talon Cleaver
+				{ 23,  19357 }, -- Herald of Woe
+				{ 24,  19355 }, -- Shadow Wing Focus Staff
+				{ 26,  19432 }, -- Circle of Applied Force
+				{ 27,  19397 }, -- Ring of Blackrock
+				{ 28,  19395 }, -- Rejuvenating Gem
+				{ 29,  19431 }, -- Styleen's Impeding Scarab
+				{ 30,  47210 },
+				{ 31,  47090 },
+				{ 32,  47288 },
+				{ 33,  47350 },
+				{ 34,  47358 },
+				{ 35,  47140 },
+				{ 36,  47148 },
+				{ 37,  47020 },
+				{ 38,  47028 },
+				{ 39,  47252 },
 			},
 		},
+		
 		{ -- BWLChromaggus
 			name = AL["Chromaggus"],
 			npcID = 14020,
@@ -6108,21 +7748,32 @@ data["BlackwingLair"] = {
 				{ 7,  16945 }, -- Epaulets of Ten Storms
 				{ 8,  16953 }, -- Judgement Spaulders
 				{ 9,  16961 }, -- Pauldrons of Wrath
-				{ 16, 19389 }, -- Taut Dragonhide Shoulderpads
-				{ 17, 19386 }, -- Elementium Threaded Cloak
-				{ 18, 19390 }, -- Taut Dragonhide Gloves
-				{ 19, 19388 }, -- Angelista's Grasp
-				{ 20, 19393 }, -- Primalist's Linked Waistguard
-				{ 21, 19392 }, -- Girdle of the Fallen Crusader
-				{ 22, 19385 }, -- Empowered Leggings
-				{ 23, 19391 }, -- Shimmering Geta
-				{ 24, 19387 }, -- Chromatic Boots
-				{ 26, 19361 }, -- Ashjre'thul, Crossbow of Smiting
-				{ 27, 19349 }, -- Elementium Reinforced Bulwark
-				{ 28, 19347 }, -- Claw of Chromaggus
-				{ 29, 19352 }, -- Chromatically Tempered Sword
+				{ 16,  19389 }, -- Taut Dragonhide Shoulderpads
+				{ 17,  19386 }, -- Elementium Threaded Cloak
+				{ 18,  19390 }, -- Taut Dragonhide Gloves
+				{ 19,  19388 }, -- Angelista's Grasp
+				{ 20,  19393 }, -- Primalist's Linked Waistguard
+				{ 21,  19392 }, -- Girdle of the Fallen Crusader
+				{ 22,  19385 }, -- Empowered Leggings
+				{ 23,  19391 }, -- Shimmering Geta
+				{ 24,  19387 }, -- Chromatic Boots
+				{ 26,  19361 }, -- Ashjre'thul, Crossbow of Smiting
+				{ 27,  19349 }, -- Elementium Reinforced Bulwark
+				{ 28,  19347 }, -- Claw of Chromaggus
+				{ 29,  19352 }, -- Chromatically Tempered Sword
+				{ 30,  47207 },
+				{ 31,  47087 },
+				{ 32,  47285 },
+				{ 33,  47347 },
+				{ 34,  47355 },
+				{ 35,  47137 },
+				{ 36,  47145 },
+				{ 37,  47017 },
+				{ 38,  47025 },
+				{ 39,  47249 },
 			},
 		},
+		
 		{ -- BWLNefarian
 			name = AL["Nefarian"],
 			npcID = 11583,
@@ -6139,28 +7790,38 @@ data["BlackwingLair"] = {
 				{ 7,  16950 }, -- Breastplate of Ten Storms
 				{ 8,  16958 }, -- Judgement Breastplate
 				{ 9,  16966 }, -- Breastplate of Wrath
-				{ 11, 19003 }, -- Head of Nefarian
-				{ 16, 19360 }, -- Lok'amir il Romathis
-				{ 17, 19363 }, -- Crul'shorukh, Edge of Chaos
-				{ 18, 19364 }, -- Ashkandi, Greatsword of the Brotherhood
-				{ 19, 19356 }, -- Staff of the Shadow Flame
-				{ 21, 19375 }, -- Mish'undare, Circlet of the Mind Flayer
-				{ 22, 19377 }, -- Prestor's Talisman of Connivery
-				{ 23, 19378 }, -- Cloak of the Brood Lord
-				{ 24, 19380 }, -- Therazane's Link
-				{ 25, 19381 }, -- Boots of the Shadow Flame
-				{ 26, 19376 }, -- Archimtiros' Ring of Reckoning
-				{ 27, 19382 }, -- Pure Elementium Band
-				{ 28, 19379 }, -- Neltharion's Tear
-				{ 30, 11938 }, -- Sack of Gems
-				-- Hidden items
-				{ 0, 17962 }, -- Blue Sack of Gems
-				{ 0, 17963 }, -- Green Sack of Gems
-				{ 0, 17964 }, -- Gray Sack of Gems
-				{ 0, 17965 }, -- Yellow Sack of Gems
-				{ 0, 17969 }, -- Red Sack of Gems
+				{ 11,  19003 }, -- Head of Nefarian (Alliance)
+				{ 12,  19002 }, -- Head of Nefarian (Horde)
+				{ 13,  19383 }, -- Master Dragonslayer's Medallion
+				{ 14,  19384 }, -- Master Dragonslayer's Ring
+				{ 15,  19366 }, -- Master Dragonslayer's Orb
+				{ 16,  19360 }, -- Lok'amir il Romathis
+				{ 17,  19363 }, -- Crul'shorukh, Edge of Chaos
+				{ 18,  19364 }, -- Ashkandi, Greatsword of the Brotherhood
+				{ 19,  19356 }, -- Staff of the Shadow Flame
+				{ 20,  19375 }, -- Mish'undare, Circlet of the Mind Flayer
+				{ 21,  19377 }, -- Prestor's Talisman of Connivery
+				{ 22,  19378 }, -- Cloak of the Brood Lord
+				{ 23,  19380 }, -- Therazane's Link
+				{ 24,  19381 }, -- Boots of the Shadow Flame
+				{ 25,  19376 }, -- Archimtiros' Ring of Reckoning
+				{ 26,  19382 }, -- Pure Elementium Band
+				{ 27,  19379 }, -- Neltharion's Tear
+				{ 29,  36551 }, -- Black Drake
+				{ 30,  17962 }, -- Blue Sack of Gems
+				{ 31,  47208 },
+				{ 32,  47088 },
+				{ 33,  47286 },
+				{ 34,  47348 },
+				{ 35,  47356 },
+				{ 36,  47138 },
+				{ 37,  47146 },
+				{ 38,  47018 },
+				{ 39,  47026 },
+				{ 40,  47250 },
 			},
 		},
+		
 		{ -- BWLTrashMobs
 			name = AL["Trash"],
 			ExtraList = true,
@@ -6174,10 +7835,12 @@ data["BlackwingLair"] = {
 				{ 7,  19362 }, -- Doom's Edge
 				{ 8,  19354 }, -- Draconic Avenger
 				{ 9,  19358 }, -- Draconic Maul
-				{ 11, 18562 }, -- Elementium Ore
+				{ 11,  18562 }, -- Elementium Ore
+				{ 12,  19183 }, -- Hourglass Sand
 			},
 		},
-		T2_SET,
+		
+T2_SET,
 	},
 }
 
@@ -6203,10 +7866,46 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 				{ 5,  21501 }, -- Toughened Silithid Hide Gloves
 				{ 6,  21500 }, -- Belt of the Inquisition
 				{ 7,  21503 }, -- Belt of the Sand Reaver
-				{ 19, 20885 }, -- Qiraji Martial Drape
-				{ 20, 20889 }, -- Qiraji Regal Drape
-				{ 21, 20888 }, -- Qiraji Ceremonial Ring
-				{ 22, 20884 }, -- Qiraji Magisterial Ring
+				{ 16,  20888 }, -- Qiraji Ceremonial Ring
+				{ 17,  20884 }, -- Qiraji Magisterial Ring
+				{ 19,  20885 }, -- Qiraji Martial Drape
+				{ 20,  20889 }, -- Qiraji Regal Drape
+				{ 21,  21402 },
+				{ 22,  21405 },
+				{ 23,  21411 },
+				{ 24,  21417 },
+				{ 25,  21393 },
+				{ 26,  21396 },
+				{ 27,  21399 },
+				{ 28,  21414 },
+				{ 29,  21408 },
+				{ 30,  21394 },
+				{ 31,  21406 },
+				{ 32,  21412 },
+				{ 33,  21415 },
+				{ 34,  21397 },
+				{ 35,  21403 },
+				{ 36,  21400 },
+				{ 37,  21418 },
+				{ 38,  21409 },
+			},
+		},
+		
+		{ -- AQ20Andorov
+			name = AL["Lieutenant General Andorov"],
+			[NORMAL_DIFF] = {
+				{ 1,  22221 }, -- Plans: Obsidian Mail Tunic
+				{ 2,  22219 }, -- Plans: Jagged Obsidian Shield
+				{ 16,  22191 }, -- Obsidian Mail Tunic
+				{ 17,  22198 }, -- Jagged Obsidian Shield
+			},
+		},
+		{ -- AQ20CAPTAIN
+			name = AL["Rajaxx's Captains"],
+			[NORMAL_DIFF] = {
+				{ 1,  21809 }, -- Fury of the Forgotten Swarm
+				{ 2,  21810 }, -- Treads of the Wandering Nomad
+				{ 3,  21806 }, -- Gavel of Qiraji Authority
 			},
 		},
 		{ -- AQ20Rajaxx
@@ -6218,20 +7917,36 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 			[NORMAL_DIFF] = {
 				{ 1,  21493 }, -- Boots of the Vanguard
 				{ 2,  21492 }, -- Manslayer of the Qiraji
-				{ 4,  21496 }, -- Bracers of Qiraji Command
-				{ 5,  21494 }, -- Southwind's Grasp
-				{ 6,  21495 }, -- Legplates of the Qiraji Command
-				{ 7,  21497 }, -- Boots of the Qiraji General
-				{ 9,  "INV_Box_01", nil, AL["Trash"] },
-				{ 10,  21810 }, -- Treads of the Wandering Nomad
-				{ 11,  21809 }, -- Fury of the Forgotten Swarm
-				{ 12,  21806 }, -- Gavel of Qiraji Authority
-				{ 19, 20885 }, -- Qiraji Martial Drape
-				{ 20, 20889 }, -- Qiraji Regal Drape
-				{ 21, 20888 }, -- Qiraji Ceremonial Ring
-				{ 22, 20884 }, -- Qiraji Magisterial Ring
+				{ 3,  81004 }, -- Sandswept Obsidian Dagger
+				{ 5,  21496 }, -- Bracers of Qiraji Command
+				{ 6,  21494 }, -- Southwind's Grasp
+				{ 7,  21495 }, -- Legplates of the Qiraji Command
+				{ 8,  21497 }, -- Boots of the Qiraji General
+				{ 16,  20888 }, -- Qiraji Ceremonial Ring
+				{ 17,  20884 }, -- Qiraji Magisterial Ring
+				{ 19,  20885 }, -- Qiraji Martial Drape
+				{ 20,  20889 }, -- Qiraji Regal Drape
+				{ 21,  21402 },
+				{ 22,  21405 },
+				{ 23,  21411 },
+				{ 24,  21417 },
+				{ 25,  21393 },
+				{ 26,  21396 },
+				{ 27,  21399 },
+				{ 28,  21414 },
+				{ 29,  21408 },
+				{ 30,  21394 },
+				{ 31,  21406 },
+				{ 32,  21412 },
+				{ 33,  21415 },
+				{ 34,  21397 },
+				{ 35,  21403 },
+				{ 36,  21400 },
+				{ 37,  21418 },
+				{ 38,  21409 },
 			},
 		},
+		
 		{ -- AQ20Moam
 			name = AL["Moam"],
 			npcID = 15340,
@@ -6247,19 +7962,40 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 				{ 7,  21468 }, -- Mantle of Maz'Nadir
 				{ 8,  21474 }, -- Chitinous Shoulderguards
 				{ 9,  21470 }, -- Cloak of the Savior
-				{ 10, 21469 }, -- Gauntlets of Southwind
-				{ 11, 21476 }, -- Obsidian Scaled Leggings
-				{ 12, 21475 }, -- Legplates of the Destroyer
-				{ 13, 21477 }, -- Ring of Fury
-				{ 14, 21473 }, -- Eye of Moam
-				{ 16, 20890 }, -- Qiraji Ornate Hilt
-				{ 17, 20886 }, -- Qiraji Spiked Hilt
-				{ 21, 20888 }, -- Qiraji Ceremonial Ring
-				{ 22, 20884 }, -- Qiraji Magisterial Ring
-				{ 24, 22220 }, -- Plans: Black Grasp of the Destroyer
-				--{ 24, 22194 }, -- Black Grasp of the Destroyer
+				{ 10,  21469 }, -- Gauntlets of Southwind
+				{ 11,  21476 }, -- Obsidian Scaled Leggings
+				{ 12,  21475 }, -- Legplates of the Destroyer
+				{ 13,  21477 }, -- Ring of Fury
+				{ 14,  21473 }, -- Eye of Moam
+				{ 16,  83005 }, -- Perfect Obsidian Shard
+				{ 17,  42169 }, -- Bursting Mana Shard
+				{ 19,  20888 }, -- Qiraji Ceremonial Ring
+				{ 20,  20884 }, -- Qiraji Magisterial Ring
+				{ 22,  22220 }, -- Plans: Black Grasp of the Destroyer
+				{ 23,  22194 }, -- Black Grasp of the Destroyer
+				{ 25,  20890 }, -- Qiraji Ornate Hilt
+				{ 26,  20886 }, -- Qiraji Spiked Hilt
+				{ 27,  21402 },
+				{ 28,  21405 },
+				{ 29,  21411 },
+				{ 30,  21417 },
+				{ 31,  21393 },
+				{ 32,  21396 },
+				{ 33,  21399 },
+				{ 34,  21414 },
+				{ 35,  21408 },
+				{ 36,  21410 },
+				{ 37,  21413 },
+				{ 38,  21416 },
+				{ 39,  21407 },
+				{ 40,  21392 },
+				{ 41,  21395 },
+				{ 42,  21401 },
+				{ 43,  21404 },
+				{ 44,  21398 },
 			},
 		},
+		
 		{ -- AQ20Buru
 			name = AL["Buru the Gorger"],
 			npcID = 15370,
@@ -6267,21 +8003,49 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 			DisplayIDs = {{15654}},
 			AtlasMapBossID = 4,
 			[NORMAL_DIFF] = {
-				{ 1,  21487, [ATLASLOOT_IT_ALLIANCE] = 21486 }, -- Slimy Scaled Gauntlets
-				--{ 2,  21486 }, -- Gloves of the Swarm
-				{ 2,  21485 }, -- Buru's Skull Fragment
+				{ 1,  21487 }, -- Slimy Scaled Gauntlets
+				{ 2,  21486 }, -- Gloves of the Swarm
+				{ 3,  21485 }, -- Buru's Skull Fragment
 				{ 5,  21491 }, -- Scaled Bracers of the Gorger
 				{ 6,  21489 }, -- Quicksand Waders
 				{ 7,  21490 }, -- Slime Kickers
 				{ 8,  21488 }, -- Fetish of Chitinous Spikes
-				{ 16, 20890 }, -- Qiraji Ornate Hilt
-				{ 17, 20886 }, -- Qiraji Spiked Hilt
-				{ 20, 20885 }, -- Qiraji Martial Drape
-				{ 21, 20889 }, -- Qiraji Regal Drape
-				{ 22, 20888 }, -- Qiraji Ceremonial Ring
-				{ 23, 20884 }, -- Qiraji Magisterial Ring
+				{ 16,  20888 }, -- Qiraji Ceremonial Ring
+				{ 17,  20884 }, -- Qiraji Magisterial Ring
+				{ 19,  20885 }, -- Qiraji Martial Drape
+				{ 20,  20889 }, -- Qiraji Regal Drape
+				{ 22,  20890 }, -- Qiraji Ornate Hilt
+				{ 23,  20886 }, -- Qiraji Spiked Hilt
+				{ 24,  21402 },
+				{ 25,  21405 },
+				{ 26,  21411 },
+				{ 27,  21417 },
+				{ 28,  21393 },
+				{ 29,  21396 },
+				{ 30,  21399 },
+				{ 31,  21414 },
+				{ 32,  21408 },
+				{ 33,  21394 },
+				{ 34,  21406 },
+				{ 35,  21412 },
+				{ 36,  21415 },
+				{ 37,  21397 },
+				{ 38,  21403 },
+				{ 39,  21400 },
+				{ 40,  21418 },
+				{ 41,  21409 },
+				{ 42,  21410 },
+				{ 43,  21413 },
+				{ 44,  21416 },
+				{ 45,  21407 },
+				{ 46,  21392 },
+				{ 47,  21395 },
+				{ 48,  21401 },
+				{ 49,  21404 },
+				{ 50,  21398 },
 			},
 		},
+		
 		{ -- AQ20Ayamiss
 			name = AL["Ayamiss the Hunter"],
 			npcID = 15369,
@@ -6297,14 +8061,42 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 				{ 7,  21482 }, -- Boots of the Fiery Sands
 				{ 8,  21481 }, -- Boots of the Desert Protector
 				{ 9,  21483 }, -- Ring of the Desert Winds
-				{ 16, 20890 }, -- Qiraji Ornate Hilt
-				{ 17, 20886 }, -- Qiraji Spiked Hilt
-				{ 20, 20885 }, -- Qiraji Martial Drape
-				{ 21, 20889 }, -- Qiraji Regal Drape
-				{ 22, 20888 }, -- Qiraji Ceremonial Ring
-				{ 23, 20884 }, -- Qiraji Magisterial Ring
+				{ 16,  20888 }, -- Qiraji Ceremonial Ring
+				{ 17,  20884 }, -- Qiraji Magisterial Ring
+				{ 19,  20885 }, -- Qiraji Martial Drape
+				{ 20,  20889 }, -- Qiraji Regal Drape
+				{ 22,  20890 }, -- Qiraji Ornate Hilt
+				{ 23,  20886 }, -- Qiraji Spiked Hilt
+				{ 24,  21402 },
+				{ 25,  21405 },
+				{ 26,  21411 },
+				{ 27,  21417 },
+				{ 28,  21393 },
+				{ 29,  21396 },
+				{ 30,  21399 },
+				{ 31,  21414 },
+				{ 32,  21408 },
+				{ 33,  21394 },
+				{ 34,  21406 },
+				{ 35,  21412 },
+				{ 36,  21415 },
+				{ 37,  21397 },
+				{ 38,  21403 },
+				{ 39,  21400 },
+				{ 40,  21418 },
+				{ 41,  21409 },
+				{ 42,  21410 },
+				{ 43,  21413 },
+				{ 44,  21416 },
+				{ 45,  21407 },
+				{ 46,  21392 },
+				{ 47,  21395 },
+				{ 48,  21401 },
+				{ 49,  21404 },
+				{ 50,  21398 },
 			},
 		},
+		
 		{ -- AQ20Ossirian
 			name = AL["Ossirian the Unscarred"],
 			npcID = 15339,
@@ -6313,25 +8105,38 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 			AtlasMapBossID = 6,
 			[NORMAL_DIFF] = {
 				{ 1,  21460 }, -- Helm of Domination
-				{ 2,  21454, [ATLASLOOT_IT_ALLIANCE] = 21453 }, -- Runic Stone Shoulders
-				--{ 3,  21453 }, -- Mantle of the Horusath
-				{ 3,  21456 }, -- Sandstorm Cloak
-				{ 4,  21464 }, -- Shackles of the Unscarred
-				{ 5,  21457 }, -- Bracers of Brutality
-				{ 6,  21462 }, -- Gloves of Dark Wisdom
-				{ 7,  21458 }, -- Gauntlets of New Life
-				{ 8,  21463 }, -- Ossirian's Binding
-				{ 9, 21461 }, -- Leggings of the Black Blizzard
-				{ 10, 21459 }, -- Crossbow of Imminent Doom
-				{ 11, 21715 }, -- Sand Polished Hammer
-				{ 12, 21452 }, -- Staff of the Ruins
-				{ 16, 20890 }, -- Qiraji Ornate Hilt
-				{ 17, 20886 }, -- Qiraji Spiked Hilt
-				{ 20, 20888 }, -- Qiraji Ceremonial Ring
-				{ 21, 20884 }, -- Qiraji Magisterial Ring
-				{ 23, 21220 }, -- Head of Ossirian the Unscarred
+				{ 2,  21454 }, -- Runic Stone Shoulders
+				{ 3,  21453 }, -- Mantle of the Horusath
+				{ 4,  21456 }, -- Sandstorm Cloak
+				{ 5,  21464 }, -- Shackles of the Unscarred
+				{ 6,  21457 }, -- Bracers of Brutality
+				{ 7,  21462 }, -- Gloves of Dark Wisdom
+				{ 8,  21458 }, -- Gauntlets of New Life
+				{ 9,  21463 }, -- Ossirian's Binding
+				{ 10,  21461 }, -- Leggings of the Black Blizzard
+				{ 11,  21459 }, -- Crossbow of Imminent Doom
+				{ 12,  21715 }, -- Sand Polished Hammer
+				{ 13,  21452 }, -- Staff of the Ruins
+				{ 16,  21220 }, -- Head of Ossirian the Unscarred
+				{ 17,  21504 }, -- Charm of the Shifting Sands
+				{ 18,  21507 }, -- Amulet of the Shifting Sands
+				{ 19,  21505 }, -- Choker of the Shifting Sands
+				{ 20,  21506 }, -- Pendant of the Shifting Sands
+				{ 22,  20890 }, -- Qiraji Ornate Hilt
+				{ 23,  20886 }, -- Qiraji Spiked Hilt
+				{ 25,  132 }, -- Plans: Obsidian Belt Buckle
+				{ 26,  21410 },
+				{ 27,  21413 },
+				{ 28,  21416 },
+				{ 29,  21407 },
+				{ 30,  21392 },
+				{ 31,  21395 },
+				{ 32,  21401 },
+				{ 33,  21404 },
+				{ 34,  21398 },
 			},
 		},
+		
 		{ -- AQ20Trash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -6364,6 +8169,7 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 				{ 30, 22202 }, -- Small Obsidian Shard
 			},
 		},
+		
 		{ -- AQ20ClassBooks
 			name = AL["Class books"],
 			ExtraList = true,
@@ -6397,7 +8203,20 @@ data["TheRuinsofAhnQiraj"] = { -- AQ20
 				{ 27, 21297 }, -- Manual of Heroic Strike IX
 			},
 		},
-		AQ_SCARABS,
+		
+		{ -- AQ20Enchants
+			name = AL["AQ Enchants"],
+			[NORMAL_DIFF] = {
+				{ 1,  20728 }, -- Formula: Enchant Gloves - Frost Power
+				{ 2,  20731 }, -- Formula: Enchant Gloves - Superior Agility
+				{ 3,  20734 }, -- Formula: Enchant Cloak - Stealth
+				{ 4,  20729 }, -- Formula: Enchant Gloves - Fire Power
+				{ 5,  20736 }, -- Formula: Enchant Cloak - Dodge
+				{ 6,  20730 }, -- Formula: Enchant Gloves - Healing Power
+				{ 7,  20727 }, -- Formula: Enchant Gloves - Shadow Power
+			},
+		},
+AQ_SCARABS,
 		AQ_ENCHANTS,
 		AQ_OPENING,
 	},
@@ -6427,17 +8246,25 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 6,  21704 }, -- Boots of the Redeemed Prophecy
 				{ 7,  21706 }, -- Boots of the Unwavering Will
 				{ 9,  21702 }, -- Amulet of Foul Warding
-				{ 10, 21700 }, -- Pendant of the Qiraji Guardian
-				{ 11, 21701 }, -- Cloak of Concentrated Hatred
-				{ 12, 21707 }, -- Ring of Swarming Thought
-				{ 13, 21703 }, -- Hammer of Ji'zhi
-				{ 14, 21128 }, -- Staff of the Qiraji Prophets
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
-				{ 19, 22222 }, -- Plans: Thick Obsidian Breastplate
-				--{ 20, 22196 }, -- Thick Obsidian Breastplate
+				{ 10,  21700 }, -- Pendant of the Qiraji Guardian
+				{ 11,  21701 }, -- Cloak of Concentrated Hatred
+				{ 12,  21707 }, -- Ring of Swarming Thought
+				{ 13,  21703 }, -- Hammer of Ji'zhi
+				{ 14,  21128 }, -- Staff of the Qiraji Prophets
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
+				{ 27,  22222 }, -- Plans: Thick Obsidian Breastplate
+				{ 28,  22196 }, -- Thick Obsidian Breastplate
 			},
 		},
+		
 		{ -- AQ40Trio
 			name = AL["Bug Trio"],
 			npcID = {15543, 15544, 15511},
@@ -6471,6 +8298,7 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 27, 21687 }, -- Ukko's Ring of Darkness
 			},
 		},
+		
 		{ -- AQ40Sartura
 			name = AL["Battleguard Sartura"],
 			npcID = 15516,
@@ -6487,14 +8315,22 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 7,  21676 }, -- Leggings of the Festering Swarm
 				{ 8,  21668 }, -- Scaled Leggings of Qiraji Fury
 				{ 9,  21667 }, -- Legplates of Blazing Light
-				{ 10, 21648 }, -- Recomposed Boots
-				{ 11, 21670 }, -- Badge of the Swarmguard
-				{ 12, 21666 }, -- Sartura's Might
-				{ 13, 21673 }, -- Silithid Claw
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
+				{ 10,  21648 }, -- Recomposed Boots
+				{ 11,  21670 }, -- Badge of the Swarmguard
+				{ 12,  21666 }, -- Sartura's Might
+				{ 13,  21673 }, -- Silithid Claw
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
 			},
 		},
+		
 		{ -- AQ40Fankriss
 			name = AL["Fankriss the Unyielding"],
 			npcID = 15510,
@@ -6511,14 +8347,22 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 7,  21645 }, -- Hive Tunneler's Boots
 				{ 8,  21650 }, -- Ancient Qiraji Ripper
 				{ 9,  21635 }, -- Barb of the Sand Reaver
-				{ 11, 21664 }, -- Barbed Choker
-				{ 12, 21647 }, -- Fetish of the Sand Reaver
-				{ 13, 22402 }, -- Libram of Grace
-				{ 14, 22396 }, -- Totem of Life
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
+				{ 11,  21664 }, -- Barbed Choker
+				{ 12,  21647 }, -- Fetish of the Sand Reaver
+				{ 13,  22402 }, -- Libram of Grace
+				{ 14,  22396 }, -- Totem of Life
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
 			},
 		},
+		
 		{ -- AQ40Viscidus
 			name = AL["Viscidus"],
 			npcID = 15299,
@@ -6533,12 +8377,56 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 6,  21677 }, -- Ring of the Qiraji Fury
 				{ 7,  21625 }, -- Scarab Brooch
 				{ 8,  22399 }, -- Idol of Health
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
-				{ 19, 20928 }, -- Qiraji Bindings of Command
-				{ 20, 20932 }, -- Qiraji Bindings of Dominance
+				{ 10,  20928 }, -- Qiraji Bindings of Command
+				{ 11,  20932 }, -- Qiraji Bindings of Dominance
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
+				{ 26,  21330 },
+				{ 27,  21367 },
+				{ 28,  21361 },
+				{ 29,  21350 },
+				{ 30,  47215 },
+				{ 31,  21333 },
+				{ 32,  21365 },
+				{ 33,  21359 },
+				{ 34,  21349 },
+				{ 35,  47218 },
+				{ 36,  21391 },
+				{ 37,  47033 },
+				{ 38,  47038 },
+				{ 39,  21376 },
+				{ 40,  47153 },
+				{ 41,  47158 },
+				{ 42,  21345 },
+				{ 43,  47095 },
+				{ 44,  21335 },
+				{ 45,  47293 },
+				{ 46,  21354 },
+				{ 47,  47363 },
+				{ 48,  47368 },
+				{ 49,  21388 },
+				{ 50,  47036 },
+				{ 51,  47041 },
+				{ 52,  21373 },
+				{ 53,  47156 },
+				{ 54,  47161 },
+				{ 55,  21344 },
+				{ 56,  47098 },
+				{ 57,  21338 },
+				{ 58,  47296 },
+				{ 59,  21355 },
+				{ 60,  47366 },
+				{ 61,  47371 },
 			},
 		},
+		
 		{ -- AQ40Huhuran
 			name = AL["Princess Huhuran"],
 			npcID = 15509,
@@ -6552,12 +8440,56 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 4,  21617 }, -- Wasphide Gauntlets
 				{ 5,  21620 }, -- Ring of the Martyr
 				{ 6,  21616 }, -- Huhuran's Stinger
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
-				{ 19, 20928 }, -- Qiraji Bindings of Command
-				{ 20, 20932 }, -- Qiraji Bindings of Dominance
+				{ 9,  20928 }, -- Qiraji Bindings of Command
+				{ 10,  20932 }, -- Qiraji Bindings of Dominance
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
+				{ 26,  21330 },
+				{ 27,  21367 },
+				{ 28,  21361 },
+				{ 29,  21350 },
+				{ 30,  47215 },
+				{ 31,  21333 },
+				{ 32,  21365 },
+				{ 33,  21359 },
+				{ 34,  21349 },
+				{ 35,  47218 },
+				{ 36,  21391 },
+				{ 37,  47033 },
+				{ 38,  47038 },
+				{ 39,  21376 },
+				{ 40,  47153 },
+				{ 41,  47158 },
+				{ 42,  21345 },
+				{ 43,  47095 },
+				{ 44,  21335 },
+				{ 45,  47293 },
+				{ 46,  21354 },
+				{ 47,  47363 },
+				{ 48,  47368 },
+				{ 49,  21388 },
+				{ 50,  47036 },
+				{ 51,  47041 },
+				{ 52,  21373 },
+				{ 53,  47156 },
+				{ 54,  47161 },
+				{ 55,  21344 },
+				{ 56,  47098 },
+				{ 57,  21338 },
+				{ 58,  47296 },
+				{ 59,  21355 },
+				{ 60,  47366 },
+				{ 61,  47371 },
 			},
 		},
+		
 		{ -- AQ40Emperors
 			name = AL["Twin Emperors"],
 			npcID = {15275, 15276},
@@ -6565,7 +8497,6 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 			DisplayIDs = {{15761},{15778}},
 			AtlasMapBossID = 7,
 			[NORMAL_DIFF] = {
-				{ 1, "INV_Box_01", nil, AL["Emperor Vek'lor"], nil },
 				{ 2,  20930 }, -- Vek'lor's Diadem
 				{ 3,  21602 }, -- Qiraji Execution Bracers
 				{ 4,  21599 }, -- Vek'lor's Gloves of Devastation
@@ -6574,20 +8505,45 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 7,  21601 }, -- Ring of Emperor Vek'lor
 				{ 8,  21597 }, -- Royal Scepter of Vek'lor
 				{ 9,  20735 }, -- Formula: Enchant Cloak - Subtlety
-				{ 12, 21232 }, -- Imperial Qiraji Armaments
-				{ 16, "INV_Box_01", nil, AL["Emperor Vek'nilash"], nil },
-				{ 17, 20926 }, -- Vek'nilash's Circlet
-				{ 18, 21608 }, -- Amulet of Vek'nilash
-				{ 19, 21604 }, -- Bracelets of Royal Redemption
-				{ 20, 21605 }, -- Gloves of the Hidden Temple
-				{ 21, 21609 }, -- Regenerating Belt of Vek'nilash
-				{ 22, 21607 }, -- Grasp of the Fallen Emperor
-				{ 23, 21606 }, -- Belt of the Fallen Emperor
-				{ 24, 21679 }, -- Kalimdor's Revenge
-				{ 25, 20726 }, -- Formula: Enchant Gloves - Threat
-				{ 27, 21237 }, -- Imperial Qiraji Regalia
+				{ 11,  21232 }, -- Imperial Qiraji Armaments
+				{ 12,  21242 }, -- Blessed Qiraji War Axe
+				{ 13,  21244 }, -- Blessed Qiraji Pugio
+				{ 14,  21272 }, -- Blessed Qiraji Musket
+				{ 15,  21269 }, -- Blessed Qiraji Bulwark
+				{ 17,  20926 }, -- Vek'nilash's Circlet
+				{ 18,  21608 }, -- Amulet of Vek'nilash
+				{ 19,  21604 }, -- Bracelets of Royal Redemption
+				{ 20,  21605 }, -- Gloves of the Hidden Temple
+				{ 21,  21609 }, -- Regenerating Belt of Vek'nilash
+				{ 22,  21607 }, -- Grasp of the Fallen Emperor
+				{ 23,  21606 }, -- Belt of the Fallen Emperor
+				{ 24,  21679 }, -- Kalimdor's Revenge
+				{ 25,  20726 }, -- Formula: Enchant Gloves - Threat
+				{ 27,  21237 }, -- Imperial Qiraji Regalia
+				{ 28,  21268 }, -- Blessed Qiraji War Hammer
+				{ 29,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 30,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 31,  21387 },
+				{ 32,  47032 },
+				{ 33,  47037 },
+				{ 34,  21366 },
+				{ 35,  21360 },
+				{ 36,  21372 },
+				{ 37,  47152 },
+				{ 38,  47157 },
+				{ 39,  21353 },
+				{ 40,  47362 },
+				{ 41,  47367 },
+				{ 42,  21329 },
+				{ 43,  21348 },
+				{ 44,  47214 },
+				{ 45,  21347 },
+				{ 46,  47094 },
+				{ 47,  21337 },
+				{ 48,  47292 },
 			},
 		},
+		
 		{ -- AQ40Ouro
 			name = AL["Ouro"],
 			npcID = 15517,
@@ -6601,12 +8557,44 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 4,  23570 }, -- Jom Gabbar
 				{ 5,  21610 }, -- Wormscale Blocker
 				{ 6,  23557 }, -- Larvae of the Great Worm
-				{ 16, 21237 }, -- Imperial Qiraji Regalia
-				{ 17, 21232 }, -- Imperial Qiraji Armaments
-				{ 19,  20927 }, -- Ouro's Intact Hide
-				{ 20,  20931 }, -- Skin of the Great Sandworm
+				{ 7,  21613 }, -- Wormhide Boots
+				{ 8,  21612 }, -- Wormscale Stompers
+				{ 10,  21614 }, -- Wormhide Protector
+				{ 11,  55554 }, -- Carapace Handguards
+				{ 12,  55553 }, -- Gloves of the Primordial Burrower
+				{ 13,  55555 }, -- Ivonor, Maiden's Mallet
+				{ 16,  21237 }, -- Imperial Qiraji Regalia
+				{ 17,  21268 }, -- Blessed Qiraji War Hammer
+				{ 18,  21273 }, -- Blessed Qiraji Acolyte Staff
+				{ 19,  21275 }, -- Blessed Qiraji Augur Staff
+				{ 21,  21232 }, -- Imperial Qiraji Armaments
+				{ 22,  21242 }, -- Blessed Qiraji War Axe
+				{ 23,  21244 }, -- Blessed Qiraji Pugio
+				{ 24,  21272 }, -- Blessed Qiraji Musket
+				{ 25,  21269 }, -- Blessed Qiraji Bulwark
+				{ 27,  20927 }, -- Ouro's Intact Hide
+				{ 28,  20931 }, -- Skin of the Great Sandworm
+				{ 29,  21332 },
+				{ 30,  21362 },
+				{ 31,  21352 },
+				{ 32,  47217 },
+				{ 33,  21346 },
+				{ 34,  47097 },
+				{ 35,  21390 },
+				{ 36,  47035 },
+				{ 37,  47040 },
+				{ 38,  21368 },
+				{ 39,  21375 },
+				{ 40,  47155 },
+				{ 41,  47160 },
+				{ 42,  21336 },
+				{ 43,  47295 },
+				{ 44,  21356 },
+				{ 45,  47365 },
+				{ 46,  47370 },
 			},
 		},
+		
 		{ -- AQ40CThun
 			name = AL["C'Thun"],
 			npcID = 15727,
@@ -6623,34 +8611,125 @@ data["TheTempleofAhnQiraj"] = { -- AQ40
 				{ 7,  21585 }, -- Dark Storm Gauntlets
 				{ 8,  21581 }, -- Gauntlets of Annihilation
 				{ 9,  21596 }, -- Ring of the Godslayer
-				{ 10, 21579 }, -- Vanquished Tentacle of C'Thun
-				{ 11, 21839 }, -- Scepter of the False Prophet
-				{ 12, 21126 }, -- Death's Sting
-				{ 13, 21134 }, -- Dark Edge of Insanity
-				{ 16, 20929 }, -- Carapace of the Old God
-				{ 17, 20933 }, -- Husk of the Old God
-				{ 19, 21221 }, -- Eye of C'Thun
-				{ 21, 22734 }, -- Base of Atiesh
+				{ 10,  21579 }, -- Vanquished Tentacle of C'Thun
+				{ 11,  21839 }, -- Scepter of the False Prophet
+				{ 12,  21126 }, -- Death's Sting
+				{ 13,  21134 }, -- Dark Edge of Insanity
+				{ 14,  60003 }, -- Remnants of an Old God
+				{ 15,  41077 }, -- Yshgo'lar, Cowl of Fanatical Devotion
+				{ 16,  20929 }, -- Carapace of the Old God
+				{ 17,  20933 }, -- Husk of the Old God
+				{ 19,  21221 }, -- Eye of C'Thun
+				{ 20,  21712 }, -- Amulet of the Fallen God
+				{ 21,  21710 }, -- Cloak of the Fallen God
+				{ 22,  21709 }, -- Ring of the Fallen God
+				{ 24,  22734 }, -- Base of Atiesh
+				{ 25,  22631 }, -- Atiesh, Greatstaff of the Guardian
+				{ 26,  22589 }, -- Atiesh, Greatstaff of the Guardian
+				{ 27,  22630 }, -- Atiesh, Greatstaff of the Guardian
+				{ 28,  22632 }, -- Atiesh, Greatstaff of the Guardian
+				{ 29,  21331 },
+				{ 30,  21370 },
+				{ 31,  21364 },
+				{ 32,  21389 },
+				{ 33,  47034 },
+				{ 34,  47039 },
+				{ 35,  21374 },
+				{ 36,  47154 },
+				{ 37,  47159 },
+				{ 38,  21351 },
+				{ 39,  47216 },
+				{ 40,  21343 },
+				{ 41,  47096 },
+				{ 42,  21334 },
+				{ 43,  47294 },
+				{ 44,  21357 },
+				{ 45,  47364 },
+				{ 46,  47369 },
 			},
 		},
+		
 		{ -- AQ40Trash1
 			name = AL["Trash"],
 			ExtraList = true,
 			[NORMAL_DIFF] = {
 				{ 1,  21838 }, -- Garb of Royal Ascension
 				{ 2,  21888 }, -- Gloves of the Immortal
-				{ 3,  21889 }, -- Gloves of the Redeemed Prophecy
-				{ 4,  21856 }, -- Neretzek, The Blood Drinker
-				{ 5,  21837 }, -- Anubisath Warhammer
-				{ 6,  21836 }, -- Ritssyn's Ring of Chaos
-				{ 7,  21891 }, -- Shard of the Fallen Star
-				{ 16, 21218 }, -- Blue Qiraji Resonating Crystal
-				{ 17, 21324 }, -- Yellow Qiraji Resonating Crystal
-				{ 18, 21323 }, -- Green Qiraji Resonating Crystal
-				{ 19, 21321 }, -- Red Qiraji Resonating Crystal
+				{ 3,  21890 }, -- Gloves of the Fallen Prophet
+				{ 4,  21889 }, -- Gloves of the Redeemed Prophecy
+				{ 5,  21856 }, -- Neretzek, The Blood Drinker
+				{ 6,  21837 }, -- Anubisath Warhammer
+				{ 7,  21836 }, -- Ritssyn's Ring of Chaos
+				{ 8,  21891 }, -- Shard of the Fallen Star
+				{ 16,  21218 }, -- Blue Qiraji Resonating Crystal
+				{ 17,  21324 }, -- Yellow Qiraji Resonating Crystal
+				{ 18,  21323 }, -- Green Qiraji Resonating Crystal
+				{ 19,  21321 }, -- Red Qiraji Resonating Crystal
 			},
 		},
-		AQ_SCARABS,
+		
+		{ -- AQ40Trash2
+			name = AL["Trash Mobs"],
+			[NORMAL_DIFF] = {
+				{ 1,  20876 }, -- Idol of Death
+				{ 2,  20879 }, -- Idol of Life
+				{ 3,  20875 }, -- Idol of Night
+				{ 4,  20878 }, -- Idol of Rebirth
+				{ 5,  20881 }, -- Idol of Strife
+				{ 6,  20877 }, -- Idol of the Sage
+				{ 7,  20874 }, -- Idol of the Sun
+				{ 8,  20882 }, -- Idol of War
+				{ 10,  21762 }, -- Greater Scarab Coffer Key
+				{ 12,  21156 }, -- Scarab Bag
+				{ 14,  21230 }, -- Ancient Qiraji Artifact
+				{ 16,  20864 }, -- Bone Scarab
+				{ 17,  20861 }, -- Bronze Scarab
+				{ 18,  20863 }, -- Clay Scarab
+				{ 19,  20862 }, -- Crystal Scarab
+				{ 20,  20859 }, -- Gold Scarab
+				{ 21,  20865 }, -- Ivory Scarab
+				{ 22,  20860 }, -- Silver Scarab
+				{ 23,  20858 }, -- Stone Scarab
+				{ 26,  22203 }, -- Large Obsidian Shard
+				{ 27,  22202 }, -- Small Obsidian Shard
+				{ 29,  21229 }, -- Qiraji Lord's Insignia
+			},
+		},
+		{ -- AQEnchants
+			name = AL["AQ Enchants"],
+			[NORMAL_DIFF] = {
+				{ 1,  20728 }, -- Formula: Enchant Gloves - Frost Power
+				{ 2,  20731 }, -- Formula: Enchant Gloves - Superior Agility
+				{ 3,  20734 }, -- Formula: Enchant Cloak - Stealth
+				{ 4,  20729 }, -- Formula: Enchant Gloves - Fire Power
+				{ 5,  20736 }, -- Formula: Enchant Cloak - Dodge
+				{ 6,  20730 }, -- Formula: Enchant Gloves - Healing Power
+				{ 7,  20727 }, -- Formula: Enchant Gloves - Shadow Power
+			},
+		},
+		{ -- AQOpening
+			name = AL["AQ Opening Quest Chain"],
+			[NORMAL_DIFF] = {
+				{ 1,  21138 }, -- Red Scepter Shard
+				{ 2,  21529 }, -- Amulet of Shadow Shielding
+				{ 3,  21530 }, -- Onyx Embedded Leggings
+				{ 5,  21139 }, -- Green Scepter Shard
+				{ 6,  21531 }, -- Drake Tooth Necklace
+				{ 7,  21532 }, -- Drudge Boots
+				{ 9,  21137 }, -- Blue Scepter Shard
+				{ 10,  21517 }, -- Gnomish Turban of Psychic Might
+				{ 11,  21527 }, -- Darkwater Robes
+				{ 12,  21526 }, -- Band of Icy Depths
+				{ 13,  21025 }, -- Recipe: Dirge's Kickin' Chimaerok Chops
+				{ 16,  21175 }, -- The Scepter of the Shifting Sands
+				{ 17,  21176 }, -- Black Qiraji Resonating Crystal
+				{ 18,  21523 }, -- Fang of Korialstrasz
+				{ 19,  21521 }, -- Runesword of the Red
+				{ 20,  21522 }, -- Shadowsong's Sorrow
+				{ 21,  21520 }, -- Ravencrest's Legacy
+			},
+		},
+AQ_SCARABS,
 		AQ_ENCHANTS,
 		AQ_OPENING,
 	},
@@ -6665,185 +8744,6 @@ data["Naxxramas"] = {
 	LoadDifficulty = RAID40_DIFF,
 	ContentPhase = 6,
 	items = {
-		-- The Arachnid Quarter
-		{ -- NAXAnubRekhan
-			name = AL["Anub'Rekhan"],
-			npcID = 15956,
-			Level = 999,
-			DisplayIDs = {{15931}},
-			AtlasMapBossID = BLUE.."1",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22369 }, -- Desecrated Bindings
-				{ 5,  22362 }, -- Desecrated Wristguards
-				{ 6,  22355 }, -- Desecrated Bracers
-				{ 8,  22935 }, -- Touch of Frost
-				{ 9,  22938 }, -- Cryptfiend Silk Cloak
-				{ 10, 22936 }, -- Wristguards of Vengeance
-				{ 11, 22939 }, -- Band of Unanswered Prayers
-				{ 12, 22937 }, -- Gem of Nerubis
-			},
-		},
-		{ -- NAXGrandWidowFaerlina
-			name = AL["Grand Widow Faerlina"],
-			npcID = 15953,
-			Level = 999,
-			DisplayIDs = {{15940}},
-			AtlasMapBossID = BLUE.."2",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22369 }, -- Desecrated Bindings
-				{ 5,  22362 }, -- Desecrated Wristguards
-				{ 6,  22355 }, -- Desecrated Bracers
-				{ 8,  22943 }, -- Malice Stone Pendant
-				{ 9,  22941 }, -- Polar Shoulder Pads
-				{ 10, 22940 }, -- Icebane Pauldrons
-				{ 11, 22942 }, -- The Widow's Embrace
-				{ 12, 22806 }, -- Widow's Remorse
-			},
-		},
-		{ -- NAXMaexxna
-			name = AL["Maexxna"],
-			npcID = 15952,
-			Level = 999,
-			DisplayIDs = {{15928}},
-			AtlasMapBossID = BLUE.."3",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22371 }, -- Desecrated Gloves
-				{ 5,  22364 }, -- Desecrated Handguards
-				{ 6,  22357 }, -- Desecrated Gauntlets
-				{ 8,  22947 }, -- Pendant of Forgotten Names
-				{ 9,  23220 }, -- Crystal Webbed Robe
-				{ 10, 22954 }, -- Kiss of the Spider
-				{ 11, 22807 }, -- Wraith Blade
-				{ 12, 22804 }, -- Maexxna's Fang
-			},
-		},
-		-- The Plague Quarter
-		{ -- NAXNoththePlaguebringer
-			name = AL["Noth the Plaguebringer"],
-			npcID = 15954,
-			Level = 999,
-			DisplayIDs = {{16590}},
-			AtlasMapBossID = PURP.."1",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22370 }, -- Desecrated Belt
-				{ 5,  22363 }, -- Desecrated Girdle
-				{ 6,  22356 }, -- Desecrated Waistguard
-				{ 8,  23030 }, -- Cloak of the Scourge
-				{ 9,  23031 }, -- Band of the Inevitable
-				{ 10, 23028 }, -- Hailstone Band
-				{ 11, 23029 }, -- Noth's Frigid Heart
-				{ 12, 23006 }, -- Libram of Light
-				{ 13, 23005 }, -- Totem of Flowing Water
-				{ 14, 22816 }, -- Hatchet of Sundered Bone
-			},
-		},
-		{ -- NAXHeigantheUnclean
-			name = AL["Heigan the Unclean"],
-			npcID = 15936,
-			Level = 999,
-			DisplayIDs = {{16309}},
-			AtlasMapBossID = PURP.."2",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22370 }, -- Desecrated Belt
-				{ 5,  22363 }, -- Desecrated Girdle
-				{ 6,  22356 }, -- Desecrated Waistguard
-				{ 8,  23035 }, -- Preceptor's Hat
-				{ 9,  23033 }, -- Icy Scale Coif
-				{ 10, 23019 }, -- Icebane Helmet
-				{ 11, 23036 }, -- Necklace of Necropsy
-				{ 12, 23068 }, -- Legplates of Carnage
-			},
-		},
-		{ -- NAXLoatheb
-			name = AL["Loatheb"],
-			npcID = 16011,
-			Level = 999,
-			DisplayIDs = {{16110}},
-			AtlasMapBossID = PURP.."3",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22366 }, -- Desecrated Leggings
-				{ 5,  22359 }, -- Desecrated Legguards
-				{ 6,  22352 }, -- Desecrated Legplates
-				{ 8,  23038 }, -- Band of Unnatural Forces
-				{ 9,  23037 }, -- Ring of Spiritual Fervor
-				{ 10, 23042 }, -- Loatheb's Reflection
-				{ 11, 23039 }, -- The Eye of Nerub
-				{ 12, 22800 }, -- Brimstone Staff
-			},
-		},
-		-- The Military Quarter
-		{ -- NAXInstructorRazuvious
-			name = AL["Instructor Razuvious"],
-			npcID = 16061,
-			Level = 999,
-			DisplayIDs = {{16582}},
-			AtlasMapBossID = _RED.."1",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22372 }, -- Desecrated Sandals
-				{ 5,  22365 }, -- Desecrated Boots
-				{ 6,  22358 }, -- Desecrated Sabatons
-				{ 8,  23017 }, -- Veil of Eclipse
-				{ 9,  23219 }, -- Girdle of the Mentor
-				{ 10, 23018 }, -- Signet of the Fallen Defender
-				{ 11, 23004 }, -- Idol of Longevity
-				{ 12, 23009 }, -- Wand of the Whispering Dead
-				{ 13, 23014 }, -- Iblis, Blade of the Fallen Seraph
-			},
-		},
-		{ -- NAXGothiktheHarvester
-			name = AL["Gothik the Harvester"],
-			npcID = 16060,
-			Level = 999,
-			DisplayIDs = {{16279}},
-			AtlasMapBossID = _RED.."2",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22372 }, -- Desecrated Sandals
-				{ 5,  22365 }, -- Desecrated Boots
-				{ 6,  22358 }, -- Desecrated Sabatons
-				{ 8,  23032 }, -- Glacial Headdress
-				{ 9,  23020 }, -- Polar Helmet
-				{ 10, 23023 }, -- Sadist's Collar
-				{ 11, 23021 }, -- The Soul Harvester's Bindings
-				{ 12, 23073 }, -- Boots of Displacement
-			},
-		},
-		{ -- NAXTheFourHorsemen
-			name = AL["The Four Horsemen"],
-			npcID = {16064, 16065, 16062, 16063},
-			Level = 999,
-			DisplayIDs = {{16155},{16153},{16139},{16154}},
-			AtlasMapBossID = _RED.."3",
-			[NORMAL_DIFF] = {
-				{ 1,  22726 }, -- Splinter of Atiesh
-				{ 2,  22727 }, -- Frame of Atiesh
-				{ 4,  22351 }, -- Desecrated Robe
-				{ 5,  22350 }, -- Desecrated Tunic
-				{ 6,  22349 }, -- Desecrated Breastplate
-				{ 8,  23071 }, -- Leggings of Apocalypse
-				{ 9,  23025 }, -- Seal of the Damned
-				{ 10, 23027 }, -- Warmth of Forgiveness
-				{ 11, 22811 }, -- Soulstring
-				{ 12, 22809 }, -- Maul of the Redeemed Crusader
-				{ 13, 22691 }, -- Corrupted Ashbringer
-			},
-		},
-		-- The Construct Quarter
 		{ -- NAXPatchwerk
 			name = AL["Patchwerk"],
 			npcID = 16028,
@@ -6858,11 +8758,31 @@ data["Naxxramas"] = {
 				{ 6,  22354 }, -- Desecrated Pauldrons
 				{ 8,  22960 }, -- Cloak of Suturing
 				{ 9,  22961 }, -- Band of Reanimation
-				{ 10, 22820 }, -- Wand of Fates
-				{ 11, 22818 }, -- The Plague Bearer
-				{ 12, 22815 }, -- Severance
+				{ 10,  22820 }, -- Wand of Fates
+				{ 11,  22818 }, -- The Plague Bearer
+				{ 12,  22815 }, -- Severance
+				{ 13,  22515 },
+				{ 14,  47220 },
+				{ 15,  22499 },
+				{ 16,  47100 },
+				{ 17,  22507 },
+				{ 18,  47298 },
+				{ 19,  22429 },
+				{ 20,  47043 },
+				{ 21,  47052 },
+				{ 22,  22467 },
+				{ 23,  47163 },
+				{ 24,  47172 },
+				{ 25,  22439 },
+				{ 26,  22491 },
+				{ 27,  47373 },
+				{ 28,  47382 },
+				{ 29,  22419 },
+				{ 30,  47262 },
+				{ 31,  22479 },
 			},
 		},
+		
 		{ -- NAXGrobbulus
 			name = AL["Grobbulus"],
 			npcID = 15931,
@@ -6877,11 +8797,31 @@ data["Naxxramas"] = {
 				{ 6,  22354 }, -- Desecrated Pauldrons
 				{ 8,  22968 }, -- Glacial Mantle
 				{ 9,  22967 }, -- Icy Scale Spaulders
-				{ 10, 22810 }, -- Toxin Injector
-				{ 11, 22803 }, -- Midnight Haze
-				{ 12, 22988 }, -- The End of Dreams
+				{ 10,  22810 }, -- Toxin Injector
+				{ 11,  22803 }, -- Midnight Haze
+				{ 12,  22988 }, -- The End of Dreams
+				{ 13,  22515 },
+				{ 14,  47220 },
+				{ 15,  22499 },
+				{ 16,  47100 },
+				{ 17,  22507 },
+				{ 18,  47298 },
+				{ 19,  22429 },
+				{ 20,  47043 },
+				{ 21,  47052 },
+				{ 22,  22467 },
+				{ 23,  47163 },
+				{ 24,  47172 },
+				{ 25,  22439 },
+				{ 26,  22491 },
+				{ 27,  47373 },
+				{ 28,  47382 },
+				{ 29,  22419 },
+				{ 30,  47262 },
+				{ 31,  22479 },
 			},
 		},
+		
 		{ -- NAXGluth
 			name = AL["Gluth"],
 			npcID = 15932,
@@ -6896,20 +8836,95 @@ data["Naxxramas"] = {
 				{ 6,  22994 }, -- Digested Hand of Power
 				{ 7,  23075 }, -- Death's Bargain
 				{ 8,  22813 }, -- Claymore of Unholy Might
-				{ 16, 22368 }, -- Desecrated Shoulderpads
-				{ 17, 22369 }, -- Desecrated Bindings
-				{ 18, 22370 }, -- Desecrated Belt
-				{ 19, 22372 }, -- Desecrated Sandals
-				{ 20, 22361 }, -- Desecrated Spaulders
-				{ 21, 22362 }, -- Desecrated Wristguards
-				{ 22, 22363 }, -- Desecrated Girdle
-				{ 23, 22365 }, -- Desecrated Boots
-				{ 24, 22354 }, -- Desecrated Pauldrons
-				{ 25, 22355 }, -- Desecrated Bracers
-				{ 26, 22356 }, -- Desecrated Waistguard
-				{ 27, 22358 }, -- Desecrated Sabatons
+				{ 16,  22368 }, -- Desecrated Shoulderpads
+				{ 17,  22369 }, -- Desecrated Bindings
+				{ 18,  22370 }, -- Desecrated Belt
+				{ 19,  22372 }, -- Desecrated Sandals
+				{ 20,  22361 }, -- Desecrated Spaulders
+				{ 21,  22362 }, -- Desecrated Wristguards
+				{ 22,  22363 }, -- Desecrated Girdle
+				{ 23,  22365 }, -- Desecrated Boots
+				{ 24,  22354 }, -- Desecrated Pauldrons
+				{ 25,  22355 }, -- Desecrated Bracers
+				{ 26,  22356 }, -- Desecrated Waistguard
+				{ 27,  22358 }, -- Desecrated Sabatons
+				{ 28,  22515 },
+				{ 29,  47220 },
+				{ 30,  22499 },
+				{ 31,  47100 },
+				{ 32,  22507 },
+				{ 33,  47298 },
+				{ 34,  22519 },
+				{ 35,  47222 },
+				{ 36,  22503 },
+				{ 37,  47102 },
+				{ 38,  22511 },
+				{ 39,  22518 },
+				{ 40,  47224 },
+				{ 41,  22502 },
+				{ 42,  47104 },
+				{ 43,  22510 },
+				{ 44,  22516 },
+				{ 45,  47226 },
+				{ 46,  22500 },
+				{ 47,  47106 },
+				{ 48,  22508 },
+				{ 49,  47304 },
+				{ 50,  22429 },
+				{ 51,  47043 },
+				{ 52,  47052 },
+				{ 53,  22467 },
+				{ 54,  47163 },
+				{ 55,  47172 },
+				{ 56,  22439 },
+				{ 57,  22491 },
+				{ 58,  47373 },
+				{ 59,  47382 },
+				{ 60,  22424 },
+				{ 61,  47045 },
+				{ 62,  47054 },
+				{ 63,  22471 },
+				{ 64,  47165 },
+				{ 65,  47174 },
+				{ 66,  22443 },
+				{ 67,  22495 },
+				{ 68,  47375 },
+				{ 69,  47384 },
+				{ 70,  22431 },
+				{ 71,  47047 },
+				{ 72,  47056 },
+				{ 73,  22470 },
+				{ 74,  47167 },
+				{ 75,  47176 },
+				{ 76,  22442 },
+				{ 77,  22494 },
+				{ 78,  47377 },
+				{ 79,  47386 },
+				{ 80,  22430 },
+				{ 81,  47049 },
+				{ 82,  47058 },
+				{ 83,  22468 },
+				{ 84,  47169 },
+				{ 85,  47178 },
+				{ 86,  22440 },
+				{ 87,  22492 },
+				{ 88,  47379 },
+				{ 89,  47388 },
+				{ 90,  22419 },
+				{ 91,  47262 },
+				{ 92,  22479 },
+				{ 93,  22423 },
+				{ 94,  47264 },
+				{ 95,  22483 },
+				{ 96,  22422 },
+				{ 97,  47266 },
+				{ 98,  22482 },
+				{ 99,  22420 },
+				{ 100,  47268 },
+				{ 101,  22480 },
 			},
 		},
+		
 		{ -- NAXThaddius
 			name = AL["Thaddius"],
 			npcID = 15928,
@@ -6924,12 +8939,383 @@ data["Naxxramas"] = {
 				{ 6,  22353 }, -- Desecrated Helmet
 				{ 8,  23000 }, -- Plated Abomination Ribcage
 				{ 9,  23070 }, -- Leggings of Polarity
-				{ 10, 23001 }, -- Eye of Diminution
-				{ 11, 22808 }, -- The Castigator
-				{ 12, 22801 }, -- Spire of Twilight
+				{ 10,  23001 }, -- Eye of Diminution
+				{ 11,  22808 }, -- The Castigator
+				{ 12,  22801 }, -- Spire of Twilight
+				{ 13,  22514 },
+				{ 14,  47219 },
+				{ 15,  22498 },
+				{ 16,  47099 },
+				{ 17,  22506 },
+				{ 18,  47297 },
+				{ 19,  22428 },
+				{ 20,  47042 },
+				{ 21,  47051 },
+				{ 22,  22466 },
+				{ 23,  47162 },
+				{ 24,  47171 },
+				{ 25,  22438 },
+				{ 26,  22490 },
+				{ 27,  47372 },
+				{ 28,  47381 },
+				{ 29,  22418 },
+				{ 30,  47261 },
+				{ 31,  22478 },
 			},
 		},
-		-- Frostwyrm Lair
+		
+		{ -- NAXAnubRekhan
+			name = AL["Anub'Rekhan"],
+			npcID = 15956,
+			Level = 999,
+			DisplayIDs = {{15931}},
+			AtlasMapBossID = BLUE.."1",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22369 }, -- Desecrated Bindings
+				{ 5,  22362 }, -- Desecrated Wristguards
+				{ 6,  22355 }, -- Desecrated Bracers
+				{ 8,  22935 }, -- Touch of Frost
+				{ 9,  22938 }, -- Cryptfiend Silk Cloak
+				{ 10,  22936 }, -- Wristguards of Vengeance
+				{ 11,  22939 }, -- Band of Unanswered Prayers
+				{ 12,  22937 }, -- Gem of Nerubis
+				{ 13,  22519 },
+				{ 14,  47222 },
+				{ 15,  22503 },
+				{ 16,  47102 },
+				{ 17,  22511 },
+				{ 18,  22424 },
+				{ 19,  47045 },
+				{ 20,  47054 },
+				{ 21,  22471 },
+				{ 22,  47165 },
+				{ 23,  47174 },
+				{ 24,  22443 },
+				{ 25,  22495 },
+				{ 26,  47375 },
+				{ 27,  47384 },
+				{ 28,  22423 },
+				{ 29,  47264 },
+				{ 30,  22483 },
+			},
+		},
+		
+		{ -- NAXGrandWidowFaerlina
+			name = AL["Grand Widow Faerlina"],
+			npcID = 15953,
+			Level = 999,
+			DisplayIDs = {{15940}},
+			AtlasMapBossID = BLUE.."2",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22369 }, -- Desecrated Bindings
+				{ 5,  22362 }, -- Desecrated Wristguards
+				{ 6,  22355 }, -- Desecrated Bracers
+				{ 8,  22943 }, -- Malice Stone Pendant
+				{ 9,  22941 }, -- Polar Shoulder Pads
+				{ 10,  22940 }, -- Icebane Pauldrons
+				{ 11,  22942 }, -- The Widow's Embrace
+				{ 12,  22806 }, -- Widow's Remorse
+				{ 13,  22519 },
+				{ 14,  47222 },
+				{ 15,  22503 },
+				{ 16,  47102 },
+				{ 17,  22511 },
+				{ 18,  22424 },
+				{ 19,  47045 },
+				{ 20,  47054 },
+				{ 21,  22471 },
+				{ 22,  47165 },
+				{ 23,  47174 },
+				{ 24,  22443 },
+				{ 25,  22495 },
+				{ 26,  47375 },
+				{ 27,  47384 },
+				{ 28,  22423 },
+				{ 29,  47264 },
+				{ 30,  22483 },
+			},
+		},
+		
+		{ -- NAXMaexxna
+			name = AL["Maexxna"],
+			npcID = 15952,
+			Level = 999,
+			DisplayIDs = {{15928}},
+			AtlasMapBossID = BLUE.."3",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22371 }, -- Desecrated Gloves
+				{ 5,  22364 }, -- Desecrated Handguards
+				{ 6,  22357 }, -- Desecrated Gauntlets
+				{ 8,  22947 }, -- Pendant of Forgotten Names
+				{ 9,  23220 }, -- Crystal Webbed Robe
+				{ 10,  22954 }, -- Kiss of the Spider
+				{ 11,  22807 }, -- Wraith Blade
+				{ 12,  22804 }, -- Maexxna's Fang
+				{ 14,  37012 }, -- Maexxna's Hatchling
+				{ 15,  22517 },
+				{ 16,  47223 },
+				{ 17,  22501 },
+				{ 18,  47103 },
+				{ 19,  22509 },
+				{ 20,  47301 },
+				{ 21,  22426 },
+				{ 22,  47046 },
+				{ 23,  47055 },
+				{ 24,  22469 },
+				{ 25,  47166 },
+				{ 26,  47175 },
+				{ 27,  22441 },
+				{ 28,  22493 },
+				{ 29,  47376 },
+				{ 30,  47385 },
+				{ 31,  22421 },
+				{ 32,  47265 },
+				{ 33,  22481 },
+			},
+		},
+		
+		{ -- NAXNoththePlaguebringer
+			name = AL["Noth the Plaguebringer"],
+			npcID = 15954,
+			Level = 999,
+			DisplayIDs = {{16590}},
+			AtlasMapBossID = PURP.."1",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22370 }, -- Desecrated Belt
+				{ 5,  22363 }, -- Desecrated Girdle
+				{ 6,  22356 }, -- Desecrated Waistguard
+				{ 8,  23030 }, -- Cloak of the Scourge
+				{ 9,  23031 }, -- Band of the Inevitable
+				{ 10,  23028 }, -- Hailstone Band
+				{ 11,  23029 }, -- Noth's Frigid Heart
+				{ 12,  23006 }, -- Libram of Light
+				{ 13,  23005 }, -- Totem of Flowing Water
+				{ 14,  22816 }, -- Hatchet of Sundered Bone
+				{ 15,  22518 },
+				{ 16,  47224 },
+				{ 17,  22502 },
+				{ 18,  47104 },
+				{ 19,  22510 },
+				{ 20,  22431 },
+				{ 21,  47047 },
+				{ 22,  47056 },
+				{ 23,  22470 },
+				{ 24,  47167 },
+				{ 25,  47176 },
+				{ 26,  22442 },
+				{ 27,  22494 },
+				{ 28,  47377 },
+				{ 29,  47386 },
+				{ 30,  22422 },
+				{ 31,  47266 },
+				{ 32,  22482 },
+			},
+		},
+		
+		{ -- NAXHeigantheUnclean
+			name = AL["Heigan the Unclean"],
+			npcID = 15936,
+			Level = 999,
+			DisplayIDs = {{16309}},
+			AtlasMapBossID = PURP.."2",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22370 }, -- Desecrated Belt
+				{ 5,  22363 }, -- Desecrated Girdle
+				{ 6,  22356 }, -- Desecrated Waistguard
+				{ 8,  23035 }, -- Preceptor's Hat
+				{ 9,  23033 }, -- Icy Scale Coif
+				{ 10,  23019 }, -- Icebane Helmet
+				{ 11,  23036 }, -- Necklace of Necropsy
+				{ 12,  23068 }, -- Legplates of Carnage
+				{ 13,  22518 },
+				{ 14,  47224 },
+				{ 15,  22502 },
+				{ 16,  47104 },
+				{ 17,  22510 },
+				{ 18,  22431 },
+				{ 19,  47047 },
+				{ 20,  47056 },
+				{ 21,  22470 },
+				{ 22,  47167 },
+				{ 23,  47176 },
+				{ 24,  22442 },
+				{ 25,  22494 },
+				{ 26,  47377 },
+				{ 27,  47386 },
+				{ 28,  22422 },
+				{ 29,  47266 },
+				{ 30,  22482 },
+			},
+		},
+		
+		{ -- NAXLoatheb
+			name = AL["Loatheb"],
+			npcID = 16011,
+			Level = 999,
+			DisplayIDs = {{16110}},
+			AtlasMapBossID = PURP.."3",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22366 }, -- Desecrated Leggings
+				{ 5,  22359 }, -- Desecrated Legguards
+				{ 6,  22352 }, -- Desecrated Legplates
+				{ 8,  23038 }, -- Band of Unnatural Forces
+				{ 9,  23037 }, -- Ring of Spiritual Fervor
+				{ 10,  23042 }, -- Loatheb's Reflection
+				{ 11,  23039 }, -- The Eye of Nerub
+				{ 12,  22800 }, -- Brimstone Staff
+				{ 13,  22513 },
+				{ 14,  47225 },
+				{ 15,  22497 },
+				{ 16,  47105 },
+				{ 17,  22505 },
+				{ 18,  47303 },
+				{ 19,  22427 },
+				{ 20,  47048 },
+				{ 21,  47057 },
+				{ 22,  22465 },
+				{ 23,  47168 },
+				{ 24,  47177 },
+				{ 25,  22437 },
+				{ 26,  22489 },
+				{ 27,  47378 },
+				{ 28,  47387 },
+				{ 29,  22417 },
+				{ 30,  47267 },
+				{ 31,  22477 },
+			},
+		},
+		
+		{ -- NAXInstructorRazuvious
+			name = AL["Instructor Razuvious"],
+			npcID = 16061,
+			Level = 999,
+			DisplayIDs = {{16582}},
+			AtlasMapBossID = _RED.."1",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22372 }, -- Desecrated Sandals
+				{ 5,  22365 }, -- Desecrated Boots
+				{ 6,  22358 }, -- Desecrated Sabatons
+				{ 8,  23017 }, -- Veil of Eclipse
+				{ 9,  23219 }, -- Girdle of the Mentor
+				{ 10,  23018 }, -- Signet of the Fallen Defender
+				{ 11,  23004 }, -- Idol of Longevity
+				{ 12,  23009 }, -- Wand of the Whispering Dead
+				{ 13,  23014 }, -- Iblis, Blade of the Fallen Seraph
+				{ 14,  22516 },
+				{ 15,  47226 },
+				{ 16,  22500 },
+				{ 17,  47106 },
+				{ 18,  22508 },
+				{ 19,  47304 },
+				{ 20,  22430 },
+				{ 21,  47049 },
+				{ 22,  47058 },
+				{ 23,  22468 },
+				{ 24,  47169 },
+				{ 25,  47178 },
+				{ 26,  22440 },
+				{ 27,  22492 },
+				{ 28,  47379 },
+				{ 29,  47388 },
+				{ 30,  22420 },
+				{ 31,  47268 },
+				{ 32,  22480 },
+			},
+		},
+		
+		{ -- NAXGothiktheHarvester
+			name = AL["Gothik the Harvester"],
+			npcID = 16060,
+			Level = 999,
+			DisplayIDs = {{16279}},
+			AtlasMapBossID = _RED.."2",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22372 }, -- Desecrated Sandals
+				{ 5,  22365 }, -- Desecrated Boots
+				{ 6,  22358 }, -- Desecrated Sabatons
+				{ 8,  23032 }, -- Glacial Headdress
+				{ 9,  23020 }, -- Polar Helmet
+				{ 10,  23023 }, -- Sadist's Collar
+				{ 11,  23021 }, -- The Soul Harvester's Bindings
+				{ 12,  23073 }, -- Boots of Displacement
+				{ 13,  22516 },
+				{ 14,  47226 },
+				{ 15,  22500 },
+				{ 16,  47106 },
+				{ 17,  22508 },
+				{ 18,  47304 },
+				{ 19,  22430 },
+				{ 20,  47049 },
+				{ 21,  47058 },
+				{ 22,  22468 },
+				{ 23,  47169 },
+				{ 24,  47178 },
+				{ 25,  22440 },
+				{ 26,  22492 },
+				{ 27,  47379 },
+				{ 28,  47388 },
+				{ 29,  22420 },
+				{ 30,  47268 },
+				{ 31,  22480 },
+			},
+		},
+		
+		{ -- NAXTheFourHorsemen
+			name = AL["The Four Horsemen"],
+			npcID = {16064, 16065, 16062, 16063},
+			Level = 999,
+			DisplayIDs = {{16155},{16153},{16139},{16154}},
+			AtlasMapBossID = _RED.."3",
+			[NORMAL_DIFF] = {
+				{ 1,  22726 }, -- Splinter of Atiesh
+				{ 2,  22727 }, -- Frame of Atiesh
+				{ 4,  22351 }, -- Desecrated Robe
+				{ 5,  22350 }, -- Desecrated Tunic
+				{ 6,  22349 }, -- Desecrated Breastplate
+				{ 8,  23071 }, -- Leggings of Apocalypse
+				{ 9,  23025 }, -- Seal of the Damned
+				{ 10,  23027 }, -- Warmth of Forgiveness
+				{ 11,  22811 }, -- Soulstring
+				{ 12,  22809 }, -- Maul of the Redeemed Crusader
+				{ 13,  22691 }, -- Corrupted Ashbringer
+				{ 14,  22512 },
+				{ 15,  47221 },
+				{ 16,  22496 },
+				{ 17,  47101 },
+				{ 18,  22504 },
+				{ 19,  47299 },
+				{ 20,  22425 },
+				{ 21,  47044 },
+				{ 22,  47053 },
+				{ 23,  22464 },
+				{ 24,  47164 },
+				{ 25,  47173 },
+				{ 26,  22436 },
+				{ 27,  22488 },
+				{ 28,  47374 },
+				{ 29,  47383 },
+				{ 30,  22416 },
+				{ 31,  47263 },
+				{ 32,  22476 },
+			},
+		},
+		
 		{ -- NAXSapphiron
 			name = AL["Sapphiron"],
 			npcID = 15989,
@@ -6953,6 +9339,7 @@ data["Naxxramas"] = {
 				{ 19, 23547 }, -- Resilience of the Scourge
 			},
 		},
+		
 		{ -- NAXKelThuzard
 			name = AL["Kel'Thuzad"],
 			npcID = 15990,
@@ -6969,21 +9356,42 @@ data["Naxxramas"] = {
 				{ 7,  23056 }, -- Hammer of the Twisting Nether
 				{ 8,  23054 }, -- Gressil, Dawn of Ruin
 				{ 9,  23577 }, -- The Hungering Cold
-				{ 10, 22798 }, -- Might of Menethil
-				{ 11, 22799 }, -- Soulseeker
-				{ 13, 22520 }, -- The Phylactery of Kel'Thuzad
-				{ 16, 23061 }, -- Ring of Faith
-				{ 17, 23062 }, -- Frostfire Ring
-				{ 18, 23063 }, -- Plagueheart Ring
-				{ 19, 23060 }, -- Bonescythe Ring
-				{ 20, 23064 }, -- Ring of the Dreamwalker
-				{ 21, 23067 }, -- Ring of the Cryptstalker
-				{ 22, 23065 }, -- Ring of the Earthshatterer
-				{ 23, 23066 }, -- Ring of Redemption
-				{ 24, 23059 }, -- Ring of the Dreadnaught
-				{ 26, 22733 }, -- Staff Head of Atiesh
+				{ 10,  22798 }, -- Might of Menethil
+				{ 11,  22799 }, -- Soulseeker
+				{ 13,  22520 }, -- The Phylactery of Kel'Thuzad
+				{ 14,  23207 }, -- Mark of the Champion
+				{ 15,  23206 }, -- Mark of the Champion
+				{ 16,  55581 }, -- Desecrated Ring
+				{ 17,  55582 }, -- Desecrated Loop
+				{ 18,  55583 }, -- Desecrated Signet
+				{ 20,  81283 }, -- Mr. Bigglesworth
+				{ 22,  22733 }, -- Staff Head of Atiesh
+				{ 23,  22631 }, -- Atiesh, Greatstaff of the Guardian
+				{ 24,  22589 }, -- Atiesh, Greatstaff of the Guardian
+				{ 25,  22630 }, -- Atiesh, Greatstaff of the Guardian
+				{ 26,  22632 }, -- Atiesh, Greatstaff of the Guardian
+				{ 27,  23059 },
+				{ 28,  47269 },
+				{ 29,  23060 },
+				{ 30,  23061 },
+				{ 31,  47227 },
+				{ 32,  23062 },
+				{ 33,  47107 },
+				{ 34,  23063 },
+				{ 35,  47305 },
+				{ 36,  23066 },
+				{ 37,  47050 },
+				{ 38,  47059 },
+				{ 39,  23065 },
+				{ 40,  47170 },
+				{ 41,  47179 },
+				{ 42,  23067 },
+				{ 43,  23064 },
+				{ 44,  47380 },
+				{ 45,  47389 },
 			},
 		},
+		
 		{ -- NAXTrash
 			name = AL["Trash"],
 			ExtraList = true,
@@ -7008,6 +9416,7 @@ data["Naxxramas"] = {
 				{ 22, 22682 }, -- Frozen Rune
 			},
 		},
-		T3_SET,
+		
+T3_SET,
 	},
 }

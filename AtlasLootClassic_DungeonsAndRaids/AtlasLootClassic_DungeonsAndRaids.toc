@@ -36,4 +36,5 @@ Locales\Locales.xml
 
 data.lua
 data-raven.lua
+sort-by-level.lua
 droprate.lua
